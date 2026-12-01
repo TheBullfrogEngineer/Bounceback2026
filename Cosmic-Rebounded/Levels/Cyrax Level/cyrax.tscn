@@ -1,0 +1,127 @@
+[gd_scene format=3 uid="uid://bjm6wk8gpdfen"]
+
+[ext_resource type="Texture2D" uid="uid://bde63rs73cyux" path="res://Assets/Textures/Planets and Stuff/space_background_seamless_4x.png" id="1_durj5"]
+[ext_resource type="PackedScene" uid="uid://clu42du2dffit" path="res://Entities/Player/triangle.tscn" id="2_xu85q"]
+[ext_resource type="Script" uid="uid://u6gq3mopm0mq" path="res://Levels/Template Parts/camera_shake.gd" id="3_w6asu"]
+[ext_resource type="Script" uid="uid://qyk8r6s4pjuo" path="res://Levels/Cyrax Level/cryax_level.gd" id="4_tr0yn"]
+[ext_resource type="Texture2D" uid="uid://7gijjnumbc42" path="res://Assets/Textures/Planets and Stuff/Cyrax.png" id="5_jtjr5"]
+
+[sub_resource type="Shader" id="Shader_qi6f4"]
+code = "shader_type canvas_item;
+
+uniform float SPEED = 1.5;
+
+void vertex() {
+	UV.x += TIME * SPEED;
+	UV.y += TIME * SPEED;
+	}
+"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_5uwcc"]
+shader = SubResource("Shader_qi6f4")
+shader_parameter/SPEED = 0.695
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_478yy"]
+atlas = ExtResource("5_jtjr5")
+region = Rect2(0, 0, 250, 175)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5t178"]
+atlas = ExtResource("5_jtjr5")
+region = Rect2(250, 0, 250, 175)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p3s4n"]
+atlas = ExtResource("5_jtjr5")
+region = Rect2(500, 0, 250, 175)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cr52y"]
+atlas = ExtResource("5_jtjr5")
+region = Rect2(750, 0, 250, 175)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tuf3o"]
+atlas = ExtResource("5_jtjr5")
+region = Rect2(0, 175, 250, 175)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w0eoa"]
+atlas = ExtResource("5_jtjr5")
+region = Rect2(250, 175, 250, 175)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tcapm"]
+atlas = ExtResource("5_jtjr5")
+region = Rect2(500, 175, 250, 175)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k53no"]
+atlas = ExtResource("5_jtjr5")
+region = Rect2(750, 175, 250, 175)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_btbhi"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_478yy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5t178")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p3s4n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cr52y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tuf3o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w0eoa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tcapm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k53no")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 4.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_5uwcc"]
+radius = 80.4
+
+[node name="Cryax" type="Node2D" unique_id=262270423]
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1790790645]
+material = SubResource("ShaderMaterial_5uwcc")
+offset_left = -30926.0
+offset_top = -29131.941
+offset_right = 30495.0
+offset_bottom = 32681.668
+texture = ExtResource("1_durj5")
+stretch_mode = 1
+
+[node name="Triangle" parent="." unique_id=669404060 node_paths=PackedStringArray("camera") instance=ExtResource("2_xu85q")]
+position = Vector2(-2125, -2101)
+camera = NodePath("camera")
+
+[node name="camera" type="Camera2D" parent="Triangle" unique_id=679206812]
+zoom = Vector2(0.2, 0.2)
+position_smoothing_enabled = true
+position_smoothing_speed = 10.0
+script = ExtResource("3_w6asu")
+
+[node name="Planet" type="Node" parent="." unique_id=880574159]
+
+[node name="Cryax" type="Node2D" parent="Planet" unique_id=1950712381]
+scale = Vector2(5, 5)
+script = ExtResource("4_tr0yn")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Planet/Cryax" unique_id=665323864]
+position = Vector2(1.3999778, 2.0000837)
+scale = Vector2(1.1302847, 1.1302847)
+sprite_frames = SubResource("SpriteFrames_btbhi")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Planet/Cryax" unique_id=839407545]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Planet/Cryax/StaticBody2D" unique_id=1518150784]
+scale = Vector2(0.9999998, 0.9999998)
+shape = SubResource("CircleShape2D_5uwcc")

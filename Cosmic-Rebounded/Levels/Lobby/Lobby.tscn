@@ -7,7 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://2q7wwu40r3k8" path="res://Assets/Textures/Planets and Stuff/Pyrax.png" id="4_xdscm"]
 [ext_resource type="PackedScene" uid="uid://d263dfso6pxwe" path="res://UI/HUD/Waypoints/waypoint_marker.tscn" id="5_5e7b7"]
 [ext_resource type="PackedScene" uid="uid://clu42du2dffit" path="res://Entities/Player/triangle.tscn" id="6_xxqy0"]
-[ext_resource type="Script" uid="uid://i0w4ld37ajox" path="res://Levels/Lobby/cryax.gd" id="7_478yy"]
+[ext_resource type="Script" uid="uid://i0w4ld37ajox" path="res://Levels/Cyrax Level/cryax.gd" id="7_478yy"]
 [ext_resource type="Texture2D" uid="uid://7gijjnumbc42" path="res://Assets/Textures/Planets and Stuff/Cyrax.png" id="7_hrp2l"]
 [ext_resource type="Texture2D" uid="uid://bv0ky3wdxrmru" path="res://Assets/Textures/Planets and Stuff/Toxaris.png" id="8_62d5x"]
 [ext_resource type="Script" uid="uid://bm6unn14f8qwc" path="res://Levels/Lobby/toxaris.gd" id="9_5t178"]
@@ -261,12 +261,15 @@ scale = Vector2(1.1302847, 1.1302847)
 sprite_frames = SubResource("SpriteFrames_77k6c")
 frame_progress = 0.32209024
 
-[node name="WaypointMarker" parent="Pyrax" unique_id=657557681 node_paths=PackedStringArray("player", "planet") instance=ExtResource("5_5e7b7")]
+[node name="Waypoint" type="Sprite2D" parent="Pyrax" unique_id=435737379]
 position = Vector2(0, -100)
-scale = Vector2(5, 5)
+
+[node name="WaypointMarker" parent="Pyrax/Waypoint" unique_id=657557681 node_paths=PackedStringArray("player", "planet") instance=ExtResource("5_5e7b7")]
+position = Vector2(0, -100)
+scale = Vector2(4.9999995, 4.9999995)
 screen_margin = 90.0
-player = NodePath("../../Triangle")
-planet = NodePath("..")
+player = NodePath("../../../Triangle")
+planet = NodePath("../..")
 
 [node name="Cryax" type="Node2D" parent="." unique_id=662875486]
 position = Vector2(-16435, 13388.001)
@@ -284,12 +287,15 @@ scale = Vector2(1.1302847, 1.1302847)
 sprite_frames = SubResource("SpriteFrames_5e7b7")
 frame_progress = 0.6404982
 
-[node name="WaypointMarker" parent="Cryax" unique_id=803858590 node_paths=PackedStringArray("player", "planet") instance=ExtResource("5_5e7b7")]
+[node name="Waypoint" type="Sprite2D" parent="Cryax" unique_id=537829749]
 position = Vector2(0, -100)
-scale = Vector2(5, 5)
+
+[node name="WaypointMarker" parent="Cryax/Waypoint" unique_id=803858590 node_paths=PackedStringArray("player", "planet") instance=ExtResource("5_5e7b7")]
+position = Vector2(0, -100)
+scale = Vector2(4.9999995, 4.9999995)
 screen_margin = 90.0
-player = NodePath("../../Triangle")
-planet = NodePath("..")
+player = NodePath("../../../Triangle")
+planet = NodePath("../..")
 
 [node name="Toxaris" type="Node2D" parent="." unique_id=1134186191]
 position = Vector2(15340.001, 13492)
@@ -307,12 +313,14 @@ scale = Vector2(0.552204, 0.552204)
 sprite_frames = SubResource("SpriteFrames_hrp2l")
 frame_progress = 0.96583915
 
-[node name="WaypointMarker" parent="Toxaris" unique_id=1125288020 node_paths=PackedStringArray("player", "planet") instance=ExtResource("5_5e7b7")]
+[node name="Waypoint" type="Sprite2D" parent="Toxaris" unique_id=1729331062]
 position = Vector2(0, -100)
-scale = Vector2(5, 5)
+
+[node name="WaypointMarker" parent="Toxaris/Waypoint" unique_id=1125288020 node_paths=PackedStringArray("player", "planet") instance=ExtResource("5_5e7b7")]
+scale = Vector2(4.9999995, 4.9999995)
 screen_margin = 90.0
-player = NodePath("../../Triangle")
-planet = NodePath("..")
+player = NodePath("../../../Triangle")
+planet = NodePath("../..")
 
 [node name="Black Hole" type="Node2D" parent="." unique_id=1442734788]
 position = Vector2(-15979.998, -7870.998)
@@ -330,12 +338,15 @@ scale = Vector2(0.48399463, 0.48399472)
 sprite_frames = SubResource("SpriteFrames_xxqy0")
 frame_progress = 0.97352254
 
-[node name="WaypointMarker" parent="Black Hole" unique_id=881980274 node_paths=PackedStringArray("player", "planet") instance=ExtResource("5_5e7b7")]
+[node name="Waypoint" type="Sprite2D" parent="Black Hole" unique_id=1308964515]
 position = Vector2(0, -100)
-scale = Vector2(5, 5)
+
+[node name="WaypointMarker" parent="Black Hole/Waypoint" unique_id=881980274 node_paths=PackedStringArray("player", "planet") instance=ExtResource("5_5e7b7")]
+position = Vector2(0, -100)
+scale = Vector2(4.9999995, 4.9999995)
 screen_margin = 90.0
-player = NodePath("../../Triangle")
-planet = NodePath("..")
+player = NodePath("../../../Triangle")
+planet = NodePath("../..")
 
 [node name="Triangle" parent="." unique_id=669404060 node_paths=PackedStringArray("camera") instance=ExtResource("6_xxqy0")]
 camera = NodePath("camera")

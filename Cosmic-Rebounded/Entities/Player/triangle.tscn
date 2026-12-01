@@ -202,6 +202,84 @@ _data = {
 }
 point_count = 4
 
+[sub_resource type="Animation" id="Animation_jxuot"]
+resource_name = "Blinking"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:self_modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.0009999999),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_0grde"]
+resource_name = "Disabled"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:self_modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.33660764, 0.3366076, 0.3366076, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_r1fon"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:self_modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_2qfp7"]
+_data = {
+&"Blinking": SubResource("Animation_jxuot"),
+&"Disabled": SubResource("Animation_0grde"),
+&"RESET": SubResource("Animation_r1fon")
+}
+
 [sub_resource type="CircleShape2D" id="CircleShape2D_4ayxd"]
 radius = 1000.0
 
@@ -400,6 +478,26 @@ theme_override_fonts/font = ExtResource("19_0grde")
 theme_override_font_sizes/font_size = 25
 text = "SkillPoints:"
 horizontal_alignment = 1
+
+[node name="Dash Indicator" type="Label" parent="HUD" unique_id=1466938724]
+offset_left = 10.29
+offset_top = 80.0
+offset_right = 262.29007
+offset_bottom = 102.99998
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0.7372549, 0.7058824, 1)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 7
+theme_override_constants/shadow_outline_size = 5
+theme_override_fonts/font = ExtResource("19_0grde")
+theme_override_font_sizes/font_size = 22
+text = ">> Dash Ready >>"
+
+[node name="Indicator" type="AnimationPlayer" parent="HUD/Dash Indicator" unique_id=1964957490]
+libraries/ = SubResource("AnimationLibrary_2qfp7")
+autoplay = &"Disabled"
 
 [node name="invincibility_timer" type="Timer" parent="." unique_id=1647260161]
 wait_time = 0.4

@@ -79,6 +79,7 @@ func random(percent):
 	return randf() < (percent / 100)
 
 func _ready() -> void:
+	$"HUD/Dash Indicator".visible = false
 	add_to_group("player")
 	hp = max_hp
 	healthbar.init_health(hp)
@@ -102,8 +103,10 @@ func _physics_process(delta: float) -> void:
 	if Levelmanager.Bounce:
 		can_bounce = true
 	if Levelmanager.Dash and can_dashI:
+		$"HUD/Dash Indicator".visible = true
 		can_dashI = false
 		can_dash = true
+		$"HUD/Dash Indicator/Indicator".play("Blinking")
 	if Levelmanager.SpeedI and can_speedI:
 		can_speedI = false
 		speed *= 1.25
@@ -210,6 +213,7 @@ func _physics_process(delta: float) -> void:
 		dashing = true
 		$DashSound.play()
 		can_dash = false
+		$"HUD/Dash Indicator/Indicator".play("Disabled")
 		$dash_timer.start()
 		$dash_cooldown.wait_time = ($dash_timer.wait_time) + dash_cooldown
 		$dash_cooldown.start()
@@ -343,7 +347,7 @@ func _on_dash_timer_timeout() -> void:
 
 func _on_dash_cooldown_timeout() -> void:
 	can_dash = true
-	
+	$"HUD/Dash Indicator/Indicator".play("Blinking")
 	
 	#
 	#
