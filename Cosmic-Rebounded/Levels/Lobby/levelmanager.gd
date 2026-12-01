@@ -36,8 +36,20 @@ var ReboundIII = false
 var ExplosivityI = false
 var ExplosivityII = false
 var ExplosivityIII = false
-
-
+## Defensive Upgrades
+# HP Upgrades
+var LongevityI = false
+var LongevityII = false
+var LongevityIII = false
+var Juggernaut = false
+#  Invincibility Window Upgrades
+var IndominabilityI = false
+var IndominabilityII = false
+var IndominabilityIII = false
+# Return From Death Upgrades
+var BounceBackI = false
+var BounceBackII = false
+var BounceBackIII = false
 
 func toggle_pyrax():
 	pyrax = false
@@ -52,6 +64,7 @@ func toggle_aquarius():
 var max = 100.0
 var level = 0
 var value = 0.0
+var skillpoints = 1
 
 func init_xp():
 	return value
@@ -64,6 +77,12 @@ func add_xp(amount):
 	if value >= 100.0:
 		value = (value - 100)
 		level += 1
+		if level <= 10:
+			skillpoints += 1
+		elif level > 10 and level <= 20:
+			skillpoints += 2
+		elif level > 10 and level <= 30:
+			skillpoints += 3
 	return [level, value]
 	
 func reset_xp():

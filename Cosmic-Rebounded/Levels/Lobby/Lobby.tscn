@@ -82,6 +82,76 @@ animations = [{
 "speed": 4.0
 }]
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_xdscm"]
+radius = 80.4
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5e7b7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r50g8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1tyf7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2uni1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xrkt0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v025o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mh5bn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cax11")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_71c17")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 4.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xxqy0"]
+radius = 80.4
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hrp2l"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r50g8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1tyf7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2uni1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xrkt0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v025o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mh5bn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cax11")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_71c17")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 4.0
+}]
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4ayxd"]
 size = Vector2(499.90994, 408.26004)
 
@@ -127,13 +197,12 @@ scale = Vector2(5, 5)
 [node name="Area2D" type="Area2D" parent="Cryax" unique_id=117990271]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Cryax/Area2D" unique_id=368093396]
-shape = SubResource("CircleShape2D_4ayxd")
+shape = SubResource("CircleShape2D_xdscm")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Cryax/Area2D" unique_id=1485396234]
 position = Vector2(1.3999779, 2.000084)
 scale = Vector2(1.1302847, 1.1302847)
-sprite_frames = SubResource("SpriteFrames_77k6c")
-frame_progress = 0.32209024
+sprite_frames = SubResource("SpriteFrames_5e7b7")
 
 [node name="WaypointMarker" parent="Cryax" unique_id=803858590 node_paths=PackedStringArray("player", "planet") instance=ExtResource("5_5e7b7")]
 position = Vector2(0, -100)
@@ -149,13 +218,12 @@ scale = Vector2(5, 5)
 [node name="Area2D" type="Area2D" parent="Aquarius" unique_id=2026714855]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Aquarius/Area2D" unique_id=463947177]
-shape = SubResource("CircleShape2D_4ayxd")
+shape = SubResource("CircleShape2D_xxqy0")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Aquarius/Area2D" unique_id=1880890931]
 position = Vector2(1.3999779, 2.000084)
 scale = Vector2(1.1302847, 1.1302847)
-sprite_frames = SubResource("SpriteFrames_77k6c")
-frame_progress = 0.32209024
+sprite_frames = SubResource("SpriteFrames_hrp2l")
 
 [node name="WaypointMarker" parent="Aquarius" unique_id=1125288020 node_paths=PackedStringArray("player", "planet") instance=ExtResource("5_5e7b7")]
 position = Vector2(0, -100)
@@ -166,14 +234,6 @@ planet = NodePath("..")
 
 [node name="Triangle" parent="." unique_id=669404060 node_paths=PackedStringArray("camera") instance=ExtResource("6_xxqy0")]
 camera = NodePath("camera")
-speed = null
-friction = null
-bounce_speed_retention = null
-max_hp = null
-bounce_lock_duration = null
-vulnerable_knockback_force = null
-vulnerable_knockback_lock_duration = null
-vulnerable_invuln_duration = null
 
 [node name="camera" type="Camera2D" parent="Triangle" unique_id=204231866]
 zoom = Vector2(0.2, 0.2)
@@ -191,7 +251,7 @@ scale = Vector2(100, 5)
 scale = Vector2(0.99999994, 0.99999994)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Borders/Top" unique_id=2055334023]
-position = Vector2(1.02, 686.6)
+position = Vector2(1.02, 631.515)
 scale = Vector2(0.99999994, 0.99999994)
 shape = SubResource("RectangleShape2D_4ayxd")
 
@@ -203,7 +263,7 @@ scale = Vector2(100, 5)
 scale = Vector2(0.99999994, 0.99999994)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Borders/Bottom" unique_id=121124502]
-position = Vector2(-0.24999999, 211.19994)
+position = Vector2(-0.25, 215.41)
 scale = Vector2(1.0000002, 0.99999994)
 shape = SubResource("RectangleShape2D_4ayxd")
 

@@ -1,7 +1,5 @@
 extends Node2D
 
-var player
-
 @onready var pyrax = $Area2D/AnimatedSprite2D
 
 func _ready() -> void:

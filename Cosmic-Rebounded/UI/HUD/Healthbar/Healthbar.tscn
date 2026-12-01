@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cjoleivo0bwd"]
 
 [ext_resource type="Script" uid="uid://dgl3bxhtfxkya" path="res://UI/HUD/Healthbar/healthbar.gd" id="1_5repr"]
+[ext_resource type="FontFile" uid="uid://cvnffk7tyys7h" path="res://Assets/Textures/ui/fonts/space_age/space age.ttf" id="2_r3105"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_p0xdk"]
 
@@ -45,5 +46,27 @@ show_percentage = false
 [node name="Timer" type="Timer" parent="." unique_id=841919725]
 wait_time = 0.7
 one_shot = true
+
+[node name="Label3" type="Label" parent="." unique_id=1507836016]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -156.0
+offset_top = -9.0
+offset_right = -109.0
+offset_bottom = 7.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 1, 0.06666667, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.68235296)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("2_r3105")
+text = "HP:"
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

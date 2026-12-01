@@ -63,14 +63,15 @@ anti_aliasing_size = 10.0
 
 [sub_resource type="Resource" id="Resource_2jucl"]
 script = ExtResource("9_57l06")
-description = "Unlock Thrust: \"Hold W to move in the direction of your cursor\""
+description = "Unlock Thrust: \"Hold W to move in the direction of your cursor\"                                            -Developer's Note: \"How does a comet generate thrust?\""
 max_level = 1
+start_level = 1
 skill = "Thrust"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
 [sub_resource type="Resource" id="Resource_57l06"]
 script = ExtResource("9_57l06")
-description = "Unlock Bounce: \"Colliding head-on with a surface will cause you to bounce back off of it. This does not apply to space ghosts.\""
+description = "Unlock Bounce: \"Colliding head-on with a surface will cause you to bounce back off of it. This does not apply to space ghosts.\"   -Developer's Note: \"Is this enough for the Game Jam theme? No?\""
 max_level = 1
 texture = ExtResource("10_57l06")
 skill = "Bounce"
@@ -94,7 +95,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
 [sub_resource type="Resource" id="Resource_o8s0j"]
 script = ExtResource("9_57l06")
-description = "+100% Bounce Energy Output"
+description = "+100% Bounce Energy Output "
 max_level = 10
 texture = ExtResource("10_57l06")
 skill = "Retention III"
@@ -118,7 +119,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
 [sub_resource type="Resource" id="Resource_t738f"]
 script = ExtResource("9_57l06")
-description = "+15% Thrust Speed"
+description = "+15% Thrust Speed   -Developer's Note: \"Gotta go fast\""
 max_level = 3
 texture = ExtResource("10_57l06")
 skill = "Speed III"
@@ -134,7 +135,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
 [sub_resource type="Resource" id="Resource_frhxx"]
 script = ExtResource("9_57l06")
-description = "Chance for damage bounce back onto the enemy that dealt said damage"
+description = "Chance for damage bounce back onto the enemy that dealt said damage   -Developer's Note: \"Reminds me of a certain enchantment from a certain block game.\""
 max_level = 1
 skill = "Backlash I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -155,7 +156,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
 [sub_resource type="Resource" id="Resource_2211g"]
 script = ExtResource("9_57l06")
-description = "+10% Dash Speed"
+description = "+15% Dash Speed"
 max_level = 1
 texture = ExtResource("10_57l06")
 skill = "Bullet I"
@@ -163,7 +164,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
 [sub_resource type="Resource" id="Resource_218y1"]
 script = ExtResource("9_57l06")
-description = "+10% Dash Speed"
+description = "+15% Dash Speed"
 max_level = 1
 texture = ExtResource("10_57l06")
 skill = "Bullet II"
@@ -171,7 +172,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
 [sub_resource type="Resource" id="Resource_15buc"]
 script = ExtResource("9_57l06")
-description = "+10% Dash Speed"
+description = "+15% Dash Speed   -Developer's note: \"The fastest comet alive!\""
 max_level = 1
 texture = ExtResource("10_57l06")
 skill = "Bullet III"
@@ -217,7 +218,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
 [sub_resource type="Resource" id="Resource_7b1iq"]
 script = ExtResource("9_57l06")
-description = "-0.125 Seconds of dash cooldown"
+description = "-0.125 Seconds of dash cooldown   -Developer's note: \"Huss, Huss, Huss!\""
 max_level = 1
 skill = "Rebound III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -238,9 +239,79 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
 [sub_resource type="Resource" id="Resource_qhwox"]
 script = ExtResource("9_57l06")
-description = "Even larger explosion radius and reduced cooldown"
+description = "Even larger explosion radius and reduced cooldown   -Develope's note: \"Great Explosion God Dynamight!\""
 max_level = 1
 skill = "Explosivity III"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_672v4"]
+script = ExtResource("9_57l06")
+description = "Bounce back from death one time   -Developer's note: \"A bit on the nose, don't you think?\""
+max_level = 1
+skill = "Bounce Back I"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_uk21o"]
+script = ExtResource("9_57l06")
+description = "Bounce back from death two times"
+max_level = 2
+skill = "Bounce Back II"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_1s421"]
+script = ExtResource("9_57l06")
+description = "Bounce back from death three times   -Developer's note: \"You are an amazing guy, Natsuki Subaru.\""
+max_level = 3
+skill = "Bounce Back III"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_vvuwt"]
+script = ExtResource("9_57l06")
+description = "+15% max health"
+max_level = 1
+skill = "Longevity I"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_h4wyb"]
+script = ExtResource("9_57l06")
+description = "+15% max health"
+max_level = 1
+skill = "Longevity 2"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_pileu"]
+script = ExtResource("9_57l06")
+description = "+15% max health"
+max_level = 3
+skill = "Longevity III"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_1h08r"]
+script = ExtResource("9_57l06")
+description = "+15% max health   -Developer's note: \"Not to be confused with Call of Duty. Haha, he said 'doodie'!\""
+max_level = 4
+skill = "Juggernaut"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_v13l5"]
+script = ExtResource("9_57l06")
+description = "+0.25 seconds of invinvibility after being hit   -Developer's note: \"Show those gusy the indominatible human spirit!\""
+max_level = 1
+skill = "Indominability I"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_y4qd6"]
+script = ExtResource("9_57l06")
+description = "+0.25 seconds of invincibility after being hit"
+max_level = 1
+skill = "Indominability I"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_weu3f"]
+script = ExtResource("9_57l06")
+description = "+0.25 seconds of invincibility after being hit"
+max_level = 1
+skill = "Indominability I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
 [sub_resource type="ButtonGroup" id="ButtonGroup_15buc"]
@@ -795,15 +866,15 @@ default_color = Color(0, 1, 0, 1)
 
 [node name="Description" type="Label" parent="Menu/Panels/MobilityTree" unique_id=1854718350]
 custom_minimum_size = Vector2(1, 1)
-custom_maximum_size = Vector2(200, 300)
+custom_maximum_size = Vector2(300, 290)
 layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
-offset_left = -255.98999
-offset_top = 51.44948
-offset_right = -55.98999
-offset_bottom = 69.44948
+offset_left = -311.81058
+offset_top = 50.546856
+offset_right = -11.810547
+offset_bottom = 336.67825
 grow_horizontal = 0
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
 theme_override_colors/font_outline_color = Color(0, 1, 0, 1)
@@ -813,8 +884,7 @@ theme_override_constants/outline_size = 3
 theme_override_constants/shadow_outline_size = 8
 theme_override_fonts/font = ExtResource("7_qv7eq")
 theme_override_font_sizes/font_size = 18
-text = "+20% Health"
-horizontal_alignment = 2
+text = "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww"
 autowrap_mode = 3
 
 [node name="Title" type="Label" parent="Menu/Panels/MobilityTree" unique_id=1952034969]
@@ -860,15 +930,15 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_4hy44")
 
 [node name="Description1" type="Label" parent="Menu/Panels/Offense Tree" unique_id=554703557]
 custom_minimum_size = Vector2(1, 1)
-custom_maximum_size = Vector2(200, 300)
+custom_maximum_size = Vector2(300, 290)
 layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
-offset_left = -255.98999
-offset_top = 51.44948
-offset_right = -55.98999
-offset_bottom = 69.44948
+offset_left = -324.0214
+offset_top = 48.741608
+offset_right = -24.021362
+offset_bottom = 338.7416
 grow_horizontal = 0
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
 theme_override_colors/font_outline_color = Color(0, 1, 0, 1)
@@ -878,8 +948,7 @@ theme_override_constants/outline_size = 3
 theme_override_constants/shadow_outline_size = 8
 theme_override_fonts/font = ExtResource("7_qv7eq")
 theme_override_font_sizes/font_size = 18
-text = "+20% Health"
-horizontal_alignment = 2
+text = "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww"
 autowrap_mode = 3
 
 [node name="Title1" type="Label" parent="Menu/Panels/Offense Tree" unique_id=220909999]
@@ -988,10 +1057,11 @@ title = NodePath("../../../Title1")
 [node name="Bullet III" parent="Menu/Panels/Offense Tree/Unlock Dash/Bullet I/Bullet II" unique_id=958864938 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
 layout_mode = 0
 offset_left = 60.0
+offset_top = -1.5258789e-05
 offset_right = 100.0
 disabled = true
 data = SubResource("Resource_15buc")
-description = NodePath("../../../../../MobilityTree/Description")
+description = NodePath("../../../../Description1")
 title = NodePath("../../../../Title1")
 
 [node name="Endurance I" parent="Menu/Panels/Offense Tree/Unlock Dash" unique_id=19376321 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
@@ -1108,6 +1178,218 @@ disabled = true
 data = SubResource("Resource_qhwox")
 description = NodePath("../../../../Description1")
 title = NodePath("../../../../Title1")
+
+[node name="Defense Tree" type="Panel" parent="Menu/Panels" unique_id=1899359165]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -348.0
+offset_top = -167.99998
+offset_right = 252.0719
+offset_bottom = 160.55464
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.1465292, 1.1078826)
+theme_override_styles/panel = SubResource("StyleBoxFlat_4hy44")
+
+[node name="Description2" type="Label" parent="Menu/Panels/Defense Tree" unique_id=1535351078]
+custom_minimum_size = Vector2(1, 1)
+custom_maximum_size = Vector2(300, 290)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -316.17163
+offset_top = 46.03374
+offset_right = -16.17163
+offset_bottom = 336.03375
+grow_horizontal = 0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 1, 0, 1)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 8
+theme_override_fonts/font = ExtResource("7_qv7eq")
+theme_override_font_sizes/font_size = 18
+text = "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww"
+autowrap_mode = 3
+
+[node name="Title2" type="Label" parent="Menu/Panels/Defense Tree" unique_id=252807137]
+custom_minimum_size = Vector2(1, 1)
+custom_maximum_size = Vector2(500, 300)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -394.66937
+offset_top = 8.12359
+offset_right = -51.669373
+offset_bottom = 46.12359
+grow_horizontal = 0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 1, 0, 1)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 8
+theme_override_fonts/font = ExtResource("7_qv7eq")
+theme_override_font_sizes/font_size = 40
+text = "Retention III:"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Bounce Back I" parent="Menu/Panels/Defense Tree" unique_id=303359674 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 20.0
+offset_top = 79.99968
+offset_right = 60.0
+offset_bottom = 119.999664
+grow_vertical = 2
+offset_transform_position = Vector2(0, 100)
+data = SubResource("Resource_672v4")
+description = NodePath("../Description2")
+title = NodePath("../Title2")
+
+[node name="Bounce Back II" parent="Menu/Panels/Defense Tree/Bounce Back I" unique_id=837890827 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = -19.999992
+offset_right = 100.0
+offset_bottom = 20.000008
+grow_vertical = 2
+disabled = true
+data = SubResource("Resource_uk21o")
+description = NodePath("../../Description2")
+title = NodePath("../../Title2")
+
+[node name="Bounce Back III" parent="Menu/Panels/Defense Tree/Bounce Back I/Bounce Back II" unique_id=217018884 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = -20.0
+offset_right = 100.0
+offset_bottom = 20.0
+grow_vertical = 2
+disabled = true
+data = SubResource("Resource_1s421")
+description = NodePath("../../../Description2")
+title = NodePath("../../../Title2")
+
+[node name="Longevity I" parent="Menu/Panels/Defense Tree" unique_id=1236406340 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 20.0
+offset_top = -20.00032
+offset_right = 60.0
+offset_bottom = 19.99968
+grow_vertical = 2
+data = SubResource("Resource_vvuwt")
+description = NodePath("../Description2")
+title = NodePath("../Title2")
+
+[node name="Longevity II" parent="Menu/Panels/Defense Tree/Longevity I" unique_id=381937496 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = -20.0
+offset_right = 100.0
+offset_bottom = 20.0
+grow_vertical = 2
+disabled = true
+data = SubResource("Resource_h4wyb")
+description = NodePath("../../Description2")
+title = NodePath("../../Title2")
+
+[node name="Longevity III" parent="Menu/Panels/Defense Tree/Longevity I/Longevity II" unique_id=1111383616 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = -20.0
+offset_right = 100.0
+offset_bottom = 20.0
+grow_vertical = 2
+disabled = true
+data = SubResource("Resource_pileu")
+description = NodePath("../../../Description2")
+title = NodePath("../../../Title2")
+
+[node name="Juggernaut" parent="Menu/Panels/Defense Tree/Longevity I/Longevity II/Longevity III" unique_id=995962625 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = -20.0
+offset_right = 100.0
+offset_bottom = 20.0
+grow_vertical = 2
+disabled = true
+data = SubResource("Resource_1h08r")
+description = NodePath("../../../../Description2")
+title = NodePath("../../../../Title2")
+
+[node name="Indominability I" parent="Menu/Panels/Defense Tree" unique_id=2101052988 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 20.0
+offset_top = -120.00031
+offset_right = 60.0
+offset_bottom = -80.00031
+grow_vertical = 2
+offset_transform_position = Vector2(0, -100)
+data = SubResource("Resource_v13l5")
+description = NodePath("../Description2")
+title = NodePath("../Title2")
+
+[node name="Indominability II" parent="Menu/Panels/Defense Tree/Indominability I" unique_id=1118220999 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = -20.0
+offset_right = 100.0
+offset_bottom = 20.0
+grow_vertical = 2
+disabled = true
+data = SubResource("Resource_y4qd6")
+description = NodePath("../../Description2")
+title = NodePath("../../Title2")
+
+[node name="Indominability III" parent="Menu/Panels/Defense Tree/Indominability I/Indominability II" unique_id=1017108666 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = -20.0
+offset_right = 100.0
+offset_bottom = 20.0
+grow_vertical = 2
+disabled = true
+data = SubResource("Resource_weu3f")
+description = NodePath("../../../Description2")
+title = NodePath("../../../Title2")
 
 [node name="MainButtons" type="Control" parent="Menu" unique_id=1060669825]
 unique_name_in_owner = true
@@ -1226,6 +1508,7 @@ bus = &"SFX"
 [connection signal="color_changed" from="Menu/Panels/SettingsPanel/ColorPickerButton" to="Menu" method="_on_color_picker_button_color_changed"]
 [connection signal="pressed" from="Menu/Panels/SkilltreesPanel/CarouselContainer/Panel Select/Mobility/UpgradeMobility" to="Menu" method="_on_upgrade_mobility_pressed"]
 [connection signal="pressed" from="Menu/Panels/SkilltreesPanel/CarouselContainer/Panel Select/Offense/UpgradeOffense" to="Menu" method="_on_upgrade_offense_pressed"]
+[connection signal="pressed" from="Menu/Panels/SkilltreesPanel/CarouselContainer/Panel Select/Defense/UpgradeDefense" to="Menu" method="_on_upgrade_defense_pressed"]
 [connection signal="pressed" from="Menu/Panels/SkilltreesPanel/Left" to="Menu" method="_on_left_pressed"]
 [connection signal="pressed" from="Menu/Panels/SkilltreesPanel/Right" to="Menu" method="_on_right_pressed"]
 [connection signal="mouse_entered" from="Menu/MainButtons/PlayButton" to="Menu" method="_on_play_button_mouse_entered"]

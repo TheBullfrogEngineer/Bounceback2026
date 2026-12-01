@@ -184,7 +184,7 @@ func _fire_ring_missiles() -> void:
 			continue
 
 		var missile: Node2D = missile_scene.instantiate()
-		get_tree().current_scene.add_child(missile)
+		get_tree().current_scene.call_deferred("add_child", missile)
 		missile.global_position = global_position
 
 		var dir: Vector2 = Vector2.from_angle(angle)

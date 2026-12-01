@@ -14,7 +14,7 @@ extends CharacterBody2D
 @onready var kill_streak = $HUD/Combo
 @export var bounce_lock_duration = 0.2
 var bounce_lock = false
-var bounce_back = true
+var bounce_back = 0
 
 @export var vulnerable_knockback_force: float = 1400.0
 @export var vulnerable_knockback_lock_duration: float = 0.3
@@ -53,6 +53,17 @@ var can_reboundIII = true
 var chance = 0.0
 var can_explosivityI = true
 var can_explosivityII = true
+var can_bouncebackI = true
+var can_bouncebackII = true
+var can_bouncebackIII = true
+var bouncebacks = 0
+var can_longevityI = true
+var can_longevityII = true
+var can_longevityIII = true
+var can_juggernaut = true
+var can_indominabilityI = true
+var can_indominabilityII = true
+var can_indominabilityIII = true
 
 var combo = 0
 var invincible = false
@@ -86,6 +97,7 @@ func _process(delta: float) -> void:
 
 @warning_ignore("unused_parameter")
 func _physics_process(delta: float) -> void:
+	$HUD/Skillpoints.text = "Skillpoints: " + str(Levelmanager.skillpoints)
 	$"HUD/Explosion Cooldown/Panel/Cooldown".text = "%.2f" %$"explosion cooldown".time_left
 	if Levelmanager.Bounce:
 		can_bounce = true
@@ -156,6 +168,39 @@ func _physics_process(delta: float) -> void:
 	if Levelmanager.ExplosivityIII:
 		$"Explosion Radius".shape.radius = 2000.0
 		$"explosion cooldown".wait_time = 2.5
+	if Levelmanager.BounceBackI and can_bouncebackI:
+		can_bouncebackI = false
+		bouncebacks = 1
+	if Levelmanager.BounceBackII and can_bouncebackII:
+		can_bouncebackII = false
+		bouncebacks = 2
+	if Levelmanager.BounceBackIII and can_bouncebackIII:
+		can_bouncebackIII = false
+		bouncebacks = 3
+	if Levelmanager.LongevityI and can_longevityI:
+		healthbar.init_health(150)
+		can_longevityI = false
+		max_hp = 150
+	if Levelmanager.LongevityII and can_longevityII:
+		healthbar.init_health(200)
+		can_longevityII = false
+	if Levelmanager.LongevityIII and can_longevityIII:
+		healthbar.init_health(250)
+		can_longevityIII = false
+		max_hp = 250
+	if Levelmanager.Juggernaut and can_juggernaut:
+		healthbar.init_health(350)
+		can_juggernaut = false
+		max_hp = 350
+	if Levelmanager.IndominabilityI and can_indominabilityI:
+		$invincibility_timer.wait_time += 0.25
+		can_indominabilityI = false
+	if Levelmanager.IndominabilityII and can_indominabilityII:
+		$invincibility_timer.wait_time += 0.25
+		can_indominabilityII = false
+	if Levelmanager.IndominabilityIII and can_indominabilityIII:
+		$invincibility_timer.wait_time += 0.25
+		can_indominabilityIII = false
 	var controller_dir := Input.get_vector("left", "right", "up", "down")
 	if controller_dir != Vector2.ZERO and (input == "a" or input == "c"):
 		dir = controller_dir
@@ -263,9 +308,15 @@ func take_damage(amount: int) -> void:
 		healthbar.health = hp
 
 func byebye():
-	if bounce_back == true:
+	if bounce_back == 1:
 		hp = max_hp
-		bounce_back = false
+		bounce_back -= 1
+	elif bounce_back == 2:
+		hp = max_hp
+		bounce_back -= 1
+	elif bounce_back == 3:
+		hp =  max_hp
+		bounce_back -= 1
 	else:
 		get_tree().paused = true
 		Levelmanager.reset_xp()	

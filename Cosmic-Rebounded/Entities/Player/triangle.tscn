@@ -277,7 +277,7 @@ curve = SubResource("Curve2D_stoj2")
 [node name="HUD" type="CanvasLayer" parent="." unique_id=1023106954]
 
 [node name="Explosion Cooldown" type="Sprite2D" parent="HUD" unique_id=52446974]
-position = Vector2(1113, 654)
+position = Vector2(1100, 654)
 scale = Vector2(0.515, 0.515)
 texture = ExtResource("18_jxuot")
 
@@ -345,17 +345,26 @@ text = "\"E\""
 horizontal_alignment = 1
 
 [node name="Healthbar" parent="HUD" unique_id=1297563292 instance=ExtResource("19_jxuot")]
-offset_left = 15.0
+z_index = -2
+offset_left = 115.0
 offset_top = 15.0
-offset_right = 255.0
+offset_right = 354.9999
 offset_bottom = 19.0
 scale = Vector2(3, 3)
 
 [node name="XpBar" parent="HUD" unique_id=1815647223 instance=ExtResource("20_0grde")]
-offset_left = 15.0
-offset_top = 45.0
-offset_right = 255.0
-offset_bottom = 48.999996
+z_index = -2
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -408.99
+offset_top = -38.0
+offset_right = -168.9895
+offset_bottom = -34.0
+grow_horizontal = 2
+grow_vertical = 0
 scale = Vector2(3, 3)
 size_flags_horizontal = 4
 size_flags_vertical = 4
@@ -374,6 +383,23 @@ grow_horizontal = 0
 grow_vertical = 1
 rotation = 0.2617994
 player = NodePath("../..")
+
+[node name="Skillpoints" type="Label" parent="HUD" unique_id=1887595185]
+offset_left = 8.0
+offset_top = 43.41
+offset_right = 224.00043
+offset_bottom = 142.40988
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 1, 0, 1)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 5
+theme_override_fonts/font = ExtResource("19_0grde")
+theme_override_font_sizes/font_size = 25
+text = "SkillPoints:"
+horizontal_alignment = 1
 
 [node name="invincibility_timer" type="Timer" parent="." unique_id=1647260161]
 wait_time = 0.4

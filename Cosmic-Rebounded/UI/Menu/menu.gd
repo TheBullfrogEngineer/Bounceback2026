@@ -34,6 +34,7 @@ signal resume_requested
 
 @onready var mobility_tree: Panel = %MobilityTree
 @onready var offense_tree: Panel = %"Offense Tree"
+@onready var defense_tree: Panel = %"Defense Tree"
 
 
 var menu_color = Color("ffffffff")
@@ -268,3 +269,10 @@ func _on_upgrade_offense_pressed() -> void:
 	offense_tree.visible = true
 	select_sfx.play()
 	menu_label.text = "Offense"
+
+
+func _on_upgrade_defense_pressed() -> void:
+	skilltrees_panel.visible = false
+	defense_tree.visible = true
+	select_sfx.play()
+	menu_label.text = "Defense"

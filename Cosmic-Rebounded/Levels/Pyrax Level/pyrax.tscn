@@ -8,6 +8,7 @@
 [ext_resource type="Script" uid="uid://u6gq3mopm0mq" path="res://Levels/Template Parts/camera_shake.gd" id="6_cudl1"]
 [ext_resource type="Script" uid="uid://opjxvpnarp6u" path="res://Levels/Pyrax Level/time_left.gd" id="7_5vdgb"]
 [ext_resource type="PackedScene" uid="uid://clu42du2dffit" path="res://Entities/Player/triangle.tscn" id="8_8x16s"]
+[ext_resource type="FontFile" uid="uid://cvnffk7tyys7h" path="res://Assets/Textures/ui/fonts/space_age/space age.ttf" id="8_a4g3s"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_tkwc8"]
 shader = ExtResource("1_8x16s")
@@ -131,14 +132,35 @@ position_smoothing_enabled = true
 position_smoothing_speed = 10.0
 script = ExtResource("6_cudl1")
 
-[node name="Time Left" type="Node" parent="camera" unique_id=1805746265]
+[node name="Time Left" type="Node" parent="camera" unique_id=1805746265 node_paths=PackedStringArray("player")]
 script = ExtResource("7_5vdgb")
+player = NodePath("../../Triangle")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="camera/Time Left" unique_id=285431983]
 
 [node name="Label" type="Label" parent="camera/Time Left/CanvasLayer" unique_id=1500949402]
-offset_right = 40.0
-offset_bottom = 16.0
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -268.9
+offset_top = -88.19501
+offset_right = 245.09998
+offset_bottom = -53.195007
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 4
+theme_override_constants/shadow_outline_size = 4
+theme_override_fonts/font = ExtResource("8_a4g3s")
+theme_override_font_sizes/font_size = 36
+text = "Survive: 30seconds"
+horizontal_alignment = 1
 
 [node name="Triangle" parent="." unique_id=669404060 node_paths=PackedStringArray("camera") instance=ExtResource("8_8x16s")]
 camera = NodePath("../camera")
