@@ -7,6 +7,12 @@
 [ext_resource type="Texture2D" uid="uid://2q7wwu40r3k8" path="res://Assets/Textures/Planets and Stuff/Pyrax.png" id="4_xdscm"]
 [ext_resource type="PackedScene" uid="uid://d263dfso6pxwe" path="res://UI/HUD/Waypoints/waypoint_marker.tscn" id="5_5e7b7"]
 [ext_resource type="PackedScene" uid="uid://clu42du2dffit" path="res://Entities/Player/triangle.tscn" id="6_xxqy0"]
+[ext_resource type="Script" uid="uid://i0w4ld37ajox" path="res://Levels/Lobby/cryax.gd" id="7_478yy"]
+[ext_resource type="Texture2D" uid="uid://7gijjnumbc42" path="res://Assets/Textures/Planets and Stuff/Cyrax.png" id="7_hrp2l"]
+[ext_resource type="Texture2D" uid="uid://bv0ky3wdxrmru" path="res://Assets/Textures/Planets and Stuff/Toxaris.png" id="8_62d5x"]
+[ext_resource type="Script" uid="uid://bm6unn14f8qwc" path="res://Levels/Lobby/toxaris.gd" id="9_5t178"]
+[ext_resource type="Texture2D" uid="uid://cae82si8xcwlx" path="res://Assets/Textures/Planets and Stuff/Blackhole.png" id="9_55sts"]
+[ext_resource type="Script" uid="uid://wmraiuuq2jsa" path="res://Levels/Lobby/black_hole.gd" id="9_62d5x"]
 [ext_resource type="Texture2D" uid="uid://clmk613frlouq" path="res://Assets/Textures/Planets and Stuff/Asteroid.png" id="9_xdscm"]
 [ext_resource type="PackedScene" uid="uid://dqti32tgx54ub" path="res://UI/Menu/pause_menu.tscn" id="10_xdscm"]
 [ext_resource type="Script" uid="uid://u6gq3mopm0mq" path="res://Levels/Template Parts/camera_shake.gd" id="25_013ry"]
@@ -85,64 +91,100 @@ animations = [{
 [sub_resource type="CircleShape2D" id="CircleShape2D_xdscm"]
 radius = 80.4
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_478yy"]
+atlas = ExtResource("7_hrp2l")
+region = Rect2(0, 0, 250, 175)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5t178"]
+atlas = ExtResource("7_hrp2l")
+region = Rect2(250, 0, 250, 175)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p3s4n"]
+atlas = ExtResource("7_hrp2l")
+region = Rect2(500, 0, 250, 175)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cr52y"]
+atlas = ExtResource("7_hrp2l")
+region = Rect2(750, 0, 250, 175)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tuf3o"]
+atlas = ExtResource("7_hrp2l")
+region = Rect2(0, 175, 250, 175)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w0eoa"]
+atlas = ExtResource("7_hrp2l")
+region = Rect2(250, 175, 250, 175)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tcapm"]
+atlas = ExtResource("7_hrp2l")
+region = Rect2(500, 175, 250, 175)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k53no"]
+atlas = ExtResource("7_hrp2l")
+region = Rect2(750, 175, 250, 175)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_5e7b7"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_r50g8")
+"texture": SubResource("AtlasTexture_478yy")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_1tyf7")
+"texture": SubResource("AtlasTexture_5t178")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_2uni1")
+"texture": SubResource("AtlasTexture_p3s4n")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_xrkt0")
+"texture": SubResource("AtlasTexture_cr52y")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_v025o")
+"texture": SubResource("AtlasTexture_tuf3o")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_mh5bn")
+"texture": SubResource("AtlasTexture_w0eoa")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_cax11")
+"texture": SubResource("AtlasTexture_tcapm")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_71c17")
+"texture": SubResource("AtlasTexture_k53no")
 }],
 "loop": 1,
 "name": &"default",
 "speed": 4.0
 }]
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_ebdqm"]
+atlas = ExtResource("8_62d5x")
+region = Rect2(0, 0, 530, 371)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_chhfi"]
+atlas = ExtResource("8_62d5x")
+region = Rect2(530, 0, 530, 371)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vl1vd"]
+atlas = ExtResource("8_62d5x")
+region = Rect2(1060, 0, 530, 371)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gt7et"]
+atlas = ExtResource("8_62d5x")
+region = Rect2(1590, 0, 530, 371)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_hrp2l"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_r50g8")
+"texture": SubResource("AtlasTexture_ebdqm")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_1tyf7")
+"texture": SubResource("AtlasTexture_chhfi")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_2uni1")
+"texture": SubResource("AtlasTexture_vl1vd")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_xrkt0")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_v025o")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_mh5bn")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_cax11")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_71c17")
+"texture": SubResource("AtlasTexture_gt7et")
 }],
 "loop": 1,
 "name": &"default",
@@ -152,32 +194,36 @@ animations = [{
 [sub_resource type="CircleShape2D" id="CircleShape2D_5e7b7"]
 radius = 80.4
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_vyrd0"]
+atlas = ExtResource("9_55sts")
+region = Rect2(0, 0, 543, 724)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pyxg6"]
+atlas = ExtResource("9_55sts")
+region = Rect2(543, 0, 543, 724)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rqfhm"]
+atlas = ExtResource("9_55sts")
+region = Rect2(1086, 0, 543, 724)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_euora"]
+atlas = ExtResource("9_55sts")
+region = Rect2(1629, 0, 543, 724)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_xxqy0"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_r50g8")
+"texture": SubResource("AtlasTexture_vyrd0")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_1tyf7")
+"texture": SubResource("AtlasTexture_pyxg6")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_2uni1")
+"texture": SubResource("AtlasTexture_rqfhm")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_xrkt0")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_v025o")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_mh5bn")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_cax11")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_71c17")
+"texture": SubResource("AtlasTexture_euora")
 }],
 "loop": 1,
 "name": &"default",
@@ -200,7 +246,7 @@ texture = ExtResource("2_uo056")
 stretch_mode = 1
 
 [node name="Pyrax" type="Node2D" parent="." unique_id=1725034579]
-position = Vector2(9655, -7740.0005)
+position = Vector2(15580.001, -7981)
 scale = Vector2(5, 5)
 script = ExtResource("3_uo056")
 
@@ -223,8 +269,9 @@ player = NodePath("../../Triangle")
 planet = NodePath("..")
 
 [node name="Cryax" type="Node2D" parent="." unique_id=662875486]
-position = Vector2(-12526, 10987)
+position = Vector2(-16435, 13388.001)
 scale = Vector2(5, 5)
+script = ExtResource("7_478yy")
 
 [node name="Area2D" type="Area2D" parent="Cryax" unique_id=117990271]
 
@@ -235,6 +282,7 @@ shape = SubResource("CircleShape2D_xdscm")
 position = Vector2(1.3999779, 2.000084)
 scale = Vector2(1.1302847, 1.1302847)
 sprite_frames = SubResource("SpriteFrames_5e7b7")
+frame_progress = 0.6404982
 
 [node name="WaypointMarker" parent="Cryax" unique_id=803858590 node_paths=PackedStringArray("player", "planet") instance=ExtResource("5_5e7b7")]
 position = Vector2(0, -100)
@@ -244,8 +292,9 @@ player = NodePath("../../Triangle")
 planet = NodePath("..")
 
 [node name="Toxaris" type="Node2D" parent="." unique_id=1134186191]
-position = Vector2(12032, 14543)
+position = Vector2(15340.001, 13492)
 scale = Vector2(5, 5)
+script = ExtResource("9_5t178")
 
 [node name="Area2D" type="Area2D" parent="Toxaris" unique_id=2026714855]
 
@@ -253,9 +302,10 @@ scale = Vector2(5, 5)
 shape = SubResource("CircleShape2D_4ayxd")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Toxaris/Area2D" unique_id=1880890931]
-position = Vector2(1.3999779, 2.000084)
-scale = Vector2(1.1302847, 1.1302847)
+position = Vector2(0.5999603, 2.0000658)
+scale = Vector2(0.552204, 0.552204)
 sprite_frames = SubResource("SpriteFrames_hrp2l")
+frame_progress = 0.96583915
 
 [node name="WaypointMarker" parent="Toxaris" unique_id=1125288020 node_paths=PackedStringArray("player", "planet") instance=ExtResource("5_5e7b7")]
 position = Vector2(0, -100)
@@ -265,8 +315,9 @@ player = NodePath("../../Triangle")
 planet = NodePath("..")
 
 [node name="Black Hole" type="Node2D" parent="." unique_id=1442734788]
-position = Vector2(5000, 14543)
+position = Vector2(-15979.998, -7870.998)
 scale = Vector2(5, 5)
+script = ExtResource("9_62d5x")
 
 [node name="Area2D" type="Area2D" parent="Black Hole" unique_id=1482389277]
 
@@ -274,9 +325,10 @@ scale = Vector2(5, 5)
 shape = SubResource("CircleShape2D_5e7b7")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Black Hole/Area2D" unique_id=1330714718]
-position = Vector2(1.3999779, 2.000084)
-scale = Vector2(1.1302847, 1.1302847)
+position = Vector2(0.399961, 5.4000063)
+scale = Vector2(0.48399463, 0.48399472)
 sprite_frames = SubResource("SpriteFrames_xxqy0")
+frame_progress = 0.97352254
 
 [node name="WaypointMarker" parent="Black Hole" unique_id=881980274 node_paths=PackedStringArray("player", "planet") instance=ExtResource("5_5e7b7")]
 position = Vector2(0, -100)
