@@ -142,22 +142,22 @@ screen_margin = 90.0
 player = NodePath("../../Triangle")
 planet = NodePath("..")
 
-[node name="Aquarius" type="Node2D" parent="." unique_id=1134186191]
+[node name="Toxaris" type="Node2D" parent="." unique_id=1134186191]
 position = Vector2(12032, 14543)
 scale = Vector2(5, 5)
 
-[node name="Area2D" type="Area2D" parent="Aquarius" unique_id=2026714855]
+[node name="Area2D" type="Area2D" parent="Toxaris" unique_id=2026714855]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Aquarius/Area2D" unique_id=463947177]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Toxaris/Area2D" unique_id=463947177]
 shape = SubResource("CircleShape2D_4ayxd")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Aquarius/Area2D" unique_id=1880890931]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Toxaris/Area2D" unique_id=1880890931]
 position = Vector2(1.3999779, 2.000084)
 scale = Vector2(1.1302847, 1.1302847)
 sprite_frames = SubResource("SpriteFrames_77k6c")
 frame_progress = 0.32209024
 
-[node name="WaypointMarker" parent="Aquarius" unique_id=1125288020 node_paths=PackedStringArray("player", "planet") instance=ExtResource("5_5e7b7")]
+[node name="WaypointMarker" parent="Toxaris" unique_id=1125288020 node_paths=PackedStringArray("player", "planet") instance=ExtResource("5_5e7b7")]
 position = Vector2(0, -100)
 scale = Vector2(5, 5)
 screen_margin = 90.0
