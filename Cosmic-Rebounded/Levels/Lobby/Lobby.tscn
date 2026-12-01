@@ -117,10 +117,42 @@ animations = [{
 "speed": 4.0
 }]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_xxqy0"]
+[sub_resource type="SpriteFrames" id="SpriteFrames_hrp2l"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r50g8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1tyf7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2uni1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xrkt0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v025o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mh5bn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cax11")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_71c17")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 4.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_5e7b7"]
 radius = 80.4
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_hrp2l"]
+[sub_resource type="SpriteFrames" id="SpriteFrames_xxqy0"]
 animations = [{
 "frames": [{
 "duration": 1.0,
@@ -226,6 +258,27 @@ scale = Vector2(1.1302847, 1.1302847)
 sprite_frames = SubResource("SpriteFrames_hrp2l")
 
 [node name="WaypointMarker" parent="Toxaris" unique_id=1125288020 node_paths=PackedStringArray("player", "planet") instance=ExtResource("5_5e7b7")]
+position = Vector2(0, -100)
+scale = Vector2(5, 5)
+screen_margin = 90.0
+player = NodePath("../../Triangle")
+planet = NodePath("..")
+
+[node name="Black Hole" type="Node2D" parent="." unique_id=1442734788]
+position = Vector2(5000, 14543)
+scale = Vector2(5, 5)
+
+[node name="Area2D" type="Area2D" parent="Black Hole" unique_id=1482389277]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Black Hole/Area2D" unique_id=1182567126]
+shape = SubResource("CircleShape2D_5e7b7")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Black Hole/Area2D" unique_id=1330714718]
+position = Vector2(1.3999779, 2.000084)
+scale = Vector2(1.1302847, 1.1302847)
+sprite_frames = SubResource("SpriteFrames_xxqy0")
+
+[node name="WaypointMarker" parent="Black Hole" unique_id=881980274 node_paths=PackedStringArray("player", "planet") instance=ExtResource("5_5e7b7")]
 position = Vector2(0, -100)
 scale = Vector2(5, 5)
 screen_margin = 90.0
