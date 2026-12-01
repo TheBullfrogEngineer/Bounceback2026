@@ -1,10 +1,11 @@
 extends CharacterBody2D
 
+@export var explosion : PackedScene
 @export var camera: Camera2D
-@export var speed = 750.0
-@export var dash_speed = 1050
-@export var friction = 200
-@export var bounce_speed_retention = 0.9
+@export var speed: float = 650.0
+@export var dash_speed: int = 1050
+@export var friction: int = 200
+@export var bounce_speed_retention: float = 0.9
 @export var max_hp: int = 100
 @export var enemy_scene: PackedScene
 @onready var spawn_location: PathFollow2D = $Path2D/PathFollow2D
@@ -25,7 +26,33 @@ var dashing = false
 var direction: Vector2 = Vector2.ZERO
 var dash_direction: Vector2 = Vector2.RIGHT
 var can_move = true
-var can_dash = true
+var can_dash = false
+var can_dashI = true
+var can_bounce = false
+var can_speedI = true
+var can_speedII = true
+var can_speedIII = true
+var can_retentionI = true
+var can_retentionII = true
+var can_retentionIII = true
+var can_bulletI = true
+var can_enduranceI = true
+var can_bulletII = true
+var can_enduranceII = true
+var can_bulletIII = true
+var can_enduranceIII = true
+var exploding = false
+var dash_cooldown = 3.5
+var can_explode = false
+var can_backlashI = true
+var can_backlashII = true
+var can_backlashIII = true
+var can_reboundI = true
+var can_reboundII = true
+var can_reboundIII = true
+var chance = 0.0
+var can_explosivityI = true
+var can_explosivityII = true
 
 var combo = 0
 var invincible = false
@@ -37,13 +64,15 @@ const STUN_SOUNDS := [
 	preload("res://Assets/Audio/SFX/Player/sfx_player_stunned.wav"),
 ]
 
+func random(percent):
+	return randf() < (percent / 100)
 
 func _ready() -> void:
 	add_to_group("player")
 	hp = max_hp
 	healthbar.init_health(hp)
 	dir = (get_global_mouse_position() - global_position).normalized()
-
+	$"HUD/Explosion Cooldown".visible = false
 var dir = Vector2.ZERO
 var input = "a"
 
@@ -57,6 +86,76 @@ func _process(delta: float) -> void:
 
 @warning_ignore("unused_parameter")
 func _physics_process(delta: float) -> void:
+	$"HUD/Explosion Cooldown/Panel/Cooldown".text = "%.2f" %$"explosion cooldown".time_left
+	if Levelmanager.Bounce:
+		can_bounce = true
+	if Levelmanager.Dash and can_dashI:
+		can_dashI = false
+		can_dash = true
+	if Levelmanager.SpeedI and can_speedI:
+		can_speedI = false
+		speed *= 1.25
+	if Levelmanager.SpeedII and can_speedII:
+		can_speedII = false
+		speed *= 1.25
+	if Levelmanager.SpeedIII and can_speedIII:
+		can_speedIII = false
+		speed *= 1.25
+	if Levelmanager.BulletI and can_bulletI: 
+		can_bulletI = false
+		dash_speed = 1250
+	if Levelmanager.BulletII and can_bulletII: 
+		can_bulletII = false
+		dash_speed = 1500
+	if Levelmanager.BulletIII and can_bulletIII: 
+		can_bulletIII = false
+		dash_speed = 2000
+	if Levelmanager.EnduranceI and can_enduranceI:
+		can_enduranceI = false
+		$dash_timer.wait_time += 1
+	if Levelmanager.EnduranceII and can_enduranceII:
+		can_enduranceII = false
+		$dash_timer.wait_time += 2
+	if Levelmanager.EnduranceIII and can_enduranceIII:
+		can_enduranceIII = false
+		$dash_timer.wait_time += 3
+	if Levelmanager.RetentionI and can_retentionI:
+		can_retentionI = false
+		bounce_speed_retention += 0.2
+	if Levelmanager.RetentionII and can_retentionII:
+		can_retentionII = false
+		bounce_speed_retention += 0.2
+	if Levelmanager.RetentionIII and can_retentionIII:
+		can_retentionIII = false
+		bounce_speed_retention += 0.2
+	if Levelmanager.BacklashI and can_backlashI:
+		can_backlashI = false
+		chance = 15.0
+	if Levelmanager.BacklashII and can_backlashII:
+		can_backlashII = false
+		chance = 30.0
+	if Levelmanager.BacklashIII and can_backlashIII:
+		can_backlashIII = false
+		chance = 50.0
+	if Levelmanager.ReboundI and can_reboundI:
+		can_reboundI = false
+		dash_cooldown -= 1
+	if Levelmanager.ReboundII and can_reboundII:
+		can_reboundII = false
+		dash_cooldown -= 1
+	if Levelmanager.ReboundIII and can_reboundIII:
+		can_reboundIII = false
+		dash_cooldown -= 0.9
+	if Levelmanager.ExplosivityI and can_explosivityI:
+		can_explosivityI = false
+		$"HUD/Explosion Cooldown".visible = true
+		can_explode = true
+	if Levelmanager.ExplosivityII and can_explosivityII:
+		can_explosivityII = false
+		$"Explosion Radius".shape.radius = 1500.0
+	if Levelmanager.ExplosivityIII:
+		$"Explosion Radius".shape.radius = 2000.0
+		$"explosion cooldown".wait_time = 2.5
 	var controller_dir := Input.get_vector("left", "right", "up", "down")
 	if controller_dir != Vector2.ZERO and (input == "a" or input == "c"):
 		dir = controller_dir
@@ -64,13 +163,14 @@ func _physics_process(delta: float) -> void:
 		dir = (get_global_mouse_position() - global_position).normalized()
 	if Input.is_action_just_pressed("dash") and can_dash and can_move:
 		dashing = true
-		dash_direction = dir
-		rotation = dash_direction.angle()
 		$DashSound.play()
 		can_dash = false
 		$dash_timer.start()
+		$dash_cooldown.wait_time = ($dash_timer.wait_time) + dash_cooldown
 		$dash_cooldown.start()
-		
+	
+	if Input.is_action_just_pressed("skill_3") and can_explode:
+		explode()
 
 	if can_move:
 		if Input.is_action_pressed("propel"):
@@ -78,30 +178,40 @@ func _physics_process(delta: float) -> void:
 		else:
 			velocity = velocity.move_toward(Vector2.ZERO, friction * delta)
 		if dashing:
-			velocity = dash_speed * dash_direction
+			velocity = dash_speed * dir
 			$Sprite2D.animation = "Dashing"
 		elif knockback_lock:
 			velocity = velocity.move_toward(Vector2.ZERO, friction * delta)
 		elif bounce_lock:
 			velocity = velocity.move_toward(Vector2.ZERO, friction * delta)
 	else:
-		velocity = Vector2.ZERO
-
+		velocity = velocity.move_toward(Vector2.ZERO, friction * delta)
+		
 	var collision := move_and_collide(velocity * delta)
-	if collision:
+	if collision and can_bounce == true:
 		velocity = velocity.bounce(collision.get_normal()) * bounce_speed_retention
 		dash_direction = velocity.normalized()
 		rotation = dash_direction.angle()
-		dashing = false
-		bounce_lock = true
 		$%Effects.play("Bounce")
 		_play_bounce()
-		get_tree().create_timer(bounce_lock_duration).timeout.connect(func(): bounce_lock = false)
+	@warning_ignore("unused_variable")
 	var impact_velocity := velocity
 	move_and_slide()
 	_handle_wall_collisions()
 	#Check this for slide bounce
 
+func explode():
+	can_explode = false
+	exploding = true
+	$"Explosion Radius".disabled = false
+	$"explosion timer".start()
+	$"explosion cooldown".start()
+	$"HUD/Explosion Cooldown/Panel".visible = true
+	var _particle = explosion.instantiate()
+	_particle.position = global_position
+	_particle.rotation = global_rotation
+	_particle.emitting = true
+	get_tree().current_scene.add_child(_particle)
 
 func _handle_wall_collisions() -> void:
 	for i in get_slide_collision_count():
@@ -114,10 +224,12 @@ func _handle_wall_collisions() -> void:
 			dash_direction = velocity.normalized()
 			rotation = dash_direction.angle()
 			_play_bounce()
-			if dashing:
+			if dashing or exploding:
+				_kill_enemy(collider)
+			elif random(chance):
 				_kill_enemy(collider)
 			else:
-				take_damage(1)
+				take_damage(15)
 		break
 
 func _play_bounce() -> void:
@@ -127,6 +239,7 @@ func _play_bounce() -> void:
 
 func _kill_enemy(enemy: Node) -> void:
 	%Effects.play("Kill")
+	@warning_ignore("unused_variable")
 	var origin: Vector2 = enemy.global_position
 	if enemy.has_method("die"):
 		combo += 1
@@ -203,3 +316,18 @@ func _on_enemy_spawn_timer_timeout() -> void:
 
 func _on_invincibility_timer_timeout() -> void:
 	invincible = false
+
+
+func _on_explosion_timer_timeout() -> void:
+	$"Explosion Radius".disabled = true
+	exploding = false
+
+
+func _on_explosion_body_entered(body: Node2D) -> void:
+	if body.is_in_group("enemy"):
+		_kill_enemy(body)
+
+
+func _on_explosion_cooldown_timeout() -> void:
+	can_explode = true
+	$"HUD/Explosion Cooldown/Panel".visible = false

@@ -33,6 +33,7 @@ signal resume_requested
 @export var sfx_audio_bus: String
 
 @onready var mobility_tree: Panel = %MobilityTree
+@onready var offense_tree: Panel = %"Offense Tree"
 
 
 var menu_color = Color("ffffffff")
@@ -260,3 +261,10 @@ func _on_upgrade_mobility_pressed() -> void:
 	mobility_tree.visible = true
 	select_sfx.play()
 	menu_label.text = "Mobility"
+
+
+func _on_upgrade_offense_pressed() -> void:
+	skilltrees_panel.visible = false
+	offense_tree.visible = true
+	select_sfx.play()
+	menu_label.text = "Offense"

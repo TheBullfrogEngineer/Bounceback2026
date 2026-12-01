@@ -6,20 +6,23 @@ class_name SkillNode
 @onready var panel: Panel = $Panel
 @onready var label: Label = $MarginContainer/Label
 @onready var line_2d: Line2D = $Line2D
-@onready var description: Label = $Description
-
+@export var description: Label
+@export var title: Label
 
 func _ready():
 	level = data.start_level
 	label.text = str(level) + "/" + str(data.max_level)
 	description.text = data.description
+	title.text = data.skill
 	texture_normal = data.texture
 	description.visible = false
+	title.visible = false
 	if get_parent() is SkillNode:
 		line_2d.add_point(global_position + size/2)
 		line_2d.add_point(get_parent().global_position + size/2)
 	if level == 1:
 		panel.size.y -= 40
+
 
 var level : int = 0:
 	set(value):
@@ -30,18 +33,77 @@ func _on_pressed() -> void:
 	level = min(level+1, data.max_level)
 	panel.size.y -= (40/data.max_level)
 	panel.position.y += (40/data.max_level)
-	
 	line_2d.default_color = Color(0.0, 0.759, 0.226, 1.0)
-	
-	var skills = get_children()
-	for skill in skills:
-		if skill is SkillNode and level == data.max_level:
-			skill.disabled = false
-
+	if level == data.max_level:
+		for skill in get_children():
+			if skill is SkillNode:
+				skill.disabled = false
+		match data.skill:
+		# Mobility.
+			# Thrust Upgrades.
+			"Speed I":
+				Levelmanager.SpeedI = true
+			"Speed II":
+				Levelmanager.SpeedII = true
+			"Speed III":
+				Levelmanager.SpeedIII = true
+			# Bounce Upgrades.
+			"Bounce":
+				Levelmanager.Bounce = true
+			"Retention I":
+				Levelmanager.RetentionI = true
+			"Retention II":
+				Levelmanager.RetentionII = true
+			"Retention III":
+				Levelmanager.RetentionIII = true
+			
+		# Offense
+			"Dash":
+				Levelmanager.Dash = true
+			# Dash Speed Upgrades.
+			"Bullet I":
+				Levelmanager.BulletI = true
+			"Bullet II":
+				Levelmanager.BulletII = true
+			"Bullet III":
+				Levelmanager.BulletIII = true
+			# Dash Duration Upgrades.
+			"Endurance I":
+				Levelmanager.EnduranceI = true
+			"Endurance II":
+				Levelmanager.EnduranceII = true
+			"Endurance III":
+				Levelmanager.EnduranceIII = true
+			# Thorns Upgrades:
+			"Backlash I":
+				Levelmanager.BacklashI = true
+			"Backlash II":
+				Levelmanager.BacklashII = true
+			"Backlash III":
+				Levelmanager.BacklashIII = true
+			# Dash Cooldown Upgrades.
+			"Rebound I":
+				Levelmanager.ReboundI = true
+			"Rebound II":
+				Levelmanager.ReboundII = true
+			"Rebound III":
+				Levelmanager.ReboundIII = true
+			# Explosive Upgrades.
+			"Explosivity I":
+				Levelmanager.ExplosivityI = true
+			"Explosivity II":
+				Levelmanager.ExplosivityII = true
+			"Explosivity III":
+				Levelmanager.ExplosivityIII = true
+			
 
 func _on_mouse_entered() -> void:
+	description.text = data.description
+	title.text = data.skill
 	description.visible = true
+	title.visible = true
 
 
 func _on_mouse_exited() -> void:
 	description.visible = false
+	title.visible = false

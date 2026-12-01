@@ -13,6 +13,9 @@
 [ext_resource type="Texture2D" uid="uid://dlxa015m1e1t1" path="res://Assets/Textures/Effects/Bounce3.png" id="9_n3j46"]
 [ext_resource type="Texture2D" uid="uid://dvxb2w0hifns6" path="res://Assets/Textures/Effects/Null.png" id="9_p1awi"]
 [ext_resource type="AudioStream" uid="uid://obgrkrd0cca3" path="res://Assets/Audio/SFX/Player/sfx_player_damaged.wav" id="13_mefwt"]
+[ext_resource type="PackedScene" uid="uid://ch0q8re1wcxmc" path="res://explosion.tscn" id="17_ilyy0"]
+[ext_resource type="Texture2D" uid="uid://bn1525ulmm017" path="res://Assets/Textures/icon.svg" id="18_jxuot"]
+[ext_resource type="FontFile" uid="uid://cvnffk7tyys7h" path="res://Assets/Textures/ui/fonts/space_age/space age.ttf" id="19_0grde"]
 [ext_resource type="PackedScene" uid="uid://cjoleivo0bwd" path="res://UI/HUD/Healthbar/Healthbar.tscn" id="19_jxuot"]
 [ext_resource type="PackedScene" uid="uid://6g7mdpoxiv0h" path="res://UI/HUD/XpBar/Xpbar.tscn" id="20_0grde"]
 [ext_resource type="PackedScene" uid="uid://db862s4lyyo60" path="res://UI/HUD/ComboSystem/combos.tscn" id="21_r1fon"]
@@ -199,10 +202,15 @@ _data = {
 }
 point_count = 4
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_4ayxd"]
+radius = 1000.0
+
 [node name="Triangle" type="CharacterBody2D" unique_id=669404060]
-collision_layer = 65535
+collision_layer = 65531
 collision_mask = 65535
 script = ExtResource("1_jxuot")
+explosion = ExtResource("17_ilyy0")
+dash_speed = 1000
 enemy_scene = ExtResource("2_stoj2")
 
 [node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=1606221345]
@@ -219,6 +227,7 @@ flip_h = true
 wait_time = 0.5
 
 [node name="dash_cooldown" type="Timer" parent="." unique_id=1388899622]
+wait_time = 3.1
 
 [node name="bouncebox" type="CollisionPolygon2D" parent="." unique_id=520423963]
 position = Vector2(1, 0.7168244)
@@ -267,6 +276,74 @@ curve = SubResource("Curve2D_stoj2")
 
 [node name="HUD" type="CanvasLayer" parent="." unique_id=1023106954]
 
+[node name="Explosion Cooldown" type="Sprite2D" parent="HUD" unique_id=52446974]
+position = Vector2(1113, 654)
+scale = Vector2(0.515, 0.515)
+texture = ExtResource("18_jxuot")
+
+[node name="Panel" type="Panel" parent="HUD/Explosion Cooldown" unique_id=128364779]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -134.0
+offset_top = -134.0
+offset_right = 6.0
+offset_bottom = 6.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Cooldown" type="Label" parent="HUD/Explosion Cooldown/Panel" unique_id=1924885390]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -81.5
+offset_top = -32.78
+offset_right = 81.5
+offset_bottom = 66.22009
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 1, 0, 1)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 5
+theme_override_fonts/font = ExtResource("19_0grde")
+theme_override_font_sizes/font_size = 63
+text = "5.0"
+horizontal_alignment = 1
+
+[node name="Label" type="Label" parent="HUD/Explosion Cooldown" unique_id=279463585]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -145.5
+offset_top = 0.42500305
+offset_right = 17.5
+offset_bottom = 99.42499
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 1, 0, 1)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 5
+theme_override_fonts/font = ExtResource("19_0grde")
+theme_override_font_sizes/font_size = 63
+text = "\"E\""
+horizontal_alignment = 1
+
 [node name="Healthbar" parent="HUD" unique_id=1297563292 instance=ExtResource("19_jxuot")]
 offset_left = 15.0
 offset_top = 15.0
@@ -305,8 +382,20 @@ wait_time = 0.4
 wait_time = 3.0
 one_shot = true
 
+[node name="Explosion Radius" type="CollisionShape2D" parent="." unique_id=1084321000]
+shape = SubResource("CircleShape2D_4ayxd")
+disabled = true
+
+[node name="explosion timer" type="Timer" parent="." unique_id=1459286784]
+wait_time = 0.3
+
+[node name="explosion cooldown" type="Timer" parent="." unique_id=1872965957]
+wait_time = 5.0
+
 [connection signal="timeout" from="dash_timer" to="." method="_on_dash_timer_timeout"]
 [connection signal="timeout" from="dash_cooldown" to="." method="_on_dash_cooldown_timeout"]
 [connection signal="timeout" from="Enemy Spawn Timer" to="." method="_on_enemy_spawn_timer_timeout"]
 [connection signal="timeout" from="invincibility_timer" to="." method="_on_invincibility_timer_timeout"]
 [connection signal="timeout" from="combo_timer" to="HUD/Combo" method="_on_combo_timer_timeout"]
+[connection signal="timeout" from="explosion timer" to="." method="_on_explosion_timer_timeout"]
+[connection signal="timeout" from="explosion cooldown" to="." method="_on_explosion_cooldown_timeout"]

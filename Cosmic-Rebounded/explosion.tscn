@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://ch0q8re1wcxmc"]
+
+[sub_resource type="Curve" id="Curve_lqlvn"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.49025977, 0.8202847), 0.0, 0.0, 0, 0, Vector2(0.8798702, 0.6103203), 0.0, 0.0, 0, 0, Vector2(1, 0.63435376), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="CurveTexture" id="CurveTexture_w4wm1"]
+curve = SubResource("Curve_lqlvn")
+
+[sub_resource type="Gradient" id="Gradient_w5wj6"]
+offsets = PackedFloat32Array(0, 0.0017793594, 0.106761575, 0.34163702, 0.6049822, 0.8647687, 1)
+colors = PackedColorArray(1, 0.62352943, 0.07450981, 0.14117648, 1, 0, 0.12156863, 1, 1, 1, 0, 1, 1, 0.5921569, 0.2627451, 1, 0.54518306, 0, 0.044941865, 1, 0.25768462, 0.16000074, 0.031243572, 1, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_dim44"]
+gradient = SubResource("Gradient_w5wj6")
+width = 259
+
+[sub_resource type="Curve" id="Curve_7rj46"]
+_limits = [0.0, 100.0, 0.0, 1.0]
+_data = [Vector2(0, 48.333336), 0.0, 0.0, 0, 0, Vector2(1, 100), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_rddtw"]
+curve = SubResource("Curve_7rj46")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_ggs6p"]
+lifetime_randomness = 0.17
+particle_flag_disable_z = true
+spread = 180.0
+initial_velocity_min = 80.0
+initial_velocity_max = 120.0
+gravity = Vector3(0, 0, 0)
+damping_min = 6.0000005
+damping_max = 12.000001
+damping_curve = SubResource("CurveTexture_rddtw")
+scale_min = 13.0
+scale_max = 20.0
+color_ramp = SubResource("GradientTexture1D_dim44")
+alpha_curve = SubResource("CurveTexture_w4wm1")
+
+[node name="explosion" type="GPUParticles2D" unique_id=1638129641]
+scale = Vector2(9.48, 9.48)
+amount = 500
+lifetime = 1.5
+one_shot = true
+speed_scale = 4.39
+explosiveness = 1.0
+randomness = 0.5
+process_material = SubResource("ParticleProcessMaterial_ggs6p")

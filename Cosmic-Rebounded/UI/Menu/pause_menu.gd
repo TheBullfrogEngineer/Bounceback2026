@@ -4,7 +4,6 @@ extends CanvasLayer
 ## Keeps processing while the tree is paused so the menu stays interactive.
 
 @onready var menu: Control = $Menu
-
 var is_paused: bool = false
 
 

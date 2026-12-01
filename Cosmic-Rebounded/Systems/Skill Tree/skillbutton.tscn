@@ -2,7 +2,6 @@
 
 [ext_resource type="Script" uid="uid://b20uh6olaff1c" path="res://Systems/Skill Tree/skillbutton.gd" id="2_w7ny1"]
 [ext_resource type="Script" uid="uid://4uf0x8nyt8at" path="res://Systems/Skill Tree/Mobility/MobilityData.gd" id="3_2jucl"]
-[ext_resource type="FontFile" uid="uid://cvnffk7tyys7h" path="res://Assets/Textures/ui/fonts/space_age/space age.ttf" id="3_k0l4j"]
 [ext_resource type="Texture2D" uid="uid://b0s0rnfpvp1kk" path="res://1hleft.png" id="3_kk34i"]
 
 [sub_resource type="Resource" id="Resource_3kw78"]
@@ -45,28 +44,6 @@ horizontal_alignment = 2
 top_level = true
 width = 3.0
 default_color = Color(0.13682577, 0.13682574, 0.13682571, 1)
-
-[node name="Description" type="Label" parent="." unique_id=1331882921]
-z_index = 5
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -61.182495
-offset_top = 32.329994
-offset_right = 150.8175
-offset_bottom = 55.33001
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
-theme_override_colors/font_outline_color = Color(0.26611602, 0.52934515, 0.26051822, 1)
-theme_override_constants/outline_size = 6
-theme_override_constants/shadow_outline_size = 13
-theme_override_fonts/font = ExtResource("3_k0l4j")
-text = "Max Health + 20%"
-horizontal_alignment = 1
 
 [connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
 [connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]

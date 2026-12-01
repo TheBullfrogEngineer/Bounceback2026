@@ -4,6 +4,41 @@ var pyrax = true
 var cryax = true
 var aquarius = true
 
+## Mobility Upgrades
+# Thrust Upgrades
+var Bounce = false
+var SpeedI = false
+var SpeedII = false
+var SpeedIII = false
+# Bounce Upgrades
+var RetentionI = false
+var RetentionII = false
+var RetentionIII = false
+## Offensive Upgrades
+var Dash = false
+# Dash Speed Upgrades
+var BulletI = false
+var BulletII = false
+var BulletIII = false
+# Dash Duration Upgrades
+var EnduranceI = false
+var EnduranceII = false
+var EnduranceIII = false
+# Thorns Upgrades
+var BacklashI = false
+var BacklashII = false
+var BacklashIII = false
+# Dash Cooldown Upgrades
+var ReboundI = false
+var ReboundII = false
+var ReboundIII = false
+# Explosive Upgrades
+var ExplosivityI = false
+var ExplosivityII = false
+var ExplosivityIII = false
+
+
+
 func toggle_pyrax():
 	pyrax = false
 	
@@ -34,4 +69,3 @@ func add_xp(amount):
 func reset_xp():
 	value = 0.0
 	level = 0
-	

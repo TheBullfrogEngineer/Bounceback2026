@@ -5,3 +5,4 @@ class_name MobilityData
 @export var max_level: int
 @export var texture: Texture2D
 @export var start_level: int
+@export var skill: String

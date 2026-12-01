@@ -18,20 +18,22 @@ func _ready() -> void:
 	camera = get_tree().get_first_node_in_group("camera")
 	
 func _physics_process(delta: float) -> void:
+	var overlappers = $Area2D.get_overlapping_bodies()
+	for body in overlappers:
+		if body.is_in_group("player"):
+			if player.dashing or player.exploding:
+				die()
+			elif player.random(player.chance) and can_damage:
+				can_damage = false
+				$Timer.start()
+				die()
+			elif can_damage:
+				can_damage = false
+				$Timer.start()
+				player.take_damage(5)
 	var direction = (player.global_position-global_position).normalized()
 	velocity = lerp(velocity, direction * speed, 8.5 * delta)
 	move_and_slide()
-
-
-func _on_area_2d_body_entered(body: Node2D) -> void:
-	if body == player:
-		if player.dashing:
-			die()
-		else:
-			if can_damage:
-				player.take_damage(25)
-				can_damage = false
-				$Timer.start()
 		
 func die():
 	Sfx.play(DEATH_SOUNDS.pick_random())

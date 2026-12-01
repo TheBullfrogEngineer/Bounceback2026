@@ -166,6 +166,14 @@ planet = NodePath("..")
 
 [node name="Triangle" parent="." unique_id=669404060 node_paths=PackedStringArray("camera") instance=ExtResource("6_xxqy0")]
 camera = NodePath("camera")
+speed = null
+friction = null
+bounce_speed_retention = null
+max_hp = null
+bounce_lock_duration = null
+vulnerable_knockback_force = null
+vulnerable_knockback_lock_duration = null
+vulnerable_invuln_duration = null
 
 [node name="camera" type="Camera2D" parent="Triangle" unique_id=204231866]
 zoom = Vector2(0.2, 0.2)
