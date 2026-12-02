@@ -1408,7 +1408,7 @@ scale = Vector2(5, 100)
 scale = Vector2(0.99999994, 0.99999994)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Borders/Left" unique_id=1342931446]
-position = Vector2(1533.2002, -6.03)
+position = Vector2(1533.2002, 18.240002)
 scale = Vector2(0.99999994, 1)
 shape = SubResource("RectangleShape2D_4ayxd")
 
@@ -1420,7 +1420,7 @@ scale = Vector2(5, -100)
 scale = Vector2(0.99999994, 0.99999994)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Borders/Right" unique_id=935595959]
-position = Vector2(-1592.6, 10.03)
+position = Vector2(-1592.6, -21.189995)
 scale = Vector2(0.99999994, 1.0000001)
 shape = SubResource("RectangleShape2D_4ayxd")
 
