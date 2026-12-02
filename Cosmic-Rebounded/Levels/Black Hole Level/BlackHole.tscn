@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://du3o3qw4u82cd"]
+
+[ext_resource type="PackedScene" uid="uid://clu42du2dffit" path="res://Entities/Player/triangle.tscn" id="1_wtneh"]
+[ext_resource type="Script" uid="uid://u6gq3mopm0mq" path="res://Levels/Template Parts/camera_shake.gd" id="2_4h1im"]
+[ext_resource type="Shader" uid="uid://bcbheywy8fm8p" path="res://Levels/Lobby/lobby.gdshader" id="3_cjpce"]
+[ext_resource type="Texture2D" uid="uid://bde63rs73cyux" path="res://Assets/Textures/Planets and Stuff/space_background_seamless_4x.png" id="4_6dn58"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_md4gi"]
+shader = ExtResource("3_cjpce")
+shader_parameter/SPEED = 0.025
+
+[node name="BlackHole" type="Node2D" unique_id=952566157]
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=385824685]
+repeat_size = Vector2(60202.348, 60203.14)
+repeat_times = 2
+
+[node name="TextureRect" type="TextureRect" parent="Parallax2D" unique_id=729376419]
+material = SubResource("ShaderMaterial_md4gi")
+offset_right = 61421.0
+offset_bottom = 61813.61
+texture = ExtResource("4_6dn58")
+stretch_mode = 1
+
+[node name="Triangle" parent="." unique_id=669404060 node_paths=PackedStringArray("camera") instance=ExtResource("1_wtneh")]
+position = Vector2(1604, 1534)
+camera = NodePath("camera")
+
+[node name="camera" type="Camera2D" parent="Triangle" unique_id=1432500536]
+zoom = Vector2(0.2, 0.2)
+position_smoothing_enabled = true
+position_smoothing_speed = 10.0
+script = ExtResource("2_4h1im")
