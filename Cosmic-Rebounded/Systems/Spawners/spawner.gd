@@ -1,5 +1,5 @@
 extends Node2D
-@onready var enemy_template: Node2D = get_node_or_null("../../Entities/Enemy")
+@export var enemy_template: Node2D
 @onready var timer: Timer = $Timer
 
 func _ready() -> void:

@@ -1,10 +1,12 @@
 [gd_scene format=3 uid="uid://bjm6wk8gpdfen"]
 
 [ext_resource type="Texture2D" uid="uid://bde63rs73cyux" path="res://Assets/Textures/Planets and Stuff/space_background_seamless_4x.png" id="1_durj5"]
+[ext_resource type="Script" uid="uid://dyv3451g0qtlo" path="res://Levels/Cyrax Level/cyrax.gd" id="1_w6asu"]
 [ext_resource type="PackedScene" uid="uid://clu42du2dffit" path="res://Entities/Player/triangle.tscn" id="2_xu85q"]
 [ext_resource type="Script" uid="uid://u6gq3mopm0mq" path="res://Levels/Template Parts/camera_shake.gd" id="3_w6asu"]
 [ext_resource type="Script" uid="uid://qyk8r6s4pjuo" path="res://Levels/Cyrax Level/cryax_level.gd" id="4_tr0yn"]
 [ext_resource type="Texture2D" uid="uid://7gijjnumbc42" path="res://Assets/Textures/Planets and Stuff/Cyrax.png" id="5_jtjr5"]
+[ext_resource type="FontFile" uid="uid://cvnffk7tyys7h" path="res://Assets/Textures/ui/fonts/space_age/space age.ttf" id="6_xu85q"]
 
 [sub_resource type="Shader" id="Shader_qi6f4"]
 code = "shader_type canvas_item;
@@ -85,7 +87,14 @@ animations = [{
 "speed": 4.0
 }]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_durj5"]
+size = Vector2(499.90994, 408.26004)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_xu85q"]
+load_path = "res://.godot/imported/Asteroid.png-83635fa126887af9f30428f43148d037.ctex"
+
 [node name="Cryax" type="Node2D" unique_id=262270423]
+script = ExtResource("1_w6asu")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=1790790645]
 material = SubResource("ShaderMaterial_5uwcc")
@@ -116,3 +125,183 @@ script = ExtResource("4_tr0yn")
 position = Vector2(1.3999778, 2.0000837)
 scale = Vector2(1.1302847, 1.1302847)
 sprite_frames = SubResource("SpriteFrames_btbhi")
+
+[node name="Borders" type="Node2D" parent="." unique_id=589219607]
+
+[node name="Top" type="StaticBody2D" parent="Borders" unique_id=1580865316]
+position = Vector2(0, 16000)
+scale = Vector2(100, 5)
+
+[node name="Top" type="Sprite2D" parent="Borders/Top" unique_id=1820077429]
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Borders/Top" unique_id=2101921598]
+position = Vector2(1.02, 631.515)
+scale = Vector2(0.99999994, 0.99999994)
+shape = SubResource("RectangleShape2D_durj5")
+
+[node name="Bottom" type="StaticBody2D" parent="Borders" unique_id=1537274383]
+position = Vector2(0, -16000)
+scale = Vector2(100, 5)
+
+[node name="Bottom" type="Sprite2D" parent="Borders/Bottom" unique_id=1452419292]
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Borders/Bottom" unique_id=260600330]
+position = Vector2(-0.25, 215.41)
+scale = Vector2(1.0000002, 0.99999994)
+shape = SubResource("RectangleShape2D_durj5")
+
+[node name="Left" type="StaticBody2D" parent="Borders" unique_id=473197554]
+position = Vector2(16000, 0)
+scale = Vector2(5, 100)
+
+[node name="Left" type="Sprite2D" parent="Borders/Left" unique_id=1751591380]
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Borders/Left" unique_id=486401382]
+position = Vector2(1533.2002, 18.240002)
+scale = Vector2(0.99999994, 1)
+shape = SubResource("RectangleShape2D_durj5")
+
+[node name="Right" type="StaticBody2D" parent="Borders" unique_id=2067738418]
+position = Vector2(-16000, 0)
+scale = Vector2(5, -100)
+
+[node name="Right" type="Sprite2D" parent="Borders/Right" unique_id=1352831613]
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Borders/Right" unique_id=437151994]
+position = Vector2(-1592.6, -21.189995)
+scale = Vector2(0.99999994, 1.0000001)
+shape = SubResource("RectangleShape2D_durj5")
+
+[node name="Asteroid Barrier" type="Node2D" parent="Borders" unique_id=376166783]
+
+[node name="Sprite2D" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=1825793769]
+position = Vector2(17468.094, -14924.727)
+scale = Vector2(5.3598704, 5.3598704)
+texture = SubResource("CompressedTexture2D_xu85q")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=485477855]
+position = Vector2(5856.0938, -14809.727)
+scale = Vector2(5.3598704, 5.3598704)
+texture = SubResource("CompressedTexture2D_xu85q")
+
+[node name="Sprite2D3" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=325281438]
+position = Vector2(-5736.9063, -14691.727)
+scale = Vector2(5.3598704, 5.3598704)
+texture = SubResource("CompressedTexture2D_xu85q")
+
+[node name="Sprite2D4" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=369957927]
+position = Vector2(-17333, -14666)
+scale = Vector2(5.3598704, 5.3598704)
+texture = SubResource("CompressedTexture2D_xu85q")
+
+[node name="Sprite2D5" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=1669593902]
+z_index = 1
+position = Vector2(17891, 18601.273)
+scale = Vector2(5.8176785, 5.3598704)
+texture = SubResource("CompressedTexture2D_xu85q")
+
+[node name="Sprite2D6" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=1539722727]
+position = Vector2(5781.8203, 18716.273)
+scale = Vector2(5.3598704, 5.3598704)
+texture = SubResource("CompressedTexture2D_xu85q")
+
+[node name="Sprite2D7" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=1979128119]
+position = Vector2(-5811.1797, 18834.273)
+scale = Vector2(5.3598704, 5.3598704)
+texture = SubResource("CompressedTexture2D_xu85q")
+
+[node name="Sprite2D8" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=447380109]
+position = Vector2(-17450.18, 18961.273)
+scale = Vector2(5.3598704, 5.3598704)
+texture = SubResource("CompressedTexture2D_xu85q")
+
+[node name="Sprite2D9" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=564043543]
+position = Vector2(-23334.727, -9101.999)
+rotation = 1.5707964
+scale = Vector2(5.3598704, 5.3598704)
+texture = SubResource("CompressedTexture2D_xu85q")
+
+[node name="Sprite2D10" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=757407184]
+position = Vector2(-23319.727, 2444)
+rotation = 1.5707964
+scale = Vector2(5.3598704, 5.3598704)
+texture = SubResource("CompressedTexture2D_xu85q")
+
+[node name="Sprite2D12" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=1251083092]
+position = Vector2(23380, -9365)
+rotation = 1.5707964
+scale = Vector2(5.3598704, 5.3598704)
+texture = SubResource("CompressedTexture2D_xu85q")
+
+[node name="Sprite2D13" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=1313356687]
+position = Vector2(23423, 2135)
+rotation = 1.5707964
+scale = Vector2(5.3598704, 5.3598704)
+texture = SubResource("CompressedTexture2D_xu85q")
+
+[node name="Sprite2D14" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=630949659]
+position = Vector2(23490, 13602)
+rotation = 1.5707964
+scale = Vector2(5.3598704, 5.3598704)
+texture = SubResource("CompressedTexture2D_xu85q")
+
+[node name="Sprite2D11" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=694781028]
+position = Vector2(-23291.727, 13965)
+rotation = 1.5707964
+scale = Vector2(5.3598704, 5.3598704)
+texture = SubResource("CompressedTexture2D_xu85q")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=894251695]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=572321602]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -256.0
+offset_top = -95.0
+offset_right = 234.0
+offset_bottom = 16.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0.67058825, 1, 1)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 4
+theme_override_constants/shadow_outline_size = 4
+theme_override_fonts/font = ExtResource("6_xu85q")
+theme_override_font_sizes/font_size = 36
+text = "Kill 1000 Enemies"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="CanvasLayer/Label" unique_id=20640630]
+z_index = 6
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -245.0
+offset_top = -143.08499
+offset_right = 245.0
+offset_bottom = -32.084984
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0.6745098, 1, 1)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 4
+theme_override_constants/shadow_outline_size = 4
+theme_override_fonts/font = ExtResource("6_xu85q")
+theme_override_font_sizes/font_size = 36
+text = "1000/1000"
+horizontal_alignment = 1

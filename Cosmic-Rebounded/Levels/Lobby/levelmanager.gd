@@ -149,15 +149,15 @@ func _process(delta: float) -> void:
 		can_aquisitionIII = false
 	if ReaperI and can_reaperI:
 		can_reaperI = false
-		xp_multiplier = 1.5
+		xp_multiplier = 2.0
 		multiplier = xp_multiplier
 	if ReaperII and can_reaperII:
 		can_reaperII = false
-		xp_multiplier = 2.0
+		xp_multiplier = 3.0
 		multiplier = xp_multiplier
 	if ReaperIII and can_reaperIII:
 		can_reaperIII = false
-		xp_multiplier = 3.0
+		xp_multiplier = 4.0
 		multiplier = xp_multiplier
 	
 func add_xp(amount):

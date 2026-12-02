@@ -48,6 +48,7 @@ func die():
 	player.healthbar.health = player.hp
 	player.xpbar.xp += xp_count
 	player.combo += 1
+	player.kill_count += 1
 	player.kill_streak.start_combo()
 	camera.trigger_shake()
 	queue_free()

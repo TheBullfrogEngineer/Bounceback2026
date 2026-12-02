@@ -13,7 +13,6 @@
 [ext_resource type="Script" uid="uid://bm6unn14f8qwc" path="res://Levels/Lobby/toxaris.gd" id="9_5t178"]
 [ext_resource type="Texture2D" uid="uid://cae82si8xcwlx" path="res://Assets/Textures/Planets and Stuff/Blackhole.png" id="9_55sts"]
 [ext_resource type="Script" uid="uid://wmraiuuq2jsa" path="res://Levels/Black Hole Level/black_hole.gd" id="9_62d5x"]
-[ext_resource type="PackedScene" uid="uid://dqti32tgx54ub" path="res://UI/Menu/pause_menu.tscn" id="10_xdscm"]
 [ext_resource type="Texture2D" uid="uid://big07re7ttytq" path="res://Assets/Textures/Planets and Stuff/Meteor.png" id="16_478yy"]
 [ext_resource type="Script" uid="uid://u6gq3mopm0mq" path="res://Levels/Template Parts/camera_shake.gd" id="25_013ry"]
 
@@ -1502,8 +1501,6 @@ position = Vector2(-23291.727, 13965)
 rotation = 1.5707964
 scale = Vector2(5.3598704, 5.3598704)
 texture = SubResource("CompressedTexture2D_5t178")
-
-[node name="PauseMenu" parent="." unique_id=1870181315 instance=ExtResource("10_xdscm")]
 
 [connection signal="body_entered" from="Pyrax/Area2D" to="Pyrax" method="_on_area_2d_body_entered"]
 [connection signal="body_entered" from="Cryax/Area2D" to="Cryax" method="_on_area_2d_body_entered"]

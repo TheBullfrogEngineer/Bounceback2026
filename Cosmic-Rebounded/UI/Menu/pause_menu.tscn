@@ -551,7 +551,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
 [sub_resource type="Resource" id="Resource_1l1yw"]
 script = ExtResource("9_57l06")
-description = "Rematerializing creates an explosion (Prerequisite of Explosivity I or higher) and even less HP burn -Developer's note: \"HALO MENTIONED!!!\""
+description = "Rematerializing creates an explosion (Prerequisite of Explosivity I or higher) and even less HP burn. Space Ghosts no longer haunt you. -Developer's note: \"HALO MENTIONED!!!\""
 max_level = 3
 texture = ExtResource("10_57l06")
 skill = "Wraith"

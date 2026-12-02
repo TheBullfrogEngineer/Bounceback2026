@@ -77,6 +77,7 @@ var can_spectralI = true
 var can_spectralII = true
 var can_spectralIII = true
 var burn_amount = 0.0
+var kill_count = 0
 
 var quenched_speed = speed + 1000
 var quenched_dash_speed = dash_speed + 1000
@@ -374,10 +375,11 @@ func _handle_wall_collisions() -> void:
 		var normal := collision.get_normal()
 		
 		if collider and collider.is_in_group("enemy"):
-			velocity = velocity.bounce(normal) * bounce_speed_retention
-			dash_direction = velocity.normalized()
-			rotation = dash_direction.angle()
-			_play_bounce()
+			if can_bounce:
+				velocity = velocity.bounce(normal) * bounce_speed_retention
+				dash_direction = velocity.normalized()
+				rotation = dash_direction.angle()
+				_play_bounce()
 			if dashing or exploding:
 				_kill_enemy(collider)
 			elif random(chance):
@@ -397,6 +399,7 @@ func _kill_enemy(enemy: Node) -> void:
 	var origin: Vector2 = enemy.global_position
 	if enemy.has_method("die"):
 		combo += 1
+		kill_count += 1
 		kill_streak.start_combo()
 		if Levelmanager.SuccessionI:
 			if combo >= 100:
@@ -483,12 +486,16 @@ func _on_dash_cooldown_timeout() -> void:
 
 
 func _on_enemy_spawn_timer_timeout() -> void:
-	if enemy_scene == null:
-		return
-	spawn_location.progress_ratio = randf()
-	var enemy = enemy_scene.instantiate()
-	enemy.global_position = spawn_location.global_position
-	get_tree().current_scene.add_child(enemy)
+	if !Levelmanager.Wraith:
+		if enemy_scene == null:
+			return
+		spawn_location.progress_ratio = randf()
+		var enemy = enemy_scene.instantiate()
+		enemy.global_position = spawn_location.global_position
+		get_tree().current_scene.add_child(enemy)
+	else:
+		pass
+	#pass
 
 
 func _on_invincibility_timer_timeout() -> void:

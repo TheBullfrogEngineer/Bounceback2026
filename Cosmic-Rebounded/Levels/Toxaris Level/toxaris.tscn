@@ -5,6 +5,7 @@
 [ext_resource type="Script" uid="uid://u6gq3mopm0mq" path="res://Levels/Template Parts/camera_shake.gd" id="3_5hl2d"]
 [ext_resource type="Script" uid="uid://cd1i1ahilqfk5" path="res://Levels/Toxaris Level/toxaris_level.gd" id="4_i3t32"]
 [ext_resource type="Texture2D" uid="uid://bv0ky3wdxrmru" path="res://Assets/Textures/Planets and Stuff/Toxaris.png" id="5_vf3hf"]
+[ext_resource type="FontFile" uid="uid://cvnffk7tyys7h" path="res://Assets/Textures/ui/fonts/space_age/space age.ttf" id="6_vf3hf"]
 
 [sub_resource type="Shader" id="Shader_qi6f4"]
 code = "shader_type canvas_item;
@@ -57,6 +58,12 @@ animations = [{
 "speed": 4.0
 }]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i3t32"]
+size = Vector2(499.90994, 408.26004)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_vf3hf"]
+load_path = "res://.godot/imported/Asteroid.png-83635fa126887af9f30428f43148d037.ctex"
+
 [node name="Toxaris" type="Node2D" unique_id=262270423]
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=1790790645]
@@ -90,3 +97,158 @@ script = ExtResource("4_i3t32")
 position = Vector2(0.60009766, 2)
 scale = Vector2(0.552204, 0.552204)
 sprite_frames = SubResource("SpriteFrames_yxgx3")
+
+[node name="Borders" type="Node2D" parent="." unique_id=165415521]
+
+[node name="Top" type="StaticBody2D" parent="Borders" unique_id=508182989]
+position = Vector2(0, 16000)
+scale = Vector2(100, 5)
+
+[node name="Top" type="Sprite2D" parent="Borders/Top" unique_id=308794167]
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Borders/Top" unique_id=1765751588]
+position = Vector2(1.02, 631.515)
+scale = Vector2(0.99999994, 0.99999994)
+shape = SubResource("RectangleShape2D_i3t32")
+
+[node name="Bottom" type="StaticBody2D" parent="Borders" unique_id=1475587366]
+position = Vector2(0, -16000)
+scale = Vector2(100, 5)
+
+[node name="Bottom" type="Sprite2D" parent="Borders/Bottom" unique_id=1413024729]
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Borders/Bottom" unique_id=695096386]
+position = Vector2(-0.25, 215.41)
+scale = Vector2(1.0000002, 0.99999994)
+shape = SubResource("RectangleShape2D_i3t32")
+
+[node name="Left" type="StaticBody2D" parent="Borders" unique_id=1551923984]
+position = Vector2(16000, 0)
+scale = Vector2(5, 100)
+
+[node name="Left" type="Sprite2D" parent="Borders/Left" unique_id=546449357]
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Borders/Left" unique_id=1721058070]
+position = Vector2(1533.2002, 18.240002)
+scale = Vector2(0.99999994, 1)
+shape = SubResource("RectangleShape2D_i3t32")
+
+[node name="Right" type="StaticBody2D" parent="Borders" unique_id=388735722]
+position = Vector2(-16000, 0)
+scale = Vector2(5, -100)
+
+[node name="Right" type="Sprite2D" parent="Borders/Right" unique_id=294585207]
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Borders/Right" unique_id=351329990]
+position = Vector2(-1592.6, -21.189995)
+scale = Vector2(0.99999994, 1.0000001)
+shape = SubResource("RectangleShape2D_i3t32")
+
+[node name="Asteroid Barrier" type="Node2D" parent="Borders" unique_id=635435829]
+
+[node name="Sprite2D" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=930323485]
+position = Vector2(17468.094, -14924.727)
+scale = Vector2(5.3598704, 5.3598704)
+texture = SubResource("CompressedTexture2D_vf3hf")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=985354592]
+position = Vector2(5856.0938, -14809.727)
+scale = Vector2(5.3598704, 5.3598704)
+texture = SubResource("CompressedTexture2D_vf3hf")
+
+[node name="Sprite2D3" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=360940364]
+position = Vector2(-5736.9063, -14691.727)
+scale = Vector2(5.3598704, 5.3598704)
+texture = SubResource("CompressedTexture2D_vf3hf")
+
+[node name="Sprite2D4" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=129916953]
+position = Vector2(-17333, -14666)
+scale = Vector2(5.3598704, 5.3598704)
+texture = SubResource("CompressedTexture2D_vf3hf")
+
+[node name="Sprite2D5" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=20467832]
+z_index = 1
+position = Vector2(17891, 18601.273)
+scale = Vector2(5.8176785, 5.3598704)
+texture = SubResource("CompressedTexture2D_vf3hf")
+
+[node name="Sprite2D6" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=101281789]
+position = Vector2(5781.8203, 18716.273)
+scale = Vector2(5.3598704, 5.3598704)
+texture = SubResource("CompressedTexture2D_vf3hf")
+
+[node name="Sprite2D7" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=1742764960]
+position = Vector2(-5811.1797, 18834.273)
+scale = Vector2(5.3598704, 5.3598704)
+texture = SubResource("CompressedTexture2D_vf3hf")
+
+[node name="Sprite2D8" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=1427307042]
+position = Vector2(-17450.18, 18961.273)
+scale = Vector2(5.3598704, 5.3598704)
+texture = SubResource("CompressedTexture2D_vf3hf")
+
+[node name="Sprite2D9" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=970725107]
+position = Vector2(-23334.727, -9101.999)
+rotation = 1.5707964
+scale = Vector2(5.3598704, 5.3598704)
+texture = SubResource("CompressedTexture2D_vf3hf")
+
+[node name="Sprite2D10" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=1650891977]
+position = Vector2(-23319.727, 2444)
+rotation = 1.5707964
+scale = Vector2(5.3598704, 5.3598704)
+texture = SubResource("CompressedTexture2D_vf3hf")
+
+[node name="Sprite2D12" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=1223428810]
+position = Vector2(23380, -9365)
+rotation = 1.5707964
+scale = Vector2(5.3598704, 5.3598704)
+texture = SubResource("CompressedTexture2D_vf3hf")
+
+[node name="Sprite2D13" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=1090227857]
+position = Vector2(23423, 2135)
+rotation = 1.5707964
+scale = Vector2(5.3598704, 5.3598704)
+texture = SubResource("CompressedTexture2D_vf3hf")
+
+[node name="Sprite2D14" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=334234669]
+position = Vector2(23490, 13602)
+rotation = 1.5707964
+scale = Vector2(5.3598704, 5.3598704)
+texture = SubResource("CompressedTexture2D_vf3hf")
+
+[node name="Sprite2D11" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=2037757835]
+position = Vector2(-23291.727, 13965)
+rotation = 1.5707964
+scale = Vector2(5.3598704, 5.3598704)
+texture = SubResource("CompressedTexture2D_vf3hf")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1982486228]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=1090744540]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -256.0
+offset_top = -95.0
+offset_right = 234.0
+offset_bottom = 16.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 1.449544, 0, 1)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 4
+theme_override_constants/shadow_outline_size = 4
+theme_override_fonts/font = ExtResource("6_vf3hf")
+theme_override_font_sizes/font_size = 43
+text = "Defend Toxaris"
+horizontal_alignment = 1

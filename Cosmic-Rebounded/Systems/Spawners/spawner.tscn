@@ -6,5 +6,5 @@
 script = ExtResource("1_ldp22")
 
 [node name="Timer" type="Timer" parent="." unique_id=1700513625]
-wait_time = 10.0
+wait_time = 3.0
 autostart = true

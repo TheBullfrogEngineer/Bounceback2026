@@ -27,6 +27,7 @@ buses/default_bus_layout="uid://bscu38jhenw20"
 
 Sfx="*res://Systems/Audio/sfx.gd"
 Levelmanager="*uid://crn5rv6bwd4uy"
+PauseMenu="*uid://dqti32tgx54ub"
 
 [display]
 
