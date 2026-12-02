@@ -2,7 +2,7 @@ extends Node
 
 @onready var label = $CanvasLayer/Label
 
-var time_left: float = 30.0
+var time_left: float = 60.0
 var expired: bool = false
 @export var player: CharacterBody2D
 

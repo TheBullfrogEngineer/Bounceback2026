@@ -1506,3 +1506,5 @@ texture = SubResource("CompressedTexture2D_5t178")
 [node name="PauseMenu" parent="." unique_id=1870181315 instance=ExtResource("10_xdscm")]
 
 [connection signal="body_entered" from="Pyrax/Area2D" to="Pyrax" method="_on_area_2d_body_entered"]
+[connection signal="body_entered" from="Cryax/Area2D" to="Cryax" method="_on_area_2d_body_entered"]
+[connection signal="body_entered" from="Toxaris/Area2D" to="Toxaris" method="_on_area_2d_body_entered"]

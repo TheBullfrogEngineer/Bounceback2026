@@ -85,9 +85,6 @@ animations = [{
 "speed": 4.0
 }]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_5uwcc"]
-radius = 80.4
-
 [node name="Cryax" type="Node2D" unique_id=262270423]
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=1790790645]
@@ -119,9 +116,3 @@ script = ExtResource("4_tr0yn")
 position = Vector2(1.3999778, 2.0000837)
 scale = Vector2(1.1302847, 1.1302847)
 sprite_frames = SubResource("SpriteFrames_btbhi")
-
-[node name="StaticBody2D" type="StaticBody2D" parent="Planet/Cryax" unique_id=839407545]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Planet/Cryax/StaticBody2D" unique_id=1518150784]
-scale = Vector2(0.9999998, 0.9999998)
-shape = SubResource("CircleShape2D_5uwcc")

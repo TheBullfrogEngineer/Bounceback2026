@@ -2020,7 +2020,7 @@ anchor_left = 1.0
 anchor_right = 1.0
 offset_left = -419.96307
 offset_top = 8.123589
-offset_right = -8.963135
+offset_right = -8.963074
 offset_bottom = 42.12359
 grow_horizontal = 0
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
@@ -2598,6 +2598,32 @@ texture_normal = ExtResource("6_6q4ei")
 texture_pressed = ExtResource("7_14ist")
 stretch_mode = 4
 flip_h = true
+
+[node name="Skillpoints" type="Label" parent="Menu/MainButtons" unique_id=1001993969]
+unique_name_in_owner = true
+z_index = 5
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -215.76913
+offset_top = -23.958712
+offset_right = 12.2308655
+offset_bottom = -0.9587097
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 1, 0, 1)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 5
+theme_override_fonts/font = ExtResource("7_qv7eq")
+theme_override_font_sizes/font_size = 18
+text = "Skill Points: 1000"
 
 [node name="SfxUiHover" type="AudioStreamPlayer2D" parent="Menu" unique_id=507846303]
 stream = SubResource("AudioStreamRandomizer_w5wmu")

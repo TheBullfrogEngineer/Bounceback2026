@@ -1,0 +1,92 @@
+[gd_scene format=3 uid="uid://dwqblnyslg552"]
+
+[ext_resource type="Texture2D" uid="uid://bde63rs73cyux" path="res://Assets/Textures/Planets and Stuff/space_background_seamless_4x.png" id="1_8xkvx"]
+[ext_resource type="PackedScene" uid="uid://clu42du2dffit" path="res://Entities/Player/triangle.tscn" id="2_hnct6"]
+[ext_resource type="Script" uid="uid://u6gq3mopm0mq" path="res://Levels/Template Parts/camera_shake.gd" id="3_5hl2d"]
+[ext_resource type="Script" uid="uid://cd1i1ahilqfk5" path="res://Levels/Toxaris Level/toxaris_level.gd" id="4_i3t32"]
+[ext_resource type="Texture2D" uid="uid://bv0ky3wdxrmru" path="res://Assets/Textures/Planets and Stuff/Toxaris.png" id="5_vf3hf"]
+
+[sub_resource type="Shader" id="Shader_qi6f4"]
+code = "shader_type canvas_item;
+
+uniform float SPEED = 1.5;
+
+void vertex() {
+	UV.x += TIME * SPEED;
+	UV.y += TIME * SPEED;
+	}
+"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_5uwcc"]
+shader = SubResource("Shader_qi6f4")
+shader_parameter/SPEED = 0.695
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ebdqm"]
+atlas = ExtResource("5_vf3hf")
+region = Rect2(0, 0, 530, 371)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_chhfi"]
+atlas = ExtResource("5_vf3hf")
+region = Rect2(530, 0, 530, 371)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vl1vd"]
+atlas = ExtResource("5_vf3hf")
+region = Rect2(1060, 0, 530, 371)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gt7et"]
+atlas = ExtResource("5_vf3hf")
+region = Rect2(1590, 0, 530, 371)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yxgx3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ebdqm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_chhfi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vl1vd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gt7et")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 4.0
+}]
+
+[node name="Toxaris" type="Node2D" unique_id=262270423]
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1790790645]
+z_index = -4
+material = SubResource("ShaderMaterial_5uwcc")
+offset_left = -30926.0
+offset_top = -29131.941
+offset_right = 30495.0
+offset_bottom = 32681.668
+texture = ExtResource("1_8xkvx")
+stretch_mode = 1
+
+[node name="Triangle" parent="." unique_id=669404060 node_paths=PackedStringArray("camera") instance=ExtResource("2_hnct6")]
+position = Vector2(-2125, -2101)
+camera = NodePath("camera")
+
+[node name="camera" type="Camera2D" parent="Triangle" unique_id=679206812]
+zoom = Vector2(0.2, 0.2)
+position_smoothing_enabled = true
+position_smoothing_speed = 10.0
+script = ExtResource("3_5hl2d")
+
+[node name="Planet" type="Node" parent="." unique_id=880574159]
+
+[node name="Toxaris" type="Node2D" parent="Planet" unique_id=1602585964]
+z_index = -1
+scale = Vector2(5, 5)
+script = ExtResource("4_i3t32")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Planet/Toxaris" unique_id=527531366]
+position = Vector2(0.60009766, 2)
+scale = Vector2(0.552204, 0.552204)
+sprite_frames = SubResource("SpriteFrames_yxgx3")

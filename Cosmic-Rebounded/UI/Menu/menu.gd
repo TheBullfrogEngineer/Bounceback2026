@@ -53,6 +53,8 @@ signal resume_requested
 @onready var arsonist_locked: Label = $"Panels/SkilltreesPanel/CarouselContainer/Panel Select/Arsonist/Locked"
 @onready var apothecary_locked: Label = $"Panels/SkilltreesPanel/CarouselContainer/Panel Select/Apothecary/Locked"
 
+@onready var skillpoints: Label = %Skillpoints
+
 
 var menu_color = Color("ffffffff")
 var is_darker: bool = false
@@ -70,6 +72,7 @@ var sfx_bus_id
 
 
 func _ready() -> void:
+	skillpoints.visible = false
 	apprentice_label.visible = false
 	upgrade_exp.visible = false
 	arsonist_label.visible = false
@@ -111,6 +114,7 @@ func _input(event: InputEvent) -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
+	skillpoints.text = "Skillpoints: " + str(Levelmanager.skillpoints)
 	if Levelmanager.Apprentice:
 		apprentice_label.visible = true
 		apprentice_locked.visible = false
@@ -304,6 +308,7 @@ func _on_upgrade_mobility_pressed() -> void:
 	menu_label.text = "Mobility"
 	back_button.visible = false
 	back_button_2.visible = true
+	skillpoints.visible = true
 
 
 func _on_upgrade_offense_pressed() -> void:
@@ -313,6 +318,7 @@ func _on_upgrade_offense_pressed() -> void:
 	back_button.visible = false
 	menu_label.text = "Offense"
 	back_button_2.visible = true
+	skillpoints.visible = true
 
 
 func _on_upgrade_defense_pressed() -> void:
@@ -322,6 +328,7 @@ func _on_upgrade_defense_pressed() -> void:
 	menu_label.text = "Defense"
 	back_button.visible = false
 	back_button_2.visible = true
+	skillpoints.visible = true
 
 func _on_upgrade_exp_pressed() -> void:
 	skilltrees_panel.visible = false
@@ -330,6 +337,7 @@ func _on_upgrade_exp_pressed() -> void:
 	menu_label.text = "Apprentice"
 	back_button.visible = false
 	back_button_2.visible = true
+	skillpoints.visible = true
 
 
 func _on_upgrade_fire_abilities_pressed() -> void:
@@ -339,6 +347,7 @@ func _on_upgrade_fire_abilities_pressed() -> void:
 	menu_label.text = "Arsonist"
 	back_button.visible = false
 	back_button_2.visible = true
+	skillpoints.visible = true
 
 
 func _on_upgrade_vamp_abilites_pressed() -> void:
@@ -348,6 +357,7 @@ func _on_upgrade_vamp_abilites_pressed() -> void:
 	menu_label.text = "Apothecary"
 	back_button.visible = false
 	back_button_2.visible = true
+	skillpoints.visible = true
 
 func _on_back_button_toggled(toggled_on: bool) -> void:
 	select_sfx.play()
@@ -374,3 +384,4 @@ func _on_back_button_2_toggled(toggled_on: bool) -> void:
 	skilltrees_button.visible = false
 	back_button.visible = true
 	back_button_2.visible = false
+	skillpoints.visible = false

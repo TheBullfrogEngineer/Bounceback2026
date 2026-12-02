@@ -30,7 +30,7 @@ var level : int = 0:
 		label.text = str(level) + "/" + str(data.max_level)
 
 func _on_pressed() -> void:
-	if Levelmanager.skillpoints >= data.max_level:
+	if Levelmanager.skillpoints >= 1 and level != data.max_level:
 		if level <= data.max_level:
 			Levelmanager.skillpoints -= 1
 		level = min(level+1, data.max_level)
