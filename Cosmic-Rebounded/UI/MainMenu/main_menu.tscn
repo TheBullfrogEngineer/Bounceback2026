@@ -101,7 +101,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_color = Color(0.5931336, 0.59313357, 0.59313357, 1)
 theme_override_font_sizes/font_size = 120
-text = "Pointless"
+text = "Cosmic Rebound"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -282,68 +282,6 @@ offset_bottom = 69.501945
 color = Color(0.11764706, 0.11764706, 0.18039216, 1)
 script = ExtResource("4_avu7c")
 
-[node name="CreditsPanel" type="Panel" parent="Panels" unique_id=1826364587]
-visible = false
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -348.0
-offset_top = -167.99998
-offset_right = 252.0719
-offset_bottom = 160.55461
-grow_horizontal = 2
-grow_vertical = 2
-scale = Vector2(1.1465292, 1.1078826)
-theme_override_styles/panel = SubResource("StyleBoxFlat_4hy44")
-
-[node name="CreditsLabel" type="Label" parent="Panels/CreditsPanel" unique_id=453305096]
-layout_mode = 0
-offset_left = 149.14577
-offset_top = 41.520638
-offset_right = 452.87674
-offset_bottom = 67.52064
-theme_override_font_sizes/font_size = 25
-text = "Credits"
-
-[node name="CreditsBody" type="RichTextLabel" parent="Panels/CreditsPanel" unique_id=1902820705]
-custom_maximum_size = Vector2(400, 150)
-layout_mode = 0
-offset_left = 149.14577
-offset_top = 90.0
-offset_right = 249.14577
-offset_bottom = 769.0
-theme_override_font_sizes/normal_font_size = 22
-text = "PROGRAMMING:
-Jeremiah \"Bullfrog\" Hollingsworth, yulee oh, Asier Pernia Soria, robopugo, aeroghurt
-ART:
-Moovintwo, tgs2401, randompigion, Jeremiah \"Bullfrog\" Hollingsworth, aeroghurt, robopugo
-SFX AND MUSIC:
-gamingwithjulesk, Ryder Kao, Jeremiah \"Bullfrog\" Hollingsworth
-CUSTOM FONT:
-Moovintwo"
-fit_content = true
-autowrap_mode = 2
-
-[node name="BackButton" type="Button" parent="Panels/CreditsPanel" unique_id=166908937]
-layout_mode = 0
-offset_left = 149.14577
-offset_top = 270.0
-offset_right = 320.0965
-offset_bottom = 310.0
-theme_override_styles/normal = SubResource("StyleBoxFlat_nrnbx")
-text = "Back"
-
-[node name="c+" type="Button" parent="Panels/CreditsPanel" unique_id=540487244]
-layout_mode = 0
-offset_left = 350.6234
-offset_top = 269.8842
-offset_right = 521.57416
-offset_bottom = 309.8842
-theme_override_styles/normal = SubResource("StyleBoxFlat_nrnbx")
-text = "credits+"
-
 [node name="MainButtons" type="Control" parent="." unique_id=144274320]
 anchors_preset = 0
 offset_left = 328.0
@@ -436,8 +374,6 @@ bus = &"SFX"
 [connection signal="value_changed" from="Panels/VolumePanel/SFXSlider" to="." method="_on_sfx_slider_value_changed"]
 [connection signal="value_changed" from="Panels/VolumePanel/MusicSlider" to="." method="_on_music_slider_value_changed"]
 [connection signal="color_changed" from="Panels/SettingsPanel/ColorPickerButton" to="." method="_on_color_picker_button_color_changed"]
-[connection signal="pressed" from="Panels/CreditsPanel/BackButton" to="." method="_on_back_button_pressed"]
-[connection signal="pressed" from="Panels/CreditsPanel/c+" to="." method="_on_c_pressed"]
 [connection signal="mouse_entered" from="MainButtons/PlayButton" to="." method="_on_play_button_mouse_entered"]
 [connection signal="mouse_exited" from="MainButtons/PlayButton" to="." method="_on_play_button_mouse_exited"]
 [connection signal="toggled" from="MainButtons/PlayButton" to="." method="_on_play_button_toggled"]

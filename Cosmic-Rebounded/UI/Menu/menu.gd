@@ -24,6 +24,9 @@ signal resume_requested
 @onready var error_sfx: AudioStreamPlayer2D = $SfxUiError
 @onready var hover_sfx: AudioStreamPlayer2D = $SfxUiHover
 @onready var select_sfx: AudioStreamPlayer2D = $SfxUiSelect
+@onready var back_button: TextureButton = %BackButton
+@onready var back_button_2: TextureButton = %BackButton2
+
 
 @export var shake: float = 4.0
 @export var min_offset: float = 2.0
@@ -35,6 +38,20 @@ signal resume_requested
 @onready var mobility_tree: Panel = %MobilityTree
 @onready var offense_tree: Panel = %"Offense Tree"
 @onready var defense_tree: Panel = %"Defense Tree"
+@onready var exp_tree: Panel = %"Scholar's Tree"
+@onready var arsonists_tree: Panel = %"Arsonist's Tree"
+@onready var apothecarys_tree: Panel = %"Apothecary's Tree"
+
+@onready var apprentice_label: Label = $"Panels/SkilltreesPanel/CarouselContainer/Panel Select/Scholar/Apprentice Label"
+@onready var upgrade_exp: Button = $"Panels/SkilltreesPanel/CarouselContainer/Panel Select/Scholar/UpgradeExp"
+@onready var arsonist_label: Label = $"Panels/SkilltreesPanel/CarouselContainer/Panel Select/Arsonist/Arsonist Label"
+@onready var upgrade_fire_abilities: Button = $"Panels/SkilltreesPanel/CarouselContainer/Panel Select/Arsonist/UpgradeFireAbilities"
+@onready var apothecary_label: Label = $"Panels/SkilltreesPanel/CarouselContainer/Panel Select/Apothecary/Apothecary Label"
+@onready var upgrade_vamp_abilites: Button = $"Panels/SkilltreesPanel/CarouselContainer/Panel Select/Apothecary/UpgradeVampAbilites"
+
+@onready var apprentice_locked: Label = $"Panels/SkilltreesPanel/CarouselContainer/Panel Select/Scholar/Locked"
+@onready var arsonist_locked: Label = $"Panels/SkilltreesPanel/CarouselContainer/Panel Select/Arsonist/Locked"
+@onready var apothecary_locked: Label = $"Panels/SkilltreesPanel/CarouselContainer/Panel Select/Apothecary/Locked"
 
 
 var menu_color = Color("ffffffff")
@@ -53,6 +70,14 @@ var sfx_bus_id
 
 
 func _ready() -> void:
+	apprentice_label.visible = false
+	upgrade_exp.visible = false
+	arsonist_label.visible = false
+	upgrade_fire_abilities.visible = false
+	apothecary_label.visible = false
+	upgrade_vamp_abilites.visible = false
+	back_button_2.visible = false
+	back_button.visible = false
 	$Dim.visible = true
 	menu.visible = false
 	get_tree().paused = false
@@ -86,6 +111,18 @@ func _input(event: InputEvent) -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
+	if Levelmanager.Apprentice:
+		apprentice_label.visible = true
+		apprentice_locked.visible = false
+		upgrade_exp.visible = true
+	if Levelmanager.Apothecary:
+		apothecary_label.visible = true
+		apothecary_locked.visible = false
+		upgrade_vamp_abilites.visible = true
+	if Levelmanager.Arsonist:
+		arsonist_label.visible = true
+		upgrade_fire_abilities.visible = true
+		arsonist_locked.visible = false
 	if selected != null:
 		selected.button_pressed = true
 	if Input.is_action_just_pressed("l"):
@@ -233,6 +270,9 @@ func _on_skilltrees_toggled(toggled_on: bool) -> void:
 	menu_label.text = "Skill Trees"
 	settings_button.visible = false
 	volume_button.visible = false
+	play_button.visible = false
+	skilltrees_button.visible = false
+	back_button.visible = true
 
 
 func _on_skilltrees_mouse_entered() -> void:
@@ -262,13 +302,17 @@ func _on_upgrade_mobility_pressed() -> void:
 	mobility_tree.visible = true
 	select_sfx.play()
 	menu_label.text = "Mobility"
+	back_button.visible = false
+	back_button_2.visible = true
 
 
 func _on_upgrade_offense_pressed() -> void:
 	skilltrees_panel.visible = false
 	offense_tree.visible = true
 	select_sfx.play()
+	back_button.visible = false
 	menu_label.text = "Offense"
+	back_button_2.visible = true
 
 
 func _on_upgrade_defense_pressed() -> void:
@@ -276,3 +320,57 @@ func _on_upgrade_defense_pressed() -> void:
 	defense_tree.visible = true
 	select_sfx.play()
 	menu_label.text = "Defense"
+	back_button.visible = false
+	back_button_2.visible = true
+
+func _on_upgrade_exp_pressed() -> void:
+	skilltrees_panel.visible = false
+	exp_tree.visible = true
+	select_sfx.play()
+	menu_label.text = "Apprentice"
+	back_button.visible = false
+	back_button_2.visible = true
+
+
+func _on_upgrade_fire_abilities_pressed() -> void:
+	skilltrees_panel.visible = false
+	arsonists_tree.visible = true
+	select_sfx.play()
+	menu_label.text = "Arsonist"
+	back_button.visible = false
+	back_button_2.visible = true
+
+
+func _on_upgrade_vamp_abilites_pressed() -> void:
+	skilltrees_panel.visible = false
+	apothecarys_tree.visible = true
+	select_sfx.play()
+	menu_label.text = "Apothecary"
+	back_button.visible = false
+	back_button_2.visible = true
+
+func _on_back_button_toggled(toggled_on: bool) -> void:
+	select_sfx.play()
+	selected = play_button
+	element = selected.get_index()
+	visible(element)
+	menu_label.text = "Menu"
+	settings_button.visible = true
+	volume_button.visible = true
+	skilltrees_button.visible = true 
+	play_button.visible = true
+	back_button.visible = false
+
+
+func _on_back_button_2_toggled(toggled_on: bool) -> void:
+	select_sfx.play()
+	selected = skilltrees_button
+	element = selected.get_index()
+	visible(element)
+	menu_label.text = "Skill Trees"
+	settings_button.visible = false
+	volume_button.visible = false
+	play_button.visible = false
+	skilltrees_button.visible = false
+	back_button.visible = true
+	back_button_2.visible = false

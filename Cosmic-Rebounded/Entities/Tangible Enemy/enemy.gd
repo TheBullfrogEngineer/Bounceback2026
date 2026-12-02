@@ -50,6 +50,8 @@ func die():
 	if player and player.has_node("Camera2D2"):
 		player.get_node("Camera2D2").trigger_shake()
 	queue_free()
+	
+	
 func _physics_process(delta: float) -> void:
 	if not player:
 		player = get_tree().get_first_node_in_group("player")

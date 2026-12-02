@@ -91,13 +91,6 @@ func _on_pressed() -> void:
 					Levelmanager.ReboundII = true
 				"Rebound III":
 					Levelmanager.ReboundIII = true
-				# Explosive Upgrades.
-				"Explosivity I":
-					Levelmanager.ExplosivityI = true
-				"Explosivity II":
-					Levelmanager.ExplosivityII = true
-				"Explosivity III":
-					Levelmanager.ExplosivityIII = true
 			# Defense
 				# HP Upgrades.
 				"Longevity I":
@@ -122,6 +115,88 @@ func _on_pressed() -> void:
 					Levelmanager.BounceBackII = true
 				"Bounce Back III":
 					Levelmanager.BounceBackIII = true
+			# Apprentice
+				# Skillpoint Upgrades.
+				"Aquistion I":
+					Levelmanager.AquisitionI = true
+				"Aquistion II":
+					Levelmanager.AquisitionII = true
+				"Aquistion III":
+					Levelmanager.AquisitionIII = true
+				# More Exp per Kill Upgrades.
+				"Reaper I":
+					Levelmanager.ReaperI = true
+				"Reaper II":
+					Levelmanager.ReaperII = true
+				"Reaper III":
+					Levelmanager.ReaperIII = true
+				# Combo XP Multipler Upgrades.
+				"Succession I":
+					Levelmanager.SuccessionI = true
+				"Succession II":
+					Levelmanager.SuccessionII = true
+				"Succession III":
+					Levelmanager.SuccessionIII = true
+			# Arsonist
+				# Explosive Upgrades.
+				"Explosivity I":
+					Levelmanager.ExplosivityI = true
+				"Explosivity II":
+					Levelmanager.ExplosivityII = true
+				"Explosivity III":
+					Levelmanager.ExplosivityIII = true
+				# Laser Upgrades.
+				"Disciplined Rage":
+					Levelmanager.DisciplinedRage = true
+				# Laser Spread Upgrades
+				"Domain I":
+					Levelmanager.DomainI = true
+				"Domain II":
+					Levelmanager.DomainII = true
+				"Domain III":
+					Levelmanager.DomainIII = true
+				# Laser Cooldown Upgrades
+				"Overhaul I":
+					Levelmanager.OverhaulI = true
+				"Overhaul II":
+					Levelmanager.OverhaulII = true
+				"Overhaul III":
+					Levelmanager.OverhaulIII = true
+				# Laser Duration Upgrades
+				"Permanence I":
+					Levelmanager.PermanenceI = true
+				"Permanence II":
+					Levelmanager.PermanenceII = true
+				"Permanence III":
+					Levelmanager.PermanenceIII = true
+			# Apothecary
+				# Lifesteal Upgrades.
+				"Leech I":
+					Levelmanager.LeechI = true
+				"Leech II":
+					Levelmanager.LeechII = true
+				"Leech III":
+					Levelmanager.LeechIII = true
+				"Quenched":
+					Levelmanager.Quenched = true
+				# Dash Spread Upgrades.
+				"Scything I":
+					Levelmanager.ScythingI = true
+				"Scything II":
+					Levelmanager.ScythingII = true
+				"Scything III":
+					Levelmanager.ScythingIII = true
+				"Harvest":
+					Levelmanager.Harvest = true
+				# Ghost Form Upgrades
+				"Spectral I":
+					Levelmanager.SpectralI = true
+				"Spectral II":
+					Levelmanager.SpectralII = true
+				"Spectral III":
+					Levelmanager.SpectralIII = true
+				"Wraith":
+					Levelmanager.Wraith = true
 
 func _on_mouse_entered() -> void:
 	description.text = data.description

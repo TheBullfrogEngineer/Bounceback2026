@@ -1,5 +1,6 @@
 extends CharacterBody2D
 
+@export var laser: Node2D
 @export var explosion : PackedScene
 @export var camera: Camera2D
 @export var speed: float = 650.0
@@ -64,6 +65,15 @@ var can_juggernaut = true
 var can_indominabilityI = true
 var can_indominabilityII = true
 var can_indominabilityIII = true
+var can_laser = true
+var can_cast = false
+var can_overhaulI = true
+var can_overhaulII = true
+var can_overhaulIII = true
+var laser_cooldown = 20
+var can_permanenceI = true
+var can_permanenceII = true
+var can_permanenceIII = true
 
 var combo = 0
 var invincible = false
@@ -85,6 +95,7 @@ func _ready() -> void:
 	healthbar.init_health(hp)
 	dir = (get_global_mouse_position() - global_position).normalized()
 	$"HUD/Explosion Cooldown".visible = false
+	$"HUD/Laser Cooldown".visible = false
 var dir = Vector2.ZERO
 var input = "a"
 
@@ -99,7 +110,8 @@ func _process(delta: float) -> void:
 @warning_ignore("unused_parameter")
 func _physics_process(delta: float) -> void:
 	$HUD/Skillpoints.text = "Skillpoints: " + str(Levelmanager.skillpoints)
-	$"HUD/Explosion Cooldown/Panel/Cooldown".text = "%.2f" %$"explosion cooldown".time_left
+	$"HUD/Explosion Cooldown/Panel/Cooldown".text = "%.1f" %$"explosion cooldown".time_left
+	$"HUD/Laser Cooldown/Panel/Cooldown".text = "%.1f" %$"Laser Cooldown".time_left
 	if Levelmanager.Bounce:
 		can_bounce = true
 	if Levelmanager.Dash and can_dashI:
@@ -204,6 +216,26 @@ func _physics_process(delta: float) -> void:
 	if Levelmanager.IndominabilityIII and can_indominabilityIII:
 		$invincibility_timer.wait_time += 0.25
 		can_indominabilityIII = false
+	if Levelmanager.DisciplinedRage:
+		$"HUD/Laser Cooldown".visible = true
+	if Levelmanager.OverhaulI and can_overhaulI:
+		laser_cooldown -= 5
+		can_overhaulI = false
+	if Levelmanager.OverhaulII and can_overhaulII:
+		laser_cooldown -= 5
+		can_overhaulII = false
+	if Levelmanager.OverhaulIII and can_overhaulIII:
+		laser_cooldown -= 5
+		can_overhaulIII = false
+	if Levelmanager.PermanenceI and can_permanenceI:
+		can_permanenceI = false
+		$"Laser Duration".wait_time += 2.5
+	if Levelmanager.PermanenceII and can_permanenceII:
+		can_permanenceII = false
+		$"Laser Duration".wait_time += 5
+	if Levelmanager.PermanenceIII and can_permanenceIII:
+		can_permanenceIII = false
+		$"Laser Duration".wait_time += 5
 	var controller_dir := Input.get_vector("left", "right", "up", "down")
 	if controller_dir != Vector2.ZERO and (input == "a" or input == "c"):
 		dir = controller_dir
@@ -220,12 +252,24 @@ func _physics_process(delta: float) -> void:
 	
 	if Input.is_action_just_pressed("skill_3") and can_explode:
 		explode()
-
+	if Input.is_action_just_pressed("skill_1") and Levelmanager.DisciplinedRage and can_laser:
+		$"HUD/Laser Cooldown/Panel".visible = true
+		can_laser = false
+		laser.casting = true
+		can_cast = true
+		$"Laser Duration".start()
+		$"Laser Cooldown".wait_time = $"Laser Duration".wait_time + laser_cooldown
+		$"Laser Cooldown".start()
 	if can_move:
 		if Input.is_action_pressed("propel"):
-				velocity = speed * dir
+			velocity = speed * dir
+			if $"Laser Duration".time_left > 0 and can_cast:
+				laser.casting = true
+			else:
+				laser.casting = false
 		else:
 			velocity = velocity.move_toward(Vector2.ZERO, friction * delta)
+			laser.casting = false
 		if dashing:
 			velocity = dash_speed * dir
 			$Sprite2D.animation = "Dashing"
@@ -293,7 +337,22 @@ func _kill_enemy(enemy: Node) -> void:
 	if enemy.has_method("die"):
 		combo += 1
 		kill_streak.start_combo()
-		xpbar.xp += 10
+		if Levelmanager.SuccessionI:
+			if combo >= 100:
+				Levelmanager.xp_mulitplier += 0.1
+			else:
+				Levelmanager.xp_multiplier = Levelmanager.multiplier
+		if Levelmanager.SuccessionII:
+			if combo >= 50:
+				Levelmanager.xp_mulitplier += 0.1
+			else:
+				Levelmanager.xp_multiplier = Levelmanager.multiplier
+		if Levelmanager.SuccessionIII:
+			if combo >= 25:
+				Levelmanager.xp_mulitplier += 0.1
+			else:
+				Levelmanager.xp_multiplier = Levelmanager.multiplier
+		xpbar.xp += (10 * Levelmanager.xp_multiplier)
 		enemy.die()
 	else:
 		enemy.queue_free()
@@ -386,3 +445,11 @@ func _on_explosion_body_entered(body: Node2D) -> void:
 func _on_explosion_cooldown_timeout() -> void:
 	can_explode = true
 	$"HUD/Explosion Cooldown/Panel".visible = false
+
+
+func _on_laser_cooldown_timeout() -> void:
+	can_laser = true
+	$"HUD/Laser Cooldown/Panel".visible = false
+
+func _on_laser_duration_timeout() -> void:
+	can_cast = false

@@ -2,7 +2,7 @@ extends Node
 
 @onready var label = $CanvasLayer/Label
 
-var time_left: float = 5.0
+var time_left: float = 30.0
 var expired: bool = false
 @export var player: CharacterBody2D
 
@@ -24,6 +24,6 @@ func _process(delta: float) -> void:
 
 func _change_level() -> void:
 	Levelmanager.toggle_pyrax()
-	Levelmanager.skillpoints += 5
-	Levelmanager.level += 5
+	Levelmanager.skillpoints += (5 * Levelmanager.xp_multiplier)
+	Levelmanager.level += (5 * Levelmanager.xp_multiplier)
 	get_tree().change_scene_to_file("res://Levels/Lobby/Lobby.tscn")

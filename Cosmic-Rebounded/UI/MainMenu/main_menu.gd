@@ -8,7 +8,6 @@ extends Control
 @onready var play_panel: Panel = $Panels/PlayPanel
 @onready var volume_panel: Panel = $Panels/VolumePanel
 @onready var settings_panel: Panel = $Panels/SettingsPanel
-@onready var credits_panel: Panel = $Panels/CreditsPanel
 @onready var settings_button: TextureButton = $MainButtons/SettingsButton
 @onready var volume_button: TextureButton = $MainButtons/VolumeButton
 @onready var play_button: TextureButton = $MainButtons/PlayButton
@@ -52,7 +51,6 @@ func _ready() -> void:
 	play_panel.visible = true
 	volume_panel.visible = false
 	settings_panel.visible = false
-	credits_panel.visible = false
 	selected = play_button
 	master_bus_id = AudioServer.get_bus_index("Master")
 	music_bus_id = AudioServer.get_bus_index("Music")
@@ -154,17 +152,6 @@ func _on_start_button_pressed() -> void:
 	get_tree().change_scene_to_file("res://Levels/tutorial_level.tscn")
 
 
-func _on_credits_button_pressed() -> void:
-	select_sfx.play()
-	play_panel.visible = false
-	credits_panel.visible = true
-
-
-func _on_back_button_pressed() -> void:
-	select_sfx.play()
-	credits_panel.visible = false
-	play_panel.visible = true
-
 
 func _on_master_slider_value_changed(value: float) -> void:
 	var db = linear_to_db(value)
@@ -192,14 +179,6 @@ func change_color(_color) -> void:
 	panels.modulate = menu_color
 	background.modulate = menu_color
 
-func _on_credits_button_mouse_entered() -> void:
-	hover_sfx.play()
-
 
 func _on_start_button_mouse_entered() -> void:
 	hover_sfx.play()
-
-
-func _on_c_pressed() -> void:
-	hide()
-	get_tree().root.add_child(preload("res://credits.tscn").instantiate())

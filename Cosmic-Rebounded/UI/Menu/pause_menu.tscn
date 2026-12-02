@@ -223,27 +223,6 @@ max_level = 1
 skill = "Rebound III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
-[sub_resource type="Resource" id="Resource_jif35"]
-script = ExtResource("9_57l06")
-description = "Use E to explode"
-max_level = 1
-skill = "Explosivity I"
-metadata/_custom_type_script = "uid://4uf0x8nyt8at"
-
-[sub_resource type="Resource" id="Resource_1vrm3"]
-script = ExtResource("9_57l06")
-description = "Larger explosion radius"
-max_level = 1
-skill = "Explosivity II"
-metadata/_custom_type_script = "uid://4uf0x8nyt8at"
-
-[sub_resource type="Resource" id="Resource_qhwox"]
-script = ExtResource("9_57l06")
-description = "Even larger explosion radius and reduced cooldown   -Develope's note: \"Great Explosion God Dynamight!\""
-max_level = 1
-skill = "Explosivity III"
-metadata/_custom_type_script = "uid://4uf0x8nyt8at"
-
 [sub_resource type="Resource" id="Resource_672v4"]
 script = ExtResource("9_57l06")
 description = "Bounce back from death one time   -Developer's note: \"A bit on the nose, don't you think?\""
@@ -312,6 +291,278 @@ script = ExtResource("9_57l06")
 description = "+0.25 seconds of invincibility after being hit"
 max_level = 1
 skill = "Indominability I"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_e4kq7"]
+script = ExtResource("9_57l06")
+description = "More skill points per level up"
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Aquisition I"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_1fj8k"]
+script = ExtResource("9_57l06")
+description = "More skill points per level up"
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Aquisition II"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_et7rs"]
+script = ExtResource("9_57l06")
+description = "More skill points per level up"
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Aquisition III"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_hsj5p"]
+script = ExtResource("9_57l06")
+description = "More xp per enemy killed"
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Reaper I"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_a5kda"]
+script = ExtResource("9_57l06")
+description = "More xp per enemy killed"
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Reaper II"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_ga3ko"]
+script = ExtResource("9_57l06")
+description = "More xp per enemy killed"
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Reaper III"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_eyv0n"]
+script = ExtResource("9_57l06")
+description = "Gain more xp when maintaining a combo above 100"
+max_level = 4
+texture = ExtResource("10_57l06")
+skill = "Succession I"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_2lfla"]
+script = ExtResource("9_57l06")
+description = "Gain more xp when maintaining a combo above 50"
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Succession II"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_aexj4"]
+script = ExtResource("9_57l06")
+description = "Gain more xp when maintaining a combo above 25"
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Succession III"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_2agly"]
+script = ExtResource("9_57l06")
+description = "Focus your hatred into a destructive beam! Use 'Q' while thrusting to activate.   -Developer's note: \"IMMA FIRIN' MAH LAZOR!\""
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Disciplined Rage"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_0cnll"]
+script = ExtResource("9_57l06")
+description = "Expands the spread of the beam"
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Domain I"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_nlqqr"]
+script = ExtResource("9_57l06")
+description = "Expands the spread of the beam"
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Domain II"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_rn8cv"]
+script = ExtResource("9_57l06")
+description = "Expands the spread of the beam"
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Domain III"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_4cytb"]
+script = ExtResource("9_57l06")
+description = "Decreased cooldown time"
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Overhaul I"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_eompi"]
+script = ExtResource("9_57l06")
+description = "Decreased cooldown time"
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Overhaul II"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_yrgcr"]
+script = ExtResource("9_57l06")
+description = "Decreased cooldown time"
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Overhaul III"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_ti8l2"]
+script = ExtResource("9_57l06")
+description = "Beam lasts longer"
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Permanence I"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_ior5e"]
+script = ExtResource("9_57l06")
+description = "Beam lasts longer"
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Permanence II"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_ka1gh"]
+script = ExtResource("9_57l06")
+description = "Beam lasts longer"
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Permanence III"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_jif35"]
+script = ExtResource("9_57l06")
+description = "Use E to explode"
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Explosivity I"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_1vrm3"]
+script = ExtResource("9_57l06")
+description = "Larger explosion radius"
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Explosivity II"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_qhwox"]
+script = ExtResource("9_57l06")
+description = "Even larger explosion radius and reduced cooldown  -Developer's note: \"Great Explosion God Dynamight!\""
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Explosivity III"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_2yith"]
+script = ExtResource("9_57l06")
+description = "Siphon enemy health on kill"
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Leech I"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_a2xqq"]
+script = ExtResource("9_57l06")
+description = "More health siphoned"
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Leech II"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_2h01r"]
+script = ExtResource("9_57l06")
+description = "Even more health siphoned"
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Leech III"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_c48ad"]
+script = ExtResource("9_57l06")
+description = "Maintaining max hp provides a physicality buff   -Developer's note: \"Vahh, I vant to suck your vlood!\""
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Quenched"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_hki0p"]
+script = ExtResource("9_57l06")
+description = "Dashing attack has a wider spread"
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Scything I"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_dyb5e"]
+script = ExtResource("9_57l06")
+description = "Dashing attack has an even wider spread"
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Scything II"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_8yma4"]
+script = ExtResource("9_57l06")
+description = "Dashing attack has an even wider spread and reach"
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Scything III"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_if6cn"]
+script = ExtResource("9_57l06")
+description = "Every 3rd dash has the spread of a whole wall"
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Harvest"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_ryqg1"]
+script = ExtResource("9_57l06")
+description = "Use 'SPACE' to burn hp and turn ghostly    -Developer's note: \"They say his parent built a very strange machine... -D Fenton\""
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Spectral I"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_jteqs"]
+script = ExtResource("9_57l06")
+description = "Less HP Burn"
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Spectral II"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_xxnqe"]
+script = ExtResource("9_57l06")
+description = "Even less HP burn"
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Spectral III"
+metadata/_custom_type_script = "uid://4uf0x8nyt8at"
+
+[sub_resource type="Resource" id="Resource_1l1yw"]
+script = ExtResource("9_57l06")
+description = "Rematerializing creates a plasma blast   -Developer's note: \"HALO MENTIONED!!!\""
+max_level = 3
+texture = ExtResource("10_57l06")
+skill = "Wraith"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
 [sub_resource type="ButtonGroup" id="ButtonGroup_15buc"]
@@ -580,7 +831,6 @@ theme_override_styles/panel = SubResource("StyleBoxEmpty_kdi6k")
 [node name="CarouselContainer" parent="Menu/Panels/SkilltreesPanel" unique_id=788200741 node_paths=PackedStringArray("position_offset_node") instance=ExtResource("6_kdi6k")]
 z_index = 30
 position = Vector2(300, 175)
-follow_button_focus = true
 position_offset_node = NodePath("Panel Select")
 
 [node name="Panel Select" type="Control" parent="Menu/Panels/SkilltreesPanel/CarouselContainer" unique_id=1408576494]
@@ -733,6 +983,213 @@ theme_override_fonts/font = ExtResource("7_qv7eq")
 theme_override_font_sizes/font_size = 30
 text = "Upgrade"
 autowrap_mode = 3
+
+[node name="Scholar" type="Panel" parent="Menu/Panels/SkilltreesPanel/CarouselContainer/Panel Select" unique_id=1600473972]
+modulate = Color(1, 1, 1, 0)
+z_index = -3
+layout_mode = 0
+offset_left = 660.0
+offset_top = -150.0
+offset_right = 860.0
+offset_bottom = 150.0
+scale = Vector2(0.25, 0.25)
+pivot_offset = Vector2(100, 150)
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ggs6p")
+
+[node name="Apprentice Label" type="Label" parent="Menu/Panels/SkilltreesPanel/CarouselContainer/Panel Select/Scholar" unique_id=1262066562]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -183.0
+offset_top = 3.0339966
+offset_right = 183.0
+offset_bottom = 92.034
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("7_qv7eq")
+theme_override_font_sizes/font_size = 45
+text = "Apprentice
+"
+horizontal_alignment = 1
+
+[node name="Locked" type="Label" parent="Menu/Panels/SkilltreesPanel/CarouselContainer/Panel Select/Scholar" unique_id=488981842]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -183.0
+offset_top = -58.5
+offset_right = 183.0
+offset_bottom = 58.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("7_qv7eq")
+theme_override_font_sizes/font_size = 122
+text = "?"
+horizontal_alignment = 1
+
+[node name="UpgradeExp" type="Button" parent="Menu/Panels/SkilltreesPanel/CarouselContainer/Panel Select/Scholar" unique_id=699117236]
+custom_maximum_size = Vector2(195, 30.88)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -97.5
+offset_top = -47.5
+offset_right = 97.5
+offset_bottom = 47.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("7_qv7eq")
+theme_override_font_sizes/font_size = 30
+text = "Upgrade"
+autowrap_mode = 3
+
+[node name="Arsonist" type="Panel" parent="Menu/Panels/SkilltreesPanel/CarouselContainer/Panel Select" unique_id=605893414]
+modulate = Color(1, 1, 1, 0)
+z_index = -4
+layout_mode = 0
+offset_left = 880.0
+offset_top = -150.0
+offset_right = 1080.0
+offset_bottom = 150.0
+scale = Vector2(0.1, 0.1)
+pivot_offset = Vector2(100, 150)
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ggs6p")
+
+[node name="Arsonist Label" type="Label" parent="Menu/Panels/SkilltreesPanel/CarouselContainer/Panel Select/Arsonist" unique_id=571360724]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -144.0
+offset_top = 3.0339966
+offset_right = 144.0
+offset_bottom = 92.034
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("7_qv7eq")
+theme_override_font_sizes/font_size = 45
+text = "Arsonist
+"
+horizontal_alignment = 1
+
+[node name="UpgradeFireAbilities" type="Button" parent="Menu/Panels/SkilltreesPanel/CarouselContainer/Panel Select/Arsonist" unique_id=1021640699]
+custom_maximum_size = Vector2(195, 30.88)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -97.5
+offset_top = -47.5
+offset_right = 97.5
+offset_bottom = 47.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("7_qv7eq")
+theme_override_font_sizes/font_size = 30
+text = "Upgrade"
+autowrap_mode = 3
+
+[node name="Locked" type="Label" parent="Menu/Panels/SkilltreesPanel/CarouselContainer/Panel Select/Arsonist" unique_id=1626755690]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -183.0
+offset_top = -58.5
+offset_right = 183.0
+offset_bottom = 58.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("7_qv7eq")
+theme_override_font_sizes/font_size = 122
+text = "?"
+horizontal_alignment = 1
+
+[node name="Apothecary" type="Panel" parent="Menu/Panels/SkilltreesPanel/CarouselContainer/Panel Select" unique_id=307740190]
+modulate = Color(1, 1, 1, 0)
+z_index = -5
+layout_mode = 0
+offset_left = 1100.0
+offset_top = -150.0
+offset_right = 1300.0
+offset_bottom = 150.0
+scale = Vector2(0.1, 0.1)
+pivot_offset = Vector2(100, 150)
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ggs6p")
+
+[node name="Apothecary Label" type="Label" parent="Menu/Panels/SkilltreesPanel/CarouselContainer/Panel Select/Apothecary" unique_id=2064084411]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -197.5
+offset_top = 3.0339966
+offset_right = 197.5
+offset_bottom = 92.034
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("7_qv7eq")
+theme_override_font_sizes/font_size = 45
+text = "Apothecary
+"
+horizontal_alignment = 1
+
+[node name="UpgradeVampAbilites" type="Button" parent="Menu/Panels/SkilltreesPanel/CarouselContainer/Panel Select/Apothecary" unique_id=52829196]
+custom_maximum_size = Vector2(195, 30.88)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -97.5
+offset_top = -47.5
+offset_right = 97.5
+offset_bottom = 47.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("7_qv7eq")
+theme_override_font_sizes/font_size = 30
+text = "Upgrade"
+autowrap_mode = 3
+
+[node name="Locked" type="Label" parent="Menu/Panels/SkilltreesPanel/CarouselContainer/Panel Select/Apothecary" unique_id=141954643]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -183.0
+offset_top = -58.5
+offset_right = 183.0
+offset_bottom = 58.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("7_qv7eq")
+theme_override_font_sizes/font_size = 122
+text = "?"
+horizontal_alignment = 1
 
 [node name="Left" type="Button" parent="Menu/Panels/SkilltreesPanel" unique_id=1672922587]
 unique_name_in_owner = true
@@ -1136,51 +1593,9 @@ data = SubResource("Resource_7b1iq")
 description = NodePath("../../../../Description1")
 title = NodePath("../../../../Title1")
 
-[node name="Explosivity I" parent="Menu/Panels/Offense Tree/Unlock Dash" unique_id=1178572163 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
-layout_mode = 1
-anchors_preset = 4
-anchor_top = 0.5
-anchor_bottom = 0.5
-offset_top = -140.0
-offset_bottom = -100.0
-grow_vertical = 2
-disabled = true
-data = SubResource("Resource_jif35")
-description = NodePath("../../Description1")
-title = NodePath("../../Title1")
-
-[node name="Explosivity II" parent="Menu/Panels/Offense Tree/Unlock Dash/Explosivity I" unique_id=115218289 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
-layout_mode = 1
-anchors_preset = 4
-anchor_top = 0.5
-anchor_bottom = 0.5
-offset_left = 60.0
-offset_top = -20.0
-offset_right = 100.0
-offset_bottom = 20.0
-grow_vertical = 2
-disabled = true
-data = SubResource("Resource_1vrm3")
-description = NodePath("../../../Description1")
-title = NodePath("../../../Title1")
-
-[node name="Explosivity III" parent="Menu/Panels/Offense Tree/Unlock Dash/Explosivity I/Explosivity II" unique_id=750069285 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
-layout_mode = 1
-anchors_preset = 4
-anchor_top = 0.5
-anchor_bottom = 0.5
-offset_left = 60.0
-offset_top = -20.0
-offset_right = 100.0
-offset_bottom = 20.0
-grow_vertical = 2
-disabled = true
-data = SubResource("Resource_qhwox")
-description = NodePath("../../../../Description1")
-title = NodePath("../../../../Title1")
-
 [node name="Defense Tree" type="Panel" parent="Menu/Panels" unique_id=1899359165]
 unique_name_in_owner = true
+visible = false
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.5
@@ -1337,10 +1752,11 @@ anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
 offset_left = 60.0
-offset_top = -20.0
+offset_top = -30.0
 offset_right = 100.0
-offset_bottom = 20.0
+offset_bottom = 10.0
 grow_vertical = 2
+scale = Vector2(1.5, 1.5)
 disabled = true
 data = SubResource("Resource_1h08r")
 description = NodePath("../../../../Description2")
@@ -1391,6 +1807,673 @@ data = SubResource("Resource_weu3f")
 description = NodePath("../../../Description2")
 title = NodePath("../../../Title2")
 
+[node name="Scholar\'s Tree" type="Panel" parent="Menu/Panels" unique_id=1976809678]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -348.0
+offset_top = -167.99998
+offset_right = 252.0719
+offset_bottom = 160.55464
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.1465292, 1.1078826)
+theme_override_styles/panel = SubResource("StyleBoxFlat_4hy44")
+
+[node name="Description3" type="Label" parent="Menu/Panels/Scholar\'s Tree" unique_id=1377996383]
+custom_minimum_size = Vector2(1, 1)
+custom_maximum_size = Vector2(300, 290)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -316.17163
+offset_top = 46.03374
+offset_right = -16.17163
+offset_bottom = 336.03375
+grow_horizontal = 0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 0, 1)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 8
+theme_override_fonts/font = ExtResource("7_qv7eq")
+theme_override_font_sizes/font_size = 18
+text = "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww"
+autowrap_mode = 3
+
+[node name="Title3" type="Label" parent="Menu/Panels/Scholar\'s Tree" unique_id=240271043]
+custom_minimum_size = Vector2(1, 1)
+custom_maximum_size = Vector2(500, 300)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -394.66937
+offset_top = 8.12359
+offset_right = -51.669373
+offset_bottom = 46.12359
+grow_horizontal = 0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 0, 1)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 8
+theme_override_fonts/font = ExtResource("7_qv7eq")
+theme_override_font_sizes/font_size = 40
+text = "Retention III:"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Aquisition I" parent="Menu/Panels/Scholar\'s Tree" unique_id=110952835 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 20.0
+offset_top = -20.00032
+offset_right = 60.0
+offset_bottom = 19.99968
+grow_vertical = 2
+data = SubResource("Resource_e4kq7")
+description = NodePath("../Description3")
+title = NodePath("../Title3")
+
+[node name="Aquisition II" parent="Menu/Panels/Scholar\'s Tree/Aquisition I" unique_id=83064074 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = -20.0
+offset_right = 100.0
+offset_bottom = 20.0
+grow_vertical = 2
+data = SubResource("Resource_1fj8k")
+description = NodePath("../../Description3")
+title = NodePath("../../Title3")
+
+[node name="Aquisition III" parent="Menu/Panels/Scholar\'s Tree/Aquisition I/Aquisition II" unique_id=816273528 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = -20.0
+offset_right = 100.0
+offset_bottom = 20.0
+grow_vertical = 2
+data = SubResource("Resource_et7rs")
+description = NodePath("../../../Description3")
+title = NodePath("../../../Title3")
+
+[node name="Reaper I" parent="Menu/Panels/Scholar\'s Tree" unique_id=1871754993 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 20.0
+offset_top = 79.99968
+offset_right = 60.0
+offset_bottom = 119.999664
+grow_vertical = 2
+data = SubResource("Resource_hsj5p")
+description = NodePath("../Description3")
+title = NodePath("../Title3")
+
+[node name="Reaper II" parent="Menu/Panels/Scholar\'s Tree/Reaper I" unique_id=411546792 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = -19.999992
+offset_right = 100.0
+offset_bottom = 20.0
+grow_vertical = 2
+data = SubResource("Resource_a5kda")
+description = NodePath("../../Description3")
+title = NodePath("../../Title3")
+
+[node name="Reaper III" parent="Menu/Panels/Scholar\'s Tree/Reaper I/Reaper II" unique_id=1637263627 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = -19.999996
+offset_right = 100.0
+offset_bottom = 19.999989
+grow_vertical = 2
+data = SubResource("Resource_ga3ko")
+description = NodePath("../../../Description3")
+title = NodePath("../../../Title3")
+
+[node name="Succession I" parent="Menu/Panels/Scholar\'s Tree" unique_id=989039473 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 20.0
+offset_top = -120.00031
+offset_right = 60.0
+offset_bottom = -80.00031
+grow_vertical = 2
+data = SubResource("Resource_eyv0n")
+description = NodePath("../Description3")
+title = NodePath("../Title3")
+
+[node name="Succession II" parent="Menu/Panels/Scholar\'s Tree/Succession I" unique_id=1617970180 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = -20.0
+offset_right = 100.0
+offset_bottom = 20.0
+grow_vertical = 2
+data = SubResource("Resource_2lfla")
+description = NodePath("../../Description3")
+title = NodePath("../../Title3")
+
+[node name="Succession III" parent="Menu/Panels/Scholar\'s Tree/Succession I/Succession II" unique_id=1305943147 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = -20.0
+offset_right = 100.0
+offset_bottom = 20.0
+grow_vertical = 2
+data = SubResource("Resource_aexj4")
+description = NodePath("../../../Description3")
+title = NodePath("../../../Title3")
+
+[node name="Arsonist\'s Tree" type="Panel" parent="Menu/Panels" unique_id=978145917]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -348.0
+offset_top = -167.99998
+offset_right = 252.0719
+offset_bottom = 160.55464
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.1465292, 1.1078826)
+theme_override_styles/panel = SubResource("StyleBoxFlat_4hy44")
+
+[node name="Title4" type="Label" parent="Menu/Panels/Arsonist\'s Tree" unique_id=1871898987]
+custom_minimum_size = Vector2(1, 1)
+custom_maximum_size = Vector2(500, 300)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -419.96307
+offset_top = 8.123589
+offset_right = -8.963135
+offset_bottom = 42.12359
+grow_horizontal = 0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 0.21176471, 0, 1)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 8
+theme_override_fonts/font = ExtResource("7_qv7eq")
+theme_override_font_sizes/font_size = 35
+text = "Disciplined Rage"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Description4" type="Label" parent="Menu/Panels/Arsonist\'s Tree" unique_id=1115414478]
+custom_minimum_size = Vector2(1, 1)
+custom_maximum_size = Vector2(300, 290)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -316.17163
+offset_top = 46.033745
+offset_right = -16.17163
+offset_bottom = 336.03375
+grow_horizontal = 0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 0.30588236, 0, 1)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 8
+theme_override_fonts/font = ExtResource("7_qv7eq")
+theme_override_font_sizes/font_size = 18
+text = "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww"
+autowrap_mode = 3
+
+[node name="Disciplined Rage" parent="Menu/Panels/Arsonist\'s Tree" unique_id=640372700 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 20.0
+offset_top = -60.000313
+offset_right = 60.0
+offset_bottom = -20.000305
+grow_vertical = 2
+data = SubResource("Resource_2agly")
+description = NodePath("../Description4")
+title = NodePath("../Title4")
+
+[node name="Domain I" parent="Menu/Panels/Arsonist\'s Tree/Disciplined Rage" unique_id=1316261436 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 30.0
+offset_top = -80.0
+offset_right = 70.0
+offset_bottom = -40.0
+grow_vertical = 2
+data = SubResource("Resource_0cnll")
+description = NodePath("../../Description4")
+title = NodePath("../../Title4")
+
+[node name="Domain II" parent="Menu/Panels/Arsonist\'s Tree/Disciplined Rage/Domain I" unique_id=1464905220 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = -50.0
+offset_right = 100.0
+offset_bottom = -10.0
+grow_vertical = 2
+data = SubResource("Resource_nlqqr")
+description = NodePath("../../../Description4")
+title = NodePath("../../../Title4")
+
+[node name="Domain III" parent="Menu/Panels/Arsonist\'s Tree/Disciplined Rage/Domain I/Domain II" unique_id=164364877 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = 10.0
+offset_right = 100.0
+offset_bottom = 50.0
+grow_vertical = 2
+data = SubResource("Resource_rn8cv")
+description = NodePath("../../../../Description4")
+title = NodePath("../../../../Title4")
+
+[node name="Overhaul I" parent="Menu/Panels/Arsonist\'s Tree/Disciplined Rage" unique_id=1438936527 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = -20.0
+offset_right = 100.0
+offset_bottom = 20.0
+grow_vertical = 2
+data = SubResource("Resource_4cytb")
+description = NodePath("../../Description4")
+title = NodePath("../../Title4")
+
+[node name="Overhaul II" parent="Menu/Panels/Arsonist\'s Tree/Disciplined Rage/Overhaul I" unique_id=809871516 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = -20.0
+offset_right = 100.0
+offset_bottom = 20.0
+grow_vertical = 2
+data = SubResource("Resource_eompi")
+description = NodePath("../../../Description4")
+title = NodePath("../../../Title4")
+
+[node name="Overhaul III" parent="Menu/Panels/Arsonist\'s Tree/Disciplined Rage/Overhaul I/Overhaul II" unique_id=1535205666 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = -20.0
+offset_right = 100.0
+offset_bottom = 20.0
+grow_vertical = 2
+data = SubResource("Resource_yrgcr")
+description = NodePath("../../../../Description4")
+title = NodePath("../../../../Title4")
+
+[node name="Permanence I" parent="Menu/Panels/Arsonist\'s Tree/Disciplined Rage" unique_id=1456394637 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 30.0
+offset_top = 40.0
+offset_right = 70.0
+offset_bottom = 80.0
+grow_vertical = 2
+data = SubResource("Resource_ti8l2")
+description = NodePath("../../Description4")
+title = NodePath("../../Title4")
+
+[node name="Permanence II" parent="Menu/Panels/Arsonist\'s Tree/Disciplined Rage/Permanence I" unique_id=1460587747 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = 10.0
+offset_right = 100.0
+offset_bottom = 50.0
+grow_vertical = 2
+data = SubResource("Resource_ior5e")
+description = NodePath("../../../Description4")
+title = NodePath("../../../Title4")
+
+[node name="Permanence III" parent="Menu/Panels/Arsonist\'s Tree/Disciplined Rage/Permanence I/Permanence II" unique_id=1238750370 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = -40.0
+offset_right = 100.0
+offset_bottom = 0.0
+grow_vertical = 2
+data = SubResource("Resource_ka1gh")
+description = NodePath("../../../../Description4")
+title = NodePath("../../../../Title4")
+
+[node name="ExplosivityI" parent="Menu/Panels/Arsonist\'s Tree" unique_id=1226104014 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = -59.999634
+offset_right = 60.0
+offset_bottom = -19.999634
+grow_vertical = 0
+data = SubResource("Resource_jif35")
+description = NodePath("../Description4")
+title = NodePath("../Title4")
+
+[node name="ExplosivityII" parent="Menu/Panels/Arsonist\'s Tree/ExplosivityI" unique_id=89507226 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = -20.0
+offset_right = 100.0
+offset_bottom = 20.000008
+grow_vertical = 2
+data = SubResource("Resource_1vrm3")
+description = NodePath("../../Description4")
+title = NodePath("../../Title4")
+
+[node name="ExplosivityIII" parent="Menu/Panels/Arsonist\'s Tree/ExplosivityI/ExplosivityII" unique_id=1560795632 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = -20.000004
+offset_right = 100.0
+offset_bottom = 20.000004
+grow_vertical = 2
+data = SubResource("Resource_qhwox")
+description = NodePath("../../../Description4")
+title = NodePath("../../../Title4")
+
+[node name="Apothecary\'s Tree" type="Panel" parent="Menu/Panels" unique_id=2137120849]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -348.0
+offset_top = -167.99998
+offset_right = 252.0719
+offset_bottom = 160.55464
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.1465292, 1.1078826)
+theme_override_styles/panel = SubResource("StyleBoxFlat_4hy44")
+
+[node name="Description5" type="Label" parent="Menu/Panels/Apothecary\'s Tree" unique_id=1238333149]
+custom_minimum_size = Vector2(1, 1)
+custom_maximum_size = Vector2(300, 290)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -308.32178
+offset_top = 46.033745
+offset_right = -8.321777
+offset_bottom = 336.03375
+grow_horizontal = 0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 0.30588236, 1, 1)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 8
+theme_override_fonts/font = ExtResource("7_qv7eq")
+theme_override_font_sizes/font_size = 18
+text = "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww"
+autowrap_mode = 3
+
+[node name="Title5" type="Label" parent="Menu/Panels/Apothecary\'s Tree" unique_id=423995867]
+custom_minimum_size = Vector2(1, 1)
+custom_maximum_size = Vector2(500, 300)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -379.842
+offset_top = 8.123589
+offset_right = -36.84204
+offset_bottom = 46.12359
+grow_horizontal = 0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 0.21176471, 1, 1)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 8
+theme_override_fonts/font = ExtResource("7_qv7eq")
+theme_override_font_sizes/font_size = 40
+text = "Retention III:"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Leech I" parent="Menu/Panels/Apothecary\'s Tree" unique_id=842977090 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 20.0
+offset_top = -120.00031
+offset_right = 60.0
+offset_bottom = -80.00033
+grow_vertical = 2
+data = SubResource("Resource_2yith")
+description = NodePath("../Description5")
+title = NodePath("../Title5")
+
+[node name="Leech II" parent="Menu/Panels/Apothecary\'s Tree/Leech I" unique_id=1784005347 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = -19.999992
+offset_right = 100.0
+offset_bottom = 20.000008
+grow_vertical = 2
+data = SubResource("Resource_a2xqq")
+description = NodePath("../../Description5")
+title = NodePath("../../Title5")
+
+[node name="Leech III" parent="Menu/Panels/Apothecary\'s Tree/Leech I/Leech II" unique_id=541533539 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = -20.0
+offset_right = 100.0
+offset_bottom = 20.0
+grow_vertical = 2
+data = SubResource("Resource_2h01r")
+description = NodePath("../../../Description5")
+title = NodePath("../../../Title5")
+
+[node name="Quenched" parent="Menu/Panels/Apothecary\'s Tree/Leech I/Leech II/Leech III" unique_id=2004676453 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = -20.0
+offset_right = 100.0
+offset_bottom = 20.0
+grow_vertical = 2
+data = SubResource("Resource_c48ad")
+description = NodePath("../../../../Description5")
+title = NodePath("../../../../Title5")
+
+[node name="Scything I" parent="Menu/Panels/Apothecary\'s Tree" unique_id=1022047115 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 20.0
+offset_top = -20.00032
+offset_right = 60.0
+offset_bottom = 19.99968
+grow_vertical = 2
+data = SubResource("Resource_hki0p")
+description = NodePath("../Description5")
+title = NodePath("../Title5")
+
+[node name="Scything II" parent="Menu/Panels/Apothecary\'s Tree/Scything I" unique_id=1299147767 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = -20.0
+offset_right = 100.0
+offset_bottom = 20.0
+grow_vertical = 2
+data = SubResource("Resource_dyb5e")
+description = NodePath("../../Description5")
+title = NodePath("../../Title5")
+
+[node name="Scything III" parent="Menu/Panels/Apothecary\'s Tree/Scything I/Scything II" unique_id=1036481697 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = -20.0
+offset_right = 100.0
+offset_bottom = 20.0
+grow_vertical = 2
+data = SubResource("Resource_8yma4")
+description = NodePath("../../../Description5")
+title = NodePath("../../../Title5")
+
+[node name="Harvest" parent="Menu/Panels/Apothecary\'s Tree/Scything I/Scything II/Scything III" unique_id=1108416345 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = -20.0
+offset_right = 100.0
+offset_bottom = 20.0
+grow_vertical = 2
+data = SubResource("Resource_if6cn")
+description = NodePath("../../../../Description5")
+title = NodePath("../../../../Title5")
+
+[node name="Spectral I" parent="Menu/Panels/Apothecary\'s Tree" unique_id=873688117 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 20.0
+offset_top = 79.99968
+offset_right = 60.0
+offset_bottom = 119.999664
+grow_vertical = 2
+data = SubResource("Resource_ryqg1")
+description = NodePath("../Description5")
+title = NodePath("../Title5")
+
+[node name="Spectral II" parent="Menu/Panels/Apothecary\'s Tree/Spectral I" unique_id=497369586 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = -19.999992
+offset_right = 100.0
+offset_bottom = 20.000008
+grow_vertical = 2
+data = SubResource("Resource_jteqs")
+description = NodePath("../../Description5")
+title = NodePath("../../Title5")
+
+[node name="Spectral III" parent="Menu/Panels/Apothecary\'s Tree/Spectral I/Spectral II" unique_id=1673455039 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = -20.0
+offset_right = 100.0
+offset_bottom = 20.0
+grow_vertical = 2
+data = SubResource("Resource_xxnqe")
+description = NodePath("../../../Description5")
+title = NodePath("../../../Title5")
+
+[node name="Wraith" parent="Menu/Panels/Apothecary\'s Tree/Spectral I/Spectral II/Spectral III" unique_id=2091070826 node_paths=PackedStringArray("description", "title") instance=ExtResource("8_6q4ei")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = -20.0
+offset_right = 100.0
+offset_bottom = 20.0
+grow_vertical = 2
+data = SubResource("Resource_1l1yw")
+description = NodePath("../../../../Description5")
+title = NodePath("../../../../Title5")
+
 [node name="MainButtons" type="Control" parent="Menu" unique_id=1060669825]
 unique_name_in_owner = true
 anchors_preset = 0
@@ -1421,6 +2504,27 @@ texture_normal = ExtResource("6_6q4ei")
 texture_pressed = ExtResource("7_14ist")
 stretch_mode = 4
 
+[node name="SettingsButton" type="TextureButton" parent="Menu/MainButtons" unique_id=862944627]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -4.0700684
+offset_top = -165.40648
+offset_right = 64.61551
+offset_bottom = -92.87848
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.3286563, 1.2556956)
+toggle_mode = true
+button_group = SubResource("ButtonGroup_15buc")
+texture_normal = ExtResource("10_ge871")
+texture_pressed = ExtResource("11_ttvof")
+stretch_mode = 4
+
 [node name="VolumeButton" type="TextureButton" parent="Menu/MainButtons" unique_id=1437962803]
 unique_name_in_owner = true
 layout_mode = 1
@@ -1442,27 +2546,6 @@ texture_normal = ExtResource("8_57l06")
 texture_pressed = ExtResource("9_ohbit")
 stretch_mode = 4
 
-[node name="SettingsButton" type="TextureButton" parent="Menu/MainButtons" unique_id=862944627]
-unique_name_in_owner = true
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -4.070098
-offset_top = -165.40648
-offset_right = 64.61548
-offset_bottom = -92.87848
-grow_horizontal = 2
-grow_vertical = 2
-scale = Vector2(1.3286563, 1.2556956)
-toggle_mode = true
-button_group = SubResource("ButtonGroup_15buc")
-texture_normal = ExtResource("10_ge871")
-texture_pressed = ExtResource("11_ttvof")
-stretch_mode = 4
-
 [node name="Skilltrees" type="TextureButton" parent="Menu/MainButtons" unique_id=1676949222]
 unique_name_in_owner = true
 layout_mode = 1
@@ -1472,9 +2555,9 @@ anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = -495.46753
-offset_top = -78.473076
+offset_top = -78.47308
 offset_right = -401.9901
-offset_bottom = -5.945076
+offset_bottom = -5.9450836
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(1.3286563, 1.2556956)
@@ -1483,6 +2566,36 @@ button_group = SubResource("ButtonGroup_4fscj")
 texture_normal = ExtResource("10_ge871")
 texture_pressed = ExtResource("11_ttvof")
 stretch_mode = 4
+
+[node name="BackButton" type="TextureButton" parent="Menu/MainButtons" unique_id=1411992781]
+unique_name_in_owner = true
+layout_mode = 1
+offset_left = -475.447
+offset_top = -211.30501
+offset_right = -390.46854
+offset_bottom = -150.1334
+scale = Vector2(1.1692321, 1.1504468)
+toggle_mode = true
+button_group = SubResource("ButtonGroup_15buc")
+texture_normal = ExtResource("6_6q4ei")
+texture_pressed = ExtResource("7_14ist")
+stretch_mode = 4
+flip_h = true
+
+[node name="BackButton2" type="TextureButton" parent="Menu/MainButtons" unique_id=907977114]
+unique_name_in_owner = true
+layout_mode = 1
+offset_left = -475.447
+offset_top = -211.30501
+offset_right = -390.46854
+offset_bottom = -150.1334
+scale = Vector2(1.1692321, 1.1504468)
+toggle_mode = true
+button_group = SubResource("ButtonGroup_15buc")
+texture_normal = ExtResource("6_6q4ei")
+texture_pressed = ExtResource("7_14ist")
+stretch_mode = 4
+flip_h = true
 
 [node name="SfxUiHover" type="AudioStreamPlayer2D" parent="Menu" unique_id=507846303]
 stream = SubResource("AudioStreamRandomizer_w5wmu")
@@ -1509,17 +2622,22 @@ bus = &"SFX"
 [connection signal="pressed" from="Menu/Panels/SkilltreesPanel/CarouselContainer/Panel Select/Mobility/UpgradeMobility" to="Menu" method="_on_upgrade_mobility_pressed"]
 [connection signal="pressed" from="Menu/Panels/SkilltreesPanel/CarouselContainer/Panel Select/Offense/UpgradeOffense" to="Menu" method="_on_upgrade_offense_pressed"]
 [connection signal="pressed" from="Menu/Panels/SkilltreesPanel/CarouselContainer/Panel Select/Defense/UpgradeDefense" to="Menu" method="_on_upgrade_defense_pressed"]
+[connection signal="pressed" from="Menu/Panels/SkilltreesPanel/CarouselContainer/Panel Select/Scholar/UpgradeExp" to="Menu" method="_on_upgrade_exp_pressed"]
+[connection signal="pressed" from="Menu/Panels/SkilltreesPanel/CarouselContainer/Panel Select/Arsonist/UpgradeFireAbilities" to="Menu" method="_on_upgrade_fire_abilities_pressed"]
+[connection signal="pressed" from="Menu/Panels/SkilltreesPanel/CarouselContainer/Panel Select/Apothecary/UpgradeVampAbilites" to="Menu" method="_on_upgrade_vamp_abilites_pressed"]
 [connection signal="pressed" from="Menu/Panels/SkilltreesPanel/Left" to="Menu" method="_on_left_pressed"]
 [connection signal="pressed" from="Menu/Panels/SkilltreesPanel/Right" to="Menu" method="_on_right_pressed"]
 [connection signal="mouse_entered" from="Menu/MainButtons/PlayButton" to="Menu" method="_on_play_button_mouse_entered"]
 [connection signal="mouse_exited" from="Menu/MainButtons/PlayButton" to="Menu" method="_on_play_button_mouse_exited"]
 [connection signal="toggled" from="Menu/MainButtons/PlayButton" to="Menu" method="_on_play_button_toggled"]
-[connection signal="mouse_entered" from="Menu/MainButtons/VolumeButton" to="Menu" method="_on_volume_button_mouse_entered"]
-[connection signal="mouse_exited" from="Menu/MainButtons/VolumeButton" to="Menu" method="_on_volume_button_mouse_exited"]
-[connection signal="toggled" from="Menu/MainButtons/VolumeButton" to="Menu" method="_on_volume_button_toggled"]
 [connection signal="mouse_entered" from="Menu/MainButtons/SettingsButton" to="Menu" method="_on_settings_button_mouse_entered"]
 [connection signal="mouse_exited" from="Menu/MainButtons/SettingsButton" to="Menu" method="_on_settings_button_mouse_exited"]
 [connection signal="toggled" from="Menu/MainButtons/SettingsButton" to="Menu" method="_on_settings_button_toggled"]
+[connection signal="mouse_entered" from="Menu/MainButtons/VolumeButton" to="Menu" method="_on_volume_button_mouse_entered"]
+[connection signal="mouse_exited" from="Menu/MainButtons/VolumeButton" to="Menu" method="_on_volume_button_mouse_exited"]
+[connection signal="toggled" from="Menu/MainButtons/VolumeButton" to="Menu" method="_on_volume_button_toggled"]
 [connection signal="mouse_entered" from="Menu/MainButtons/Skilltrees" to="Menu" method="_on_skilltrees_mouse_entered"]
 [connection signal="mouse_exited" from="Menu/MainButtons/Skilltrees" to="Menu" method="_on_skilltrees_mouse_exited"]
 [connection signal="toggled" from="Menu/MainButtons/Skilltrees" to="Menu" method="_on_skilltrees_toggled"]
+[connection signal="toggled" from="Menu/MainButtons/BackButton" to="Menu" method="_on_back_button_toggled"]
+[connection signal="toggled" from="Menu/MainButtons/BackButton2" to="Menu" method="_on_back_button_2_toggled"]
