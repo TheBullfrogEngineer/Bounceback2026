@@ -7,14 +7,14 @@
 [ext_resource type="Texture2D" uid="uid://2q7wwu40r3k8" path="res://Assets/Textures/Planets and Stuff/Pyrax.png" id="4_xdscm"]
 [ext_resource type="PackedScene" uid="uid://d263dfso6pxwe" path="res://UI/HUD/Waypoints/waypoint_marker.tscn" id="5_5e7b7"]
 [ext_resource type="PackedScene" uid="uid://clu42du2dffit" path="res://Entities/Player/triangle.tscn" id="6_xxqy0"]
-[ext_resource type="Script" uid="uid://i0w4ld37ajox" path="res://Levels/Cyrax Level/cryax.gd" id="7_478yy"]
+[ext_resource type="Script" uid="uid://i0w4ld37ajox" path="res://Levels/Lobby/cryax.gd" id="7_478yy"]
 [ext_resource type="Texture2D" uid="uid://7gijjnumbc42" path="res://Assets/Textures/Planets and Stuff/Cyrax.png" id="7_hrp2l"]
 [ext_resource type="Texture2D" uid="uid://bv0ky3wdxrmru" path="res://Assets/Textures/Planets and Stuff/Toxaris.png" id="8_62d5x"]
 [ext_resource type="Script" uid="uid://bm6unn14f8qwc" path="res://Levels/Lobby/toxaris.gd" id="9_5t178"]
 [ext_resource type="Texture2D" uid="uid://cae82si8xcwlx" path="res://Assets/Textures/Planets and Stuff/Blackhole.png" id="9_55sts"]
 [ext_resource type="Script" uid="uid://wmraiuuq2jsa" path="res://Levels/Lobby/black_hole.gd" id="9_62d5x"]
-[ext_resource type="Texture2D" uid="uid://clmk613frlouq" path="res://Assets/Textures/Planets and Stuff/Asteroid.png" id="9_xdscm"]
 [ext_resource type="PackedScene" uid="uid://dqti32tgx54ub" path="res://UI/Menu/pause_menu.tscn" id="10_xdscm"]
+[ext_resource type="Texture2D" uid="uid://big07re7ttytq" path="res://Assets/Textures/Planets and Stuff/Meteor.png" id="16_478yy"]
 [ext_resource type="Script" uid="uid://u6gq3mopm0mq" path="res://Levels/Template Parts/camera_shake.gd" id="25_013ry"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_xng1g"]
@@ -230,8 +230,14 @@ animations = [{
 "speed": 4.0
 }]
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_xng1g"]
+radius = 66.23656
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4ayxd"]
 size = Vector2(499.90994, 408.26004)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_5t178"]
+load_path = "res://.godot/imported/Asteroid.png-83635fa126887af9f30428f43148d037.ctex"
 
 [node name="Map" type="Node2D" unique_id=2120505794]
 script = ExtResource("1_r3v2t")
@@ -357,6 +363,1017 @@ position_smoothing_enabled = true
 position_smoothing_speed = 10.0
 script = ExtResource("25_013ry")
 
+[node name="Asteroid" type="Node2D" parent="." unique_id=1372950248]
+position = Vector2(-14820, 8298)
+scale = Vector2(5, 5)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Asteroid" unique_id=214602273]
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D" unique_id=243433781]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D" unique_id=1036118976]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="Asteroid" unique_id=911686255]
+position = Vector2(1891.8, 1570.8)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D2" unique_id=1450890746]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D2" unique_id=1684742873]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="Asteroid" unique_id=871947034]
+position = Vector2(-249, 1116)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D3" unique_id=375708515]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D3" unique_id=550768067]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D4" type="StaticBody2D" parent="Asteroid" unique_id=999164111]
+position = Vector2(1846, -442.40002)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D4" unique_id=123547863]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D4" unique_id=224869655]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D5" type="StaticBody2D" parent="Asteroid" unique_id=837231620]
+position = Vector2(2709.6, 441.59998)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D5" unique_id=48606428]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D5" unique_id=1476530624]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D6" type="StaticBody2D" parent="Asteroid" unique_id=655029384]
+position = Vector2(-1137.8, 441.59998)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D6" unique_id=724079347]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D6" unique_id=1837288544]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D7" type="StaticBody2D" parent="Asteroid" unique_id=529169521]
+position = Vector2(3103.2, 1448.2)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D7" unique_id=1601921697]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D7" unique_id=1656883283]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D8" type="StaticBody2D" parent="Asteroid" unique_id=433800129]
+position = Vector2(1498.7999, 829.99994)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D8" unique_id=1201980158]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D8" unique_id=1280751318]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D9" type="StaticBody2D" parent="Asteroid" unique_id=1416736090]
+position = Vector2(3328, -74.400085)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D9" unique_id=1791024764]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D9" unique_id=450917681]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D10" type="StaticBody2D" parent="Asteroid" unique_id=1804388926]
+position = Vector2(3987.2, 789.2)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D10" unique_id=981974779]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D10" unique_id=451104705]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D11" type="StaticBody2D" parent="Asteroid" unique_id=778983100]
+position = Vector2(4590.2, 206.79999)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D11" unique_id=1154534610]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D11" unique_id=1908388681]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D12" type="StaticBody2D" parent="Asteroid" unique_id=593705584]
+position = Vector2(2618, -541.2)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D12" unique_id=849559982]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D12" unique_id=2030383410]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D13" type="StaticBody2D" parent="Asteroid" unique_id=1929918552]
+position = Vector2(4639.6, 1437.2)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D13" unique_id=299697188]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D13" unique_id=438960742]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D14" type="StaticBody2D" parent="Asteroid" unique_id=419585615]
+position = Vector2(237.6001, 1678.3999)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D14" unique_id=1933486401]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D14" unique_id=1463171124]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D15" type="StaticBody2D" parent="Asteroid" unique_id=48728450]
+position = Vector2(416.8001, -807.00024)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D15" unique_id=1787410579]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D15" unique_id=67459995]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D16" type="StaticBody2D" parent="Asteroid" unique_id=1724123053]
+position = Vector2(1282.4001, -1406.8)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D16" unique_id=511120772]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D16" unique_id=1433912062]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D17" type="StaticBody2D" parent="Asteroid" unique_id=2021953758]
+position = Vector2(-1295.8, -417.60016)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D17" unique_id=973512002]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D17" unique_id=1735873938]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D18" type="StaticBody2D" parent="Asteroid" unique_id=589374141]
+position = Vector2(-1462.8, 1220.7998)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D18" unique_id=1809777390]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D18" unique_id=669962024]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D19" type="StaticBody2D" parent="Asteroid" unique_id=1700601326]
+position = Vector2(-2272.8, 590.2002)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D19" unique_id=228629752]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D19" unique_id=852953941]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D20" type="StaticBody2D" parent="Asteroid" unique_id=863630907]
+position = Vector2(-2526.2, -454.59998)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D20" unique_id=1724928789]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D20" unique_id=1344227950]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D21" type="StaticBody2D" parent="Asteroid" unique_id=935152485]
+position = Vector2(-1301.9999, -1530.4)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D21" unique_id=2073984260]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D21" unique_id=1424229566]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D22" type="StaticBody2D" parent="Asteroid" unique_id=1888127603]
+position = Vector2(-3004.5999, -1719.6001)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D22" unique_id=1933594463]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D22" unique_id=1170954445]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D23" type="StaticBody2D" parent="Asteroid" unique_id=1157253922]
+position = Vector2(-7.5998535, -1869.0001)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D23" unique_id=868660040]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D23" unique_id=1660989106]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D24" type="StaticBody2D" parent="Asteroid" unique_id=223145311]
+position = Vector2(2451.8, -1839.2)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D24" unique_id=1162990370]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D24" unique_id=1432911291]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D25" type="StaticBody2D" parent="Asteroid" unique_id=1787848130]
+position = Vector2(4363.6, -584.6)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D25" unique_id=1126126101]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D25" unique_id=1436658449]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D26" type="StaticBody2D" parent="Asteroid" unique_id=750611463]
+position = Vector2(4941.2, -1640.0001)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D26" unique_id=1746075224]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D26" unique_id=646234175]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D27" type="StaticBody2D" parent="Asteroid" unique_id=1896201843]
+position = Vector2(3915.6, -2098)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D27" unique_id=438552990]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D27" unique_id=1439404066]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D28" type="StaticBody2D" parent="Asteroid" unique_id=1643175304]
+position = Vector2(3527.2002, 2263.2002)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D28" unique_id=592988283]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D28" unique_id=278927817]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D29" type="StaticBody2D" parent="Asteroid" unique_id=2000300663]
+position = Vector2(4722, 2402.6)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D29" unique_id=167352116]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D29" unique_id=605605817]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D30" type="StaticBody2D" parent="Asteroid" unique_id=1088323826]
+position = Vector2(4622.6, 3498.0002)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D30" unique_id=297095112]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D30" unique_id=1725202425]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D31" type="StaticBody2D" parent="Asteroid" unique_id=1824044588]
+position = Vector2(2820.4, 3707.0002)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D31" unique_id=464442464]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D31" unique_id=480946374]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D32" type="StaticBody2D" parent="Asteroid" unique_id=1479410859]
+position = Vector2(2183.2, 2930.4)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D32" unique_id=481205548]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D32" unique_id=1809749589]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D33" type="StaticBody2D" parent="Asteroid" unique_id=40287642]
+position = Vector2(1366.7999, 2293.2)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D33" unique_id=1923787647]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D33" unique_id=1210597446]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D34" type="StaticBody2D" parent="Asteroid" unique_id=580029324]
+position = Vector2(1018.40015, 3488)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D34" unique_id=1981034916]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D34" unique_id=1125616332]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D35" type="StaticBody2D" parent="Asteroid" unique_id=53368237]
+position = Vector2(580.20013, 2860.8)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D35" unique_id=1356332539]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D35" unique_id=1873426963]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D36" type="StaticBody2D" parent="Asteroid" unique_id=1997548608]
+position = Vector2(-295.99988, 3338.8)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D36" unique_id=1867086352]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D36" unique_id=1183783883]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D37" type="StaticBody2D" parent="Asteroid" unique_id=947531177]
+position = Vector2(-116.800064, 2383)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D37" unique_id=1801711660]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D37" unique_id=734015383]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D38" type="StaticBody2D" parent="Asteroid" unique_id=1193875125]
+position = Vector2(-714.2001, 1775.6)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D38" unique_id=566857097]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D38" unique_id=1903944667]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D39" type="StaticBody2D" parent="Asteroid" unique_id=861022529]
+position = Vector2(-1172.2001, 2542.2)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D39" unique_id=1850247979]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D39" unique_id=1791086974]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D40" type="StaticBody2D" parent="Asteroid" unique_id=185896447]
+position = Vector2(-1899, 1905)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D40" unique_id=1173294365]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D40" unique_id=2101933687]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D41" type="StaticBody2D" parent="Asteroid" unique_id=814274138]
+position = Vector2(-1351.3999, 3637.6)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D41" unique_id=136723524]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D41" unique_id=2028904875]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D42" type="StaticBody2D" parent="Asteroid" unique_id=1829300881]
+position = Vector2(-2715.6, 1457)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D42" unique_id=783837077]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D42" unique_id=209174234]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D43" type="StaticBody2D" parent="Asteroid" unique_id=2043454295]
+position = Vector2(-3253.2002, 83)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D43" unique_id=916276954]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D43" unique_id=1629028795]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D44" type="StaticBody2D" parent="Asteroid" unique_id=878089534]
+position = Vector2(-3233.2002, -1022.2001)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D44" unique_id=1316333235]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D44" unique_id=832443543]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D45" type="StaticBody2D" parent="Asteroid" unique_id=336327015]
+position = Vector2(-649.40015, -956.4001)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D45" unique_id=40156195]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D45" unique_id=882269823]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D46" type="StaticBody2D" parent="Asteroid" unique_id=899734194]
+position = Vector2(-1835.2002, 21.199951)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D46" unique_id=1337732749]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D46" unique_id=138504516]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D47" type="StaticBody2D" parent="Asteroid" unique_id=224388723]
+position = Vector2(-2713.2002, 2492.4)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D47" unique_id=377278794]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D47" unique_id=1308870069]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D48" type="StaticBody2D" parent="Asteroid" unique_id=428522005]
+position = Vector2(-1572.6002, 3035.5999)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D48" unique_id=304921086]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D48" unique_id=1041489020]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D49" type="StaticBody2D" parent="Asteroid" unique_id=378781771]
+position = Vector2(-3138.6, 3633)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D49" unique_id=681438394]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D49" unique_id=1004622888]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D50" type="StaticBody2D" parent="Asteroid" unique_id=1245320116]
+position = Vector2(-3310.6, 2094.2)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D50" unique_id=1793049530]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D50" unique_id=181460839]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D51" type="StaticBody2D" parent="Asteroid" unique_id=624039125]
+position = Vector2(-1934.8, -1988.2002)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D51" unique_id=21592208]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D51" unique_id=1326286927]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D52" type="StaticBody2D" parent="Asteroid" unique_id=333937325]
+position = Vector2(1028.4001, 1401.4)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D52" unique_id=668237600]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D52" unique_id=840996700]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D53" type="StaticBody2D" parent="Asteroid" unique_id=136249612]
+position = Vector2(142.19995, -1347.2001)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D53" unique_id=549791268]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D53" unique_id=1725248957]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D54" type="StaticBody2D" parent="Asteroid" unique_id=34731462]
+position = Vector2(2207, -1152.6)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D54" unique_id=445532243]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D54" unique_id=1681917520]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D55" type="StaticBody2D" parent="Asteroid" unique_id=1008442349]
+position = Vector2(-1751.6001, -967.4001)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D55" unique_id=857819891]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D55" unique_id=1683301540]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D56" type="StaticBody2D" parent="Asteroid" unique_id=99592131]
+position = Vector2(-551.2001, -293.6001)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D56" unique_id=625181359]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D56" unique_id=94737510]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D57" type="StaticBody2D" parent="Asteroid" unique_id=2072919278]
+position = Vector2(1032.7999, -206.79999)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D57" unique_id=1931003762]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D57" unique_id=830160082]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D58" type="StaticBody2D" parent="Asteroid" unique_id=657200942]
+position = Vector2(2505.7998, 2179.6)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D58" unique_id=1819314481]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D58" unique_id=2102313094]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D59" type="StaticBody2D" parent="Asteroid" unique_id=1640188143]
+position = Vector2(1831, 3488)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D59" unique_id=1528991156]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D59" unique_id=420468326]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D60" type="StaticBody2D" parent="Asteroid" unique_id=1176144672]
+position = Vector2(3913, 1587.2)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D60" unique_id=920663130]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D60" unique_id=1016149056]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D61" type="StaticBody2D" parent="Asteroid" unique_id=761555923]
+position = Vector2(-3147.4, 871.19995)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D61" unique_id=20590170]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D61" unique_id=2106123234]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D62" type="StaticBody2D" parent="Asteroid" unique_id=114677779]
+position = Vector2(3123, -1465.8)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D62" unique_id=1438471634]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D62" unique_id=1793236309]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D63" type="StaticBody2D" parent="Asteroid" unique_id=1737967948]
+position = Vector2(3369.8, -791.0001)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D63" unique_id=1388053282]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D63" unique_id=758818372]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D64" type="StaticBody2D" parent="Asteroid" unique_id=1032478633]
+position = Vector2(4645.2, -1144.8002)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D64" unique_id=201374922]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D64" unique_id=46013328]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D65" type="StaticBody2D" parent="Asteroid" unique_id=1537428342]
+position = Vector2(-547.1997, 624.3999)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D65" unique_id=2079132083]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D65" unique_id=1086510222]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D66" type="StaticBody2D" parent="Asteroid" unique_id=1503693532]
+position = Vector2(2950.2, 2895.5999)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D66" unique_id=1129358406]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D66" unique_id=1627966835]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D67" type="StaticBody2D" parent="Asteroid" unique_id=1680895763]
+position = Vector2(4201, 2582.7998)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D67" unique_id=453482391]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D67" unique_id=1606804526]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D68" type="StaticBody2D" parent="Asteroid" unique_id=991721601]
+position = Vector2(313.19995, 1007.4)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D68" unique_id=1201064206]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D68" unique_id=110201968]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D69" type="StaticBody2D" parent="Asteroid" unique_id=1653718420]
+position = Vector2(1646.7999, 246.60004)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D69" unique_id=1795593768]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D69" unique_id=1437092590]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D70" type="StaticBody2D" parent="Asteroid" unique_id=1014456214]
+position = Vector2(2346.7998, 1002.80005)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D70" unique_id=1210875118]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D70" unique_id=673628647]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D71" type="StaticBody2D" parent="Asteroid" unique_id=1774864382]
+position = Vector2(-2086.0005, 1330.4)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D71" unique_id=1162296419]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D71" unique_id=498347655]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
+[node name="StaticBody2D72" type="StaticBody2D" parent="Asteroid" unique_id=683535453]
+position = Vector2(1109.3999, -2000.6)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Asteroid/StaticBody2D72" unique_id=1751866122]
+position = Vector2(2201.2002, -2102)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("CircleShape2D_xng1g")
+
+[node name="Sprite2D" type="Sprite2D" parent="Asteroid/StaticBody2D72" unique_id=1040562277]
+position = Vector2(2207, -2094.4001)
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("16_478yy")
+
 [node name="Borders" type="Node2D" parent="." unique_id=7262330]
 
 [node name="Top" type="StaticBody2D" parent="Borders" unique_id=1645593231]
@@ -412,79 +1429,79 @@ shape = SubResource("RectangleShape2D_4ayxd")
 [node name="Sprite2D" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=1626721731]
 position = Vector2(17468.094, -14924.727)
 scale = Vector2(5.3598704, 5.3598704)
-texture = ExtResource("9_xdscm")
+texture = SubResource("CompressedTexture2D_5t178")
 
 [node name="Sprite2D2" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=1632973532]
 position = Vector2(5856.0938, -14809.727)
 scale = Vector2(5.3598704, 5.3598704)
-texture = ExtResource("9_xdscm")
+texture = SubResource("CompressedTexture2D_5t178")
 
 [node name="Sprite2D3" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=1784713070]
 position = Vector2(-5736.9063, -14691.727)
 scale = Vector2(5.3598704, 5.3598704)
-texture = ExtResource("9_xdscm")
+texture = SubResource("CompressedTexture2D_5t178")
 
 [node name="Sprite2D4" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=214978837]
 position = Vector2(-17333, -14666)
 scale = Vector2(5.3598704, 5.3598704)
-texture = ExtResource("9_xdscm")
+texture = SubResource("CompressedTexture2D_5t178")
 
 [node name="Sprite2D5" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=1219008725]
 z_index = 1
 position = Vector2(17891, 18601.273)
 scale = Vector2(5.8176785, 5.3598704)
-texture = ExtResource("9_xdscm")
+texture = SubResource("CompressedTexture2D_5t178")
 
 [node name="Sprite2D6" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=451702733]
 position = Vector2(5781.8203, 18716.273)
 scale = Vector2(5.3598704, 5.3598704)
-texture = ExtResource("9_xdscm")
+texture = SubResource("CompressedTexture2D_5t178")
 
 [node name="Sprite2D7" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=950892182]
 position = Vector2(-5811.1797, 18834.273)
 scale = Vector2(5.3598704, 5.3598704)
-texture = ExtResource("9_xdscm")
+texture = SubResource("CompressedTexture2D_5t178")
 
 [node name="Sprite2D8" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=954920861]
 position = Vector2(-17450.18, 18961.273)
 scale = Vector2(5.3598704, 5.3598704)
-texture = ExtResource("9_xdscm")
+texture = SubResource("CompressedTexture2D_5t178")
 
 [node name="Sprite2D9" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=546733912]
 position = Vector2(-23334.727, -9101.999)
 rotation = 1.5707964
 scale = Vector2(5.3598704, 5.3598704)
-texture = ExtResource("9_xdscm")
+texture = SubResource("CompressedTexture2D_5t178")
 
 [node name="Sprite2D10" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=1247454700]
 position = Vector2(-23319.727, 2444)
 rotation = 1.5707964
 scale = Vector2(5.3598704, 5.3598704)
-texture = ExtResource("9_xdscm")
+texture = SubResource("CompressedTexture2D_5t178")
 
 [node name="Sprite2D12" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=1140914293]
 position = Vector2(23380, -9365)
 rotation = 1.5707964
 scale = Vector2(5.3598704, 5.3598704)
-texture = ExtResource("9_xdscm")
+texture = SubResource("CompressedTexture2D_5t178")
 
 [node name="Sprite2D13" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=1559601750]
 position = Vector2(23423, 2135)
 rotation = 1.5707964
 scale = Vector2(5.3598704, 5.3598704)
-texture = ExtResource("9_xdscm")
+texture = SubResource("CompressedTexture2D_5t178")
 
 [node name="Sprite2D14" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=1020067544]
 position = Vector2(23490, 13602)
 rotation = 1.5707964
 scale = Vector2(5.3598704, 5.3598704)
-texture = ExtResource("9_xdscm")
+texture = SubResource("CompressedTexture2D_5t178")
 
 [node name="Sprite2D11" type="Sprite2D" parent="Borders/Asteroid Barrier" unique_id=1989252333]
 position = Vector2(-23291.727, 13965)
 rotation = 1.5707964
 scale = Vector2(5.3598704, 5.3598704)
-texture = ExtResource("9_xdscm")
+texture = SubResource("CompressedTexture2D_5t178")
 
 [node name="PauseMenu" parent="." unique_id=1870181315 instance=ExtResource("10_xdscm")]
 
