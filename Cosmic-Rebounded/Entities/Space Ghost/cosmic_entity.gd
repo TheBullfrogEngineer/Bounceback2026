@@ -39,6 +39,13 @@ func _physics_process(delta: float) -> void:
 func die():
 	Sfx.play(DEATH_SOUNDS.pick_random())
 	xp_count *= Levelmanager.xp_multiplier
+	if Levelmanager.LeechI:
+		player.hp = min(player.hp + 10, player.max_hp)
+	if Levelmanager.LeechII:
+		player.hp = min(player.hp + 15, player.max_hp)
+	if Levelmanager.LeechIII:
+		player.hp = min(player.hp + 25, player.max_hp)
+	player.healthbar.health = player.hp
 	player.xpbar.xp += xp_count
 	player.combo += 1
 	player.kill_streak.start_combo()

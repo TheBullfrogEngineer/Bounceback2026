@@ -37,7 +37,7 @@ func _on_pressed() -> void:
 		panel.size.y -= (40/data.max_level)
 		panel.position.y += (40/data.max_level)
 		line_2d.default_color = Color(0.0, 0.759, 0.226, 1.0)
-		if level == data.max_level:
+		if level >= data.max_level:
 			for skill in get_children():
 				if skill is SkillNode:
 					skill.disabled = false
@@ -186,8 +186,6 @@ func _on_pressed() -> void:
 					Levelmanager.ScythingII = true
 				"Scything III":
 					Levelmanager.ScythingIII = true
-				"Harvest":
-					Levelmanager.Harvest = true
 				# Ghost Form Upgrades
 				"Spectral I":
 					Levelmanager.SpectralI = true

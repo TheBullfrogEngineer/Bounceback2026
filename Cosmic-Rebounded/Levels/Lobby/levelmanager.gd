@@ -88,7 +88,6 @@ var Quenched = false
 var ScythingI = false
 var ScythingII = false
 var ScythingIII = false
-var Harvest = false
 # Ghost Form Upgrade
 var SpectralI = false
 var SpectralII = false

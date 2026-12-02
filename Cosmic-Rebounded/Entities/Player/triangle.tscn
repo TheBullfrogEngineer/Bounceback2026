@@ -19,6 +19,7 @@
 [ext_resource type="PackedScene" uid="uid://cjoleivo0bwd" path="res://UI/HUD/Healthbar/Healthbar.tscn" id="19_jxuot"]
 [ext_resource type="PackedScene" uid="uid://6g7mdpoxiv0h" path="res://UI/HUD/XpBar/Xpbar.tscn" id="20_0grde"]
 [ext_resource type="PackedScene" uid="uid://bq6w5u6lsucsf" path="res://Systems/laser.tscn" id="20_r1fon"]
+[ext_resource type="PackedScene" uid="uid://in1ualn546nm" path="res://Systems/scythe.tscn" id="21_2qfp7"]
 [ext_resource type="PackedScene" uid="uid://db862s4lyyo60" path="res://UI/HUD/ComboSystem/combos.tscn" id="21_r1fon"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_owt54"]
@@ -314,12 +315,12 @@ wait_time = 0.5
 [node name="dash_cooldown" type="Timer" parent="." unique_id=1388899622]
 wait_time = 3.1
 
-[node name="bouncebox" type="CollisionPolygon2D" parent="." unique_id=520423963]
+[node name="Harvest" type="CollisionPolygon2D" parent="." unique_id=520423963]
 position = Vector2(1, 0.7168244)
 scale = Vector2(1, 1.0168269)
 polygon = PackedVector2Array(20, -10, 20, 7, -24, 25, -31, 18, -22, -1, -31, -21, -25, -27)
 
-[node name="hurtbox" type="CollisionPolygon2D" parent="." unique_id=2095867258]
+[node name="Hitbox" type="CollisionPolygon2D" parent="." unique_id=2095867258]
 polygon = PackedVector2Array(-25, 24, 39, 1, 39, 1, -25, -26, -31, -20, -22, -2, -30, 18)
 
 [node name="DashSound" type="AudioStreamPlayer2D" parent="." unique_id=849410662]
@@ -598,6 +599,8 @@ wait_time = 20.0
 
 [node name="Laser Duration" type="Timer" parent="." unique_id=1300389333]
 wait_time = 2.5
+
+[node name="Scythe" parent="." unique_id=617701027 instance=ExtResource("21_2qfp7")]
 
 [connection signal="timeout" from="dash_timer" to="." method="_on_dash_timer_timeout"]
 [connection signal="timeout" from="dash_cooldown" to="." method="_on_dash_cooldown_timeout"]

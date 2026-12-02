@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://in1ualn546nm"]
+
+[ext_resource type="Script" uid="uid://cxm0hxej5w6q4" path="res://Systems/scythe.gd" id="1_84k4d"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4ayxd"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rddtw"]
+
+[node name="Scythe" type="Node2D" unique_id=617701027]
+script = ExtResource("1_84k4d")
+
+[node name="Top" type="ShapeCast2D" parent="." unique_id=1918093164]
+shape = SubResource("RectangleShape2D_4ayxd")
+target_position = Vector2(0, 250)
+collision_mask = 65535
+collide_with_areas = true
+
+[node name="Bottom" type="ShapeCast2D" parent="." unique_id=773868981]
+shape = SubResource("RectangleShape2D_rddtw")
+target_position = Vector2(0, -250)
+collision_mask = 65535
+collide_with_areas = true

@@ -15,7 +15,6 @@ extends CharacterBody2D
 @onready var kill_streak = $HUD/Combo
 @export var bounce_lock_duration = 0.2
 var bounce_lock = false
-var bounce_back = 0
 
 @export var vulnerable_knockback_force: float = 1400.0
 @export var vulnerable_knockback_lock_duration: float = 0.3
@@ -74,9 +73,22 @@ var laser_cooldown = 20
 var can_permanenceI = true
 var can_permanenceII = true
 var can_permanenceIII = true
+var can_spectralI = true
+var can_spectralII = true
+var can_spectralIII = true
+var burn_amount = 0.0
 
+var quenched_speed = speed + 1000
+var quenched_dash_speed = dash_speed + 1000
+var quenched_bounce_retention = bounce_speed_retention + 0.2
+var temp_speed = speed
+var temp_dash_speed = dash_speed
+var temp_bounce_retention = bounce_speed_retention
 var combo = 0
 var invincible = false
+
+
+@onready var scythe: Node2D = $Scythe
 
 @onready var sprite: AnimatedSprite2D = $Sprite2D
 @onready var bounce_sound: AudioStreamPlayer2D = $BounceSound
@@ -109,6 +121,15 @@ func _process(delta: float) -> void:
 
 @warning_ignore("unused_parameter")
 func _physics_process(delta: float) -> void:
+	if Levelmanager.Quenched and hp == max_hp:
+		speed = quenched_speed
+		dash_speed = quenched_dash_speed
+		bounce_speed_retention = quenched_bounce_retention
+	else:
+		speed  = temp_speed
+		dash_speed = temp_dash_speed
+		bounce_speed_retention = temp_bounce_retention
+		
 	$HUD/Skillpoints.text = "Skillpoints: " + str(Levelmanager.skillpoints)
 	$"HUD/Explosion Cooldown/Panel/Cooldown".text = "%.1f" %$"explosion cooldown".time_left
 	$"HUD/Laser Cooldown/Panel/Cooldown".text = "%.1f" %$"Laser Cooldown".time_left
@@ -122,21 +143,33 @@ func _physics_process(delta: float) -> void:
 	if Levelmanager.SpeedI and can_speedI:
 		can_speedI = false
 		speed *= 1.25
+		temp_speed = speed
+		quenched_speed = speed + 1000
 	if Levelmanager.SpeedII and can_speedII:
 		can_speedII = false
 		speed *= 1.25
+		temp_speed = speed
+		quenched_speed = speed + 1000
 	if Levelmanager.SpeedIII and can_speedIII:
 		can_speedIII = false
 		speed *= 1.25
+		temp_speed = speed
+		quenched_speed = speed + 1000
 	if Levelmanager.BulletI and can_bulletI: 
 		can_bulletI = false
 		dash_speed = 1250
+		temp_dash_speed = dash_speed
+		quenched_dash_speed = dash_speed + 1000
 	if Levelmanager.BulletII and can_bulletII: 
 		can_bulletII = false
 		dash_speed = 1500
+		temp_dash_speed = dash_speed
+		quenched_dash_speed = dash_speed + 1000
 	if Levelmanager.BulletIII and can_bulletIII: 
 		can_bulletIII = false
 		dash_speed = 2000
+		temp_dash_speed = dash_speed
+		quenched_dash_speed = dash_speed + 1000
 	if Levelmanager.EnduranceI and can_enduranceI:
 		can_enduranceI = false
 		$dash_timer.wait_time += 1
@@ -149,12 +182,18 @@ func _physics_process(delta: float) -> void:
 	if Levelmanager.RetentionI and can_retentionI:
 		can_retentionI = false
 		bounce_speed_retention += 0.2
+		temp_bounce_retention = bounce_speed_retention
+		quenched_bounce_retention = bounce_speed_retention + 0.2
 	if Levelmanager.RetentionII and can_retentionII:
 		can_retentionII = false
 		bounce_speed_retention += 0.2
+		temp_bounce_retention = bounce_speed_retention
+		quenched_bounce_retention = bounce_speed_retention + 0.2
 	if Levelmanager.RetentionIII and can_retentionIII:
 		can_retentionIII = false
 		bounce_speed_retention += 0.2
+		temp_bounce_retention = bounce_speed_retention
+		quenched_bounce_retention = bounce_speed_retention + 0.2
 	if Levelmanager.BacklashI and can_backlashI:
 		can_backlashI = false
 		chance = 15.0
@@ -243,13 +282,35 @@ func _physics_process(delta: float) -> void:
 		dir = (get_global_mouse_position() - global_position).normalized()
 	if Input.is_action_just_pressed("dash") and can_dash and can_move:
 		dashing = true
+		scythe.casting = true
 		$DashSound.play()
 		can_dash = false
 		$"HUD/Dash Indicator/Indicator".play("Disabled")
 		$dash_timer.start()
 		$dash_cooldown.wait_time = ($dash_timer.wait_time) + dash_cooldown
 		$dash_cooldown.start()
-	
+	if Input.is_action_pressed("skill_2"):
+		if Levelmanager.SpectralI and can_spectralI:
+			burn_amount = 10
+			can_spectralI = false
+		if Levelmanager.SpectralII and can_spectralII:
+			burn_amount = 5
+			can_spectralII = false
+		if Levelmanager.SpectralIII and can_spectralIII:
+			burn_amount = 1
+			can_spectralIII = false
+		if Levelmanager.Wraith:
+			burn_amount = 0.5
+		take_damage(burn_amount)
+		$Harvest.disabled = true
+		$Hitbox.disabled = true
+		$CollisionShape2D.disabled = true
+	elif Input.is_action_just_released("skill_2"):
+		$Harvest.disabled = false
+		$Hitbox.disabled = false
+		$CollisionShape2D.disabled = false
+		if Levelmanager.Wraith and can_explode:
+			explode()
 	if Input.is_action_just_pressed("skill_3") and can_explode:
 		explode()
 	if Input.is_action_just_pressed("skill_1") and Levelmanager.DisciplinedRage and can_laser:
@@ -347,11 +408,18 @@ func _kill_enemy(enemy: Node) -> void:
 			if combo >= 25:
 				xpbar.xp += 50
 		xpbar.xp += (10 * Levelmanager.xp_multiplier)
+		if Levelmanager.LeechI:
+			hp = min(hp + 10, max_hp)
+		if Levelmanager.LeechII:
+			hp = min(hp + 15, max_hp)
+		if Levelmanager.LeechIII:
+			hp  = min(hp + 25, max_hp)
+		healthbar.health = hp
 		enemy.die()
 	else:
 		enemy.queue_free()
 
-func take_damage(amount: int) -> void:
+func take_damage(amount) -> void:
 	if invincible == false:
 		invincible = true
 		$invincibility_timer.start()
@@ -365,15 +433,15 @@ func take_damage(amount: int) -> void:
 		healthbar.health = hp
 
 func byebye():
-	if bounce_back == 1:
+	if bouncebacks == 1:
 		hp = max_hp
-		bounce_back -= 1
-	elif bounce_back == 2:
+		bouncebacks -= 1
+	elif bouncebacks == 2:
 		hp = max_hp
-		bounce_back -= 1
-	elif bounce_back == 3:
+		bouncebacks -= 1
+	elif bouncebacks == 3:
 		hp =  max_hp
-		bounce_back -= 1
+		bouncebacks -= 1
 	else:
 		get_tree().paused = true
 		Levelmanager.reset_xp()	
@@ -397,6 +465,7 @@ func apply_vulnerable_knockback(away_direction: Vector2) -> void:
 func _on_dash_timer_timeout() -> void:
 	dashing = false
 	$Sprite2D.animation = "Idle"
+	scythe.casting = false
 
 func _on_dash_cooldown_timeout() -> void:
 	can_dash = true

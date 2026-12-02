@@ -34,13 +34,14 @@ func _process(delta: float) -> void:
 		beam.enabled = false
 		line_2d.visible = false
 	if beam.is_colliding():
-		var collider = beam.get_collider(0)
-		if collider == null:
-			return
-		if !collider.is_in_group("enemy"):
-			collider = collider.get_parent()
-		if collider and collider.is_in_group("enemy"):
-			if collider.has_method("die"):
-				collider.die()
-		else:
-			pass
+		for i in range(beam.get_collision_count()):
+			var collider = beam.get_collider(i)
+			if collider == null:
+				return
+			if !collider.is_in_group("enemy"):
+				collider = collider.get_parent()
+			if collider and collider.is_in_group("enemy"):
+				if collider.has_method("die"):
+					collider.die()
+			else:
+				pass

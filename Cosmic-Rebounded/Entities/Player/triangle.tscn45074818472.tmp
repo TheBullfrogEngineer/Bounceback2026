@@ -1,0 +1,613 @@
+[gd_scene format=3 uid="uid://clu42du2dffit"]
+
+[ext_resource type="Script" uid="uid://pjrosdsmens3" path="res://Entities/Player/triangle.gd" id="1_jxuot"]
+[ext_resource type="PackedScene" uid="uid://cuvs10hp7qs3d" path="res://Entities/Space Ghost/enemy.tscn" id="2_stoj2"]
+[ext_resource type="Texture2D" uid="uid://dnl0csb4h0clj" path="res://Assets/Textures/player/Player Comet.png" id="3_owt54"]
+[ext_resource type="AudioStream" uid="uid://x31a54fy0kw7" path="res://Assets/Audio/SFX/Player/sfx_player_dash_a.mp3" id="5_v4sx1"]
+[ext_resource type="AudioStream" uid="uid://dmercsex6k7kj" path="res://Assets/Audio/SFX/Player/sfx_player_bounce.wav" id="6_bounce"]
+[ext_resource type="Texture2D" uid="uid://cbm281jaqtmu3" path="res://Assets/Textures/Effects/Burst.png" id="6_yfysr"]
+[ext_resource type="Texture2D" uid="uid://kly8xun3f4ln" path="res://Assets/Textures/Effects/Bounce1.png" id="7_p1awi"]
+[ext_resource type="Texture2D" uid="uid://dl5hn1btro5a0" path="res://Assets/Textures/Effects/Burst2.png" id="7_wobkw"]
+[ext_resource type="Texture2D" uid="uid://dl6lccw32aa04" path="res://Assets/Textures/Effects/Bounce2.png" id="8_mefwt"]
+[ext_resource type="Texture2D" uid="uid://w388e3i5fgy8" path="res://Assets/Textures/Effects/Burst3.png" id="8_oh7yv"]
+[ext_resource type="Texture2D" uid="uid://dlxa015m1e1t1" path="res://Assets/Textures/Effects/Bounce3.png" id="9_n3j46"]
+[ext_resource type="Texture2D" uid="uid://dvxb2w0hifns6" path="res://Assets/Textures/Effects/Null.png" id="9_p1awi"]
+[ext_resource type="AudioStream" uid="uid://obgrkrd0cca3" path="res://Assets/Audio/SFX/Player/sfx_player_damaged.wav" id="13_mefwt"]
+[ext_resource type="PackedScene" uid="uid://ch0q8re1wcxmc" path="res://explosion.tscn" id="17_ilyy0"]
+[ext_resource type="Texture2D" uid="uid://bn1525ulmm017" path="res://Assets/Textures/icon.svg" id="18_jxuot"]
+[ext_resource type="FontFile" uid="uid://cvnffk7tyys7h" path="res://Assets/Textures/ui/fonts/space_age/space age.ttf" id="19_0grde"]
+[ext_resource type="PackedScene" uid="uid://cjoleivo0bwd" path="res://UI/HUD/Healthbar/Healthbar.tscn" id="19_jxuot"]
+[ext_resource type="PackedScene" uid="uid://6g7mdpoxiv0h" path="res://UI/HUD/XpBar/Xpbar.tscn" id="20_0grde"]
+[ext_resource type="PackedScene" uid="uid://bq6w5u6lsucsf" path="res://Systems/laser.tscn" id="20_r1fon"]
+[ext_resource type="PackedScene" uid="uid://in1ualn546nm" path="res://Systems/scythe.tscn" id="21_2qfp7"]
+[ext_resource type="PackedScene" uid="uid://db862s4lyyo60" path="res://UI/HUD/ComboSystem/combos.tscn" id="21_r1fon"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_owt54"]
+atlas = ExtResource("3_owt54")
+region = Rect2(0, 374, 271, 349)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ilyy0"]
+atlas = ExtResource("3_owt54")
+region = Rect2(271, 374, 271, 349)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s6y6o"]
+atlas = ExtResource("3_owt54")
+region = Rect2(542, 374, 271, 349)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jxuot"]
+atlas = ExtResource("3_owt54")
+region = Rect2(813, 374, 271, 349)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0grde"]
+atlas = ExtResource("3_owt54")
+region = Rect2(1084, 374, 271, 349)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r1fon"]
+atlas = ExtResource("3_owt54")
+region = Rect2(1355, 374, 271, 349)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2qfp7"]
+atlas = ExtResource("3_owt54")
+region = Rect2(1626, 374, 271, 349)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pis8e"]
+atlas = ExtResource("3_owt54")
+region = Rect2(1897, 374, 271, 349)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pcxso"]
+atlas = ExtResource("3_owt54")
+region = Rect2(0, 25, 271, 349)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m1hiu"]
+atlas = ExtResource("3_owt54")
+region = Rect2(271, 25, 271, 349)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8sjle"]
+atlas = ExtResource("3_owt54")
+region = Rect2(542, 25, 271, 349)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rxouv"]
+atlas = ExtResource("3_owt54")
+region = Rect2(813, 25, 271, 349)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1rows"]
+atlas = ExtResource("3_owt54")
+region = Rect2(1084, 25, 271, 349)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i431c"]
+atlas = ExtResource("3_owt54")
+region = Rect2(1355, 25, 271, 349)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r1upd"]
+atlas = ExtResource("3_owt54")
+region = Rect2(1626, 25, 271, 349)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ity1y"]
+atlas = ExtResource("3_owt54")
+region = Rect2(1897, 25, 271, 349)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4ayxd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_owt54")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ilyy0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s6y6o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jxuot")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0grde")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r1fon")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2qfp7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pis8e")
+}],
+"loop": 1,
+"name": &"Dashing",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pcxso")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m1hiu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8sjle")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rxouv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1rows")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i431c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r1upd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ity1y")
+}],
+"loop": 1,
+"name": &"Idle",
+"speed": 8.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_pc3i1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_p1awi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_p1awi")
+}, {
+"duration": 1.5,
+"texture": ExtResource("8_mefwt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_n3j46")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_p1awi")
+}],
+"loop": 0,
+"name": &"Bounce",
+"speed": 16.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_p1awi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_yfysr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_wobkw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_oh7yv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_p1awi")
+}],
+"loop": 0,
+"name": &"Kill",
+"speed": 16.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"Null",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ga5ge"]
+radius = 35.1
+
+[sub_resource type="Curve2D" id="Curve2D_stoj2"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2000, 0, 0, 0, 0, 0, 2000, 2000, 0, 0, 0, 0, 0, 2000)
+}
+point_count = 4
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_0grde"]
+load_path = "res://.godot/imported/icon.svg-8c0dfe7377b8350deb604d8d5f0f7e7b.ctex"
+
+[sub_resource type="Animation" id="Animation_jxuot"]
+resource_name = "Blinking"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:self_modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.0009999999),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_0grde"]
+resource_name = "Disabled"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:self_modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.33660764, 0.3366076, 0.3366076, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_r1fon"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:self_modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_2qfp7"]
+_data = {
+&"Blinking": SubResource("Animation_jxuot"),
+&"Disabled": SubResource("Animation_0grde"),
+&"RESET": SubResource("Animation_r1fon")
+}
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_4ayxd"]
+radius = 1000.0
+
+[node name="Triangle" type="CharacterBody2D" unique_id=669404060 node_paths=PackedStringArray("laser")]
+collision_layer = 65531
+collision_mask = 65535
+script = ExtResource("1_jxuot")
+laser = NodePath("Laser")
+explosion = ExtResource("17_ilyy0")
+dash_speed = 1000
+enemy_scene = ExtResource("2_stoj2")
+
+[node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=1606221345]
+z_index = 1078
+z_as_relative = false
+position = Vector2(-16, 5)
+rotation = -0.53232545
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_4ayxd")
+animation = &"Idle"
+autoplay = "Idle"
+frame_progress = 0.068858035
+flip_h = true
+
+[node name="dash_timer" type="Timer" parent="." unique_id=528950344]
+wait_time = 0.5
+
+[node name="dash_cooldown" type="Timer" parent="." unique_id=1388899622]
+wait_time = 3.1
+
+[node name="Harvest" type="CollisionPolygon2D" parent="." unique_id=520423963]
+position = Vector2(1, 0.7168244)
+scale = Vector2(1, 1.0168269)
+polygon = PackedVector2Array(20, -10, 20, 7, -24, 25, -31, 18, -22, -1, -31, -21, -25, -27)
+
+[node name="Hitbox" type="CollisionPolygon2D" parent="." unique_id=2095867258]
+polygon = PackedVector2Array(-25, 24, 39, 1, 39, 1, -25, -26, -31, -20, -22, -2, -30, 18)
+
+[node name="DashSound" type="AudioStreamPlayer2D" parent="." unique_id=849410662]
+stream = ExtResource("5_v4sx1")
+pitch_scale = 3.35
+attenuation = 0.46651652
+bus = &"SFX"
+
+[node name="BounceSound" type="AudioStreamPlayer2D" parent="." unique_id=849410663]
+stream = ExtResource("6_bounce")
+bus = &"SFX"
+
+[node name="Effects" type="AnimatedSprite2D" parent="." unique_id=2071686635]
+unique_name_in_owner = true
+position = Vector2(32.000004, 0)
+scale = Vector2(3, 3)
+sprite_frames = SubResource("SpriteFrames_pc3i1")
+animation = &"Bounce"
+frame = 4
+frame_progress = 1.0
+
+[node name="AudioStreamPlayer2D2" type="AudioStreamPlayer2D" parent="." unique_id=362351806]
+stream = ExtResource("13_mefwt")
+bus = &"SFX"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1910395332]
+shape = SubResource("CircleShape2D_ga5ge")
+
+[node name="Enemy Spawn Timer" type="Timer" parent="." unique_id=16678693]
+wait_time = 0.5
+autostart = true
+
+[node name="Path2D" type="Path2D" parent="." unique_id=2132206387]
+position = Vector2(-5000, -5000)
+scale = Vector2(5, 5)
+curve = SubResource("Curve2D_stoj2")
+
+[node name="PathFollow2D" type="PathFollow2D" parent="Path2D" unique_id=262406714]
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=1023106954]
+
+[node name="Explosion Cooldown" type="Sprite2D" parent="HUD" unique_id=52446974]
+position = Vector2(1100, 654)
+scale = Vector2(0.515, 0.515)
+texture = ExtResource("18_jxuot")
+
+[node name="Panel" type="Panel" parent="HUD/Explosion Cooldown" unique_id=128364779]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -134.0
+offset_top = -134.0
+offset_right = 6.0
+offset_bottom = 6.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Cooldown" type="Label" parent="HUD/Explosion Cooldown/Panel" unique_id=1924885390]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -81.5
+offset_top = -32.78
+offset_right = 81.5
+offset_bottom = 66.22009
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 1, 0, 1)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 5
+theme_override_fonts/font = ExtResource("19_0grde")
+theme_override_font_sizes/font_size = 63
+text = "5.0"
+horizontal_alignment = 1
+
+[node name="Label" type="Label" parent="HUD/Explosion Cooldown" unique_id=279463585]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -145.5
+offset_top = 0.42500305
+offset_right = 17.5
+offset_bottom = 99.42499
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 1, 0, 1)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 5
+theme_override_fonts/font = ExtResource("19_0grde")
+theme_override_font_sizes/font_size = 63
+text = "\"E\""
+horizontal_alignment = 1
+
+[node name="Laser Cooldown" type="Sprite2D" parent="HUD" unique_id=473294124]
+position = Vector2(1001.645, 654)
+scale = Vector2(0.515, 0.515)
+texture = SubResource("CompressedTexture2D_0grde")
+
+[node name="Panel" type="Panel" parent="HUD/Laser Cooldown" unique_id=1770175761]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -134.0
+offset_top = -134.0
+offset_right = 6.0
+offset_bottom = 6.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Cooldown" type="Label" parent="HUD/Laser Cooldown/Panel" unique_id=990646939]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -81.5
+offset_top = -32.78
+offset_right = 81.5
+offset_bottom = 66.22009
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 1, 0, 1)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 5
+theme_override_fonts/font = ExtResource("19_0grde")
+theme_override_font_sizes/font_size = 63
+text = "5.0"
+horizontal_alignment = 1
+
+[node name="Label" type="Label" parent="HUD/Laser Cooldown" unique_id=1979169447]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -145.5
+offset_top = 0.42500305
+offset_right = 17.5
+offset_bottom = 99.42499
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 1, 0, 1)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 5
+theme_override_fonts/font = ExtResource("19_0grde")
+theme_override_font_sizes/font_size = 63
+text = "\"q\""
+horizontal_alignment = 1
+
+[node name="Healthbar" parent="HUD" unique_id=1297563292 instance=ExtResource("19_jxuot")]
+z_index = -2
+offset_left = 115.0
+offset_top = 15.0
+offset_right = 354.9999
+offset_bottom = 19.0
+scale = Vector2(3, 3)
+
+[node name="XpBar" parent="HUD" unique_id=1815647223 instance=ExtResource("20_0grde")]
+z_index = -2
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -408.99
+offset_top = -38.0
+offset_right = -168.9895
+offset_bottom = -34.0
+grow_horizontal = 2
+grow_vertical = 0
+scale = Vector2(3, 3)
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="Combo" parent="HUD" unique_id=750752265 node_paths=PackedStringArray("player") instance=ExtResource("21_r1fon")]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 0.0
+offset_left = -91.0
+offset_top = 16.0
+offset_right = -91.0
+offset_bottom = 16.0
+grow_horizontal = 0
+grow_vertical = 1
+rotation = 0.2617994
+player = NodePath("../..")
+
+[node name="Skillpoints" type="Label" parent="HUD" unique_id=1887595185]
+offset_left = 8.0
+offset_top = 43.41
+offset_right = 224.00043
+offset_bottom = 142.40988
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 1, 0, 1)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 5
+theme_override_fonts/font = ExtResource("19_0grde")
+theme_override_font_sizes/font_size = 25
+text = "SkillPoints:"
+horizontal_alignment = 1
+
+[node name="Dash Indicator" type="Label" parent="HUD" unique_id=1466938724]
+offset_left = 10.29
+offset_top = 80.0
+offset_right = 262.29007
+offset_bottom = 102.99998
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0.7372549, 0.7058824, 1)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 7
+theme_override_constants/shadow_outline_size = 5
+theme_override_fonts/font = ExtResource("19_0grde")
+theme_override_font_sizes/font_size = 22
+text = ">> Dash Ready >>"
+
+[node name="Indicator" type="AnimationPlayer" parent="HUD/Dash Indicator" unique_id=1964957490]
+libraries/ = SubResource("AnimationLibrary_2qfp7")
+autoplay = &"Disabled"
+
+[node name="invincibility_timer" type="Timer" parent="." unique_id=1647260161]
+wait_time = 0.4
+
+[node name="combo_timer" type="Timer" parent="." unique_id=947632971]
+wait_time = 3.0
+one_shot = true
+
+[node name="Explosion Radius" type="CollisionShape2D" parent="." unique_id=1084321000]
+shape = SubResource("CircleShape2D_4ayxd")
+disabled = true
+
+[node name="explosion timer" type="Timer" parent="." unique_id=1459286784]
+wait_time = 0.3
+
+[node name="explosion cooldown" type="Timer" parent="." unique_id=1872965957]
+wait_time = 5.0
+
+[node name="Laser" parent="." unique_id=1480022128 instance=ExtResource("20_r1fon")]
+
+[node name="Laser Cooldown" type="Timer" parent="." unique_id=1418836490]
+wait_time = 20.0
+
+[node name="Laser Duration" type="Timer" parent="." unique_id=1300389333]
+wait_time = 2.5
+
+[node name="Scythe" parent="." unique_id=617701027 instance=ExtResource("21_2qfp7")]
+
+[connection signal="timeout" from="dash_timer" to="." method="_on_dash_timer_timeout"]
+[connection signal="timeout" from="dash_cooldown" to="." method="_on_dash_cooldown_timeout"]
+[connection signal="timeout" from="Enemy Spawn Timer" to="." method="_on_enemy_spawn_timer_timeout"]
+[connection signal="timeout" from="invincibility_timer" to="." method="_on_invincibility_timer_timeout"]
+[connection signal="timeout" from="combo_timer" to="HUD/Combo" method="_on_combo_timer_timeout"]
+[connection signal="timeout" from="explosion timer" to="." method="_on_explosion_timer_timeout"]
+[connection signal="timeout" from="explosion cooldown" to="." method="_on_explosion_cooldown_timeout"]
+[connection signal="timeout" from="Laser Cooldown" to="." method="_on_laser_cooldown_timeout"]
+[connection signal="timeout" from="Laser Duration" to="." method="_on_laser_duration_timeout"]
