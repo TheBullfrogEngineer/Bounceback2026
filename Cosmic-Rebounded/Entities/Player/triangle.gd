@@ -339,19 +339,13 @@ func _kill_enemy(enemy: Node) -> void:
 		kill_streak.start_combo()
 		if Levelmanager.SuccessionI:
 			if combo >= 100:
-				Levelmanager.xp_mulitplier += 0.1
-			else:
-				Levelmanager.xp_multiplier = Levelmanager.multiplier
+				xpbar.xp += 50
 		if Levelmanager.SuccessionII:
 			if combo >= 50:
-				Levelmanager.xp_mulitplier += 0.1
-			else:
-				Levelmanager.xp_multiplier = Levelmanager.multiplier
+				xpbar.xp += 50
 		if Levelmanager.SuccessionIII:
 			if combo >= 25:
-				Levelmanager.xp_mulitplier += 0.1
-			else:
-				Levelmanager.xp_multiplier = Levelmanager.multiplier
+				xpbar.xp += 50
 		xpbar.xp += (10 * Levelmanager.xp_multiplier)
 		enemy.die()
 	else:

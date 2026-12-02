@@ -164,7 +164,7 @@ func _process(delta: float) -> void:
 func add_xp(amount):
 	value += amount
 	if value >= 100.0:
-		value = (value - 100)
+		value -= 100.0
 		level += 1
 		skillpoints += aquisition_count
 	return [level, value]

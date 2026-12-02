@@ -19,7 +19,6 @@ func _ready() -> void:
 	camera = get_tree().get_first_node_in_group("camera")
 	
 func _physics_process(delta: float) -> void:
-	xp_count *= Levelmanager.xp_multiplier
 	var overlappers = $Area2D.get_overlapping_bodies()
 	for body in overlappers:
 		if body.is_in_group("player"):
@@ -39,6 +38,7 @@ func _physics_process(delta: float) -> void:
 		
 func die():
 	Sfx.play(DEATH_SOUNDS.pick_random())
+	xp_count *= Levelmanager.xp_multiplier
 	player.xpbar.xp += xp_count
 	player.combo += 1
 	player.kill_streak.start_combo()

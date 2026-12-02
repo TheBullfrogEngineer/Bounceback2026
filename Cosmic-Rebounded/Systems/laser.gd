@@ -17,16 +17,16 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	if Levelmanager.DomainI and can_domainI:
 		can_domainI = false
-		beam.shape.size.y += 20
-		line_2d.width += 20
+		beam.shape.size.y += 100
+		line_2d.width += 100
 	if Levelmanager.DomainII and can_domainII:
 		can_domainII = false
-		beam.shape.size.y += 20
-		line_2d.width += 20
+		beam.shape.size.y += 200
+		line_2d.width += 200
 	if Levelmanager.DomainIII and can_domainIII:
 		can_domainIII = false
-		beam.shape.size.y += 20
-		line_2d.width += 20
+		beam.shape.size.y += 300
+		line_2d.width += 300
 	if casting == true:
 		beam.enabled = true
 		line_2d.visible = true

@@ -343,7 +343,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
 [sub_resource type="Resource" id="Resource_eyv0n"]
 script = ExtResource("9_57l06")
-description = "Gain more xp when maintaining a combo above 100"
+description = "+50 Exp when combo score reaches 100"
 max_level = 4
 texture = ExtResource("10_57l06")
 skill = "Succession I"
@@ -351,7 +351,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
 [sub_resource type="Resource" id="Resource_2lfla"]
 script = ExtResource("9_57l06")
-description = "Gain more xp when maintaining a combo above 50"
+description = "+50 Exp when combo score reaches 50"
 max_level = 3
 texture = ExtResource("10_57l06")
 skill = "Succession II"
@@ -359,7 +359,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
 [sub_resource type="Resource" id="Resource_aexj4"]
 script = ExtResource("9_57l06")
-description = "Gain more xp when maintaining a combo above 25"
+description = "+50 Exp when combo score reaches 25"
 max_level = 3
 texture = ExtResource("10_57l06")
 skill = "Succession III"
@@ -367,7 +367,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
 [sub_resource type="Resource" id="Resource_2agly"]
 script = ExtResource("9_57l06")
-description = "Focus your hatred into a destructive beam! Use 'Q' while thrusting to activate.   -Developer's note: \"IMMA FIRIN' MAH LAZOR!\""
+description = "Focus your hatred into a destructive beam! Use 'Q' while thrusting to activate. Does not affect enemies behind celestial bodies   -Developer's note: \"IMMA FIRIN' MAH LAZOR!\""
 max_level = 3
 texture = ExtResource("10_57l06")
 skill = "Disciplined Rage"

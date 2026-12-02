@@ -93,3 +93,4 @@ sprite_frames = SubResource("SpriteFrames_0c61q")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=549209407 groups=["navigation_polygon_source_geometry_group"]]
 scale = Vector2(1.355, 1.355)
 shape = SubResource("CircleShape2D_cav2n")
+disabled = true

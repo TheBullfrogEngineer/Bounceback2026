@@ -117,11 +117,11 @@ func _on_pressed() -> void:
 					Levelmanager.BounceBackIII = true
 			# Apprentice
 				# Skillpoint Upgrades.
-				"Aquistion I":
+				"Aquisition I":
 					Levelmanager.AquisitionI = true
-				"Aquistion II":
+				"Aquisition II":
 					Levelmanager.AquisitionII = true
-				"Aquistion III":
+				"Aquisition III":
 					Levelmanager.AquisitionIII = true
 				# More Exp per Kill Upgrades.
 				"Reaper I":
