@@ -20,6 +20,7 @@ func _ready() -> void:
 	camera = get_tree().get_first_node_in_group("camera")
 
 func _physics_process(delta: float) -> void:
+	look_at(player.global_position)
 	var overlappers = $Area2D.get_overlapping_bodies()
 	for body in overlappers:
 		if body.is_in_group("player"):
