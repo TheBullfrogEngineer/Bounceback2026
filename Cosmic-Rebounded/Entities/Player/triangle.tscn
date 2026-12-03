@@ -544,7 +544,7 @@ offset_top = 43.41
 offset_right = 224.00043
 offset_bottom = 142.40988
 theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0.00011382803, 0.00011382803, 0.00011382803, 1)
 theme_override_colors/font_outline_color = Color(0, 1, 0, 1)
 theme_override_constants/shadow_offset_x = 3
 theme_override_constants/shadow_offset_y = 3
@@ -576,7 +576,6 @@ libraries/ = SubResource("AnimationLibrary_2qfp7")
 autoplay = &"Disabled"
 
 [node name="invincibility_timer" type="Timer" parent="." unique_id=1647260161]
-wait_time = 0.4
 
 [node name="combo_timer" type="Timer" parent="." unique_id=947632971]
 wait_time = 3.0

@@ -1,15 +1,33 @@
 [gd_scene format=3 uid="uid://du3o3qw4u82cd"]
 
+[ext_resource type="Script" uid="uid://d0v4l7oxg35bh" path="res://Levels/Black Hole Level/navigation_region_2d.gd" id="1_6dn58"]
 [ext_resource type="PackedScene" uid="uid://clu42du2dffit" path="res://Entities/Player/triangle.tscn" id="1_wtneh"]
 [ext_resource type="Script" uid="uid://u6gq3mopm0mq" path="res://Levels/Template Parts/camera_shake.gd" id="2_4h1im"]
 [ext_resource type="Shader" uid="uid://bcbheywy8fm8p" path="res://Levels/Lobby/lobby.gdshader" id="3_cjpce"]
 [ext_resource type="Texture2D" uid="uid://bde63rs73cyux" path="res://Assets/Textures/Planets and Stuff/space_background_seamless_4x.png" id="4_6dn58"]
+[ext_resource type="PackedScene" uid="uid://okcx70ugghkf" path="res://Systems/Spawners/endless_spawner.tscn" id="6_md4gi"]
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_md4gi"]
+resource_local_to_scene = true
+vertices = PackedVector2Array(106806.06, 95145.14, -50191.758, 95401.05, -47227.33, -38815.813, 101958.32, -43294.18)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-50220.445, 95429.16, 106835.12, 95173.16, 101985.39, -43323.07, -47254.793, -38843.066)])
+source_geometry_mode = 2
+agent_radius = 28.06
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_md4gi"]
 shader = ExtResource("3_cjpce")
 shader_parameter/SPEED = 0.025
 
 [node name="BlackHole" type="Node2D" unique_id=952566157]
+
+[node name="NavigationRegion2D" type="NavigationRegion2D" parent="." unique_id=718183713 node_paths=PackedStringArray("player")]
+position = Vector2(5521, 7822)
+scale = Vector2(1, 0.9999999)
+skew = 0.0017453432
+navigation_polygon = SubResource("NavigationPolygon_md4gi")
+script = ExtResource("1_6dn58")
+player = NodePath("../Triangle")
 
 [node name="Parallax2D" type="Parallax2D" parent="." unique_id=385824685]
 repeat_size = Vector2(60202.348, 60203.14)
@@ -31,3 +49,5 @@ zoom = Vector2(0.2, 0.2)
 position_smoothing_enabled = true
 position_smoothing_speed = 10.0
 script = ExtResource("2_4h1im")
+
+[node name="spawner" parent="." unique_id=1341342553 instance=ExtResource("6_md4gi")]

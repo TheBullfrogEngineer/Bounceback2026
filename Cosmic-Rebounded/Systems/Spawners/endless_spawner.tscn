@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://okcx70ugghkf"]
+
+[ext_resource type="Script" uid="uid://db4mluwcco3hk" path="res://Systems/Spawners/endless_spawner.gd" id="1_fnc34"]
+
+[node name="spawner" type="Node2D" unique_id=1341342553]
+script = ExtResource("1_fnc34")
+
+[node name="Timer" type="Timer" parent="." unique_id=1700513625]
+wait_time = 3.0
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

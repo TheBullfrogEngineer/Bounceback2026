@@ -95,12 +95,12 @@ var SpectralIII = false
 var Wraith = false
 
 ## Skill Tree Avaiable Toggles
-var Apprentice = false
-var Apothecary = false
-var Arsonist = false
-#var Apprentice = true
-#var Apothecary = true
-#var Arsonist = true
+#var Apprentice = false
+#var Apothecary = false
+#var Arsonist = false
+var Apprentice = true
+var Apothecary = true
+var Arsonist = true
 
 
 func toggle_pyrax():
@@ -119,7 +119,7 @@ func toggle_toxaris():
 var max = 100.0
 var level = 0
 var value = 0.0
-var skillpoints = 5
+var skillpoints = 5000
 var aquisition_count = 1
 var xp_multiplier = 1
 var multiplier = xp_multiplier

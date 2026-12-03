@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cqpg1etn4j8ji"]
 
-[ext_resource type="Script" uid="uid://c7l5yfx143xai" path="res://Entities/Space Ghost/cosmic_entity.gd" id="1_3n231"]
+[ext_resource type="Script" uid="uid://cp4dp7oa5kyt3" path="res://Entities/Toxaris Enemies/toxaris_enemy.gd" id="1_i3lo3"]
 [ext_resource type="Texture2D" uid="uid://d33cj0py1rk53" path="res://Assets/Textures/enemies/tutorial_enemy.png" id="2_8ibkv"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_4gyqm"]
@@ -10,7 +10,7 @@ radius = 194.65
 radius = 25.16
 
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=543750703]
-script = ExtResource("1_3n231")
+script = ExtResource("1_i3lo3")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1080292810]
 scale = Vector2(0.865, 0.865)

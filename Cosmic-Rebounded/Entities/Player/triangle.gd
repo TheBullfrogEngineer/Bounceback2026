@@ -248,13 +248,13 @@ func _physics_process(delta: float) -> void:
 		can_juggernaut = false
 		max_hp = 350
 	if Levelmanager.IndominabilityI and can_indominabilityI:
-		$invincibility_timer.wait_time += 0.25
+		$invincibility_timer.wait_time += 0.5
 		can_indominabilityI = false
 	if Levelmanager.IndominabilityII and can_indominabilityII:
-		$invincibility_timer.wait_time += 0.25
+		$invincibility_timer.wait_time += 0.5
 		can_indominabilityII = false
 	if Levelmanager.IndominabilityIII and can_indominabilityIII:
-		$invincibility_timer.wait_time += 0.25
+		$invincibility_timer.wait_time += 0.5
 		can_indominabilityIII = false
 	if Levelmanager.DisciplinedRage:
 		$"HUD/Laser Cooldown".visible = true
@@ -434,6 +434,8 @@ func take_damage(amount) -> void:
 		if hp == 0:
 			hp = 1
 		healthbar.health = hp
+	if invincible == true:
+		pass
 
 func byebye():
 	if bouncebacks == 1:
@@ -486,17 +488,15 @@ func _on_dash_cooldown_timeout() -> void:
 
 
 func _on_enemy_spawn_timer_timeout() -> void:
-	#if !Levelmanager.Wraith:
-		#if enemy_scene == null:
-			#return
-		#spawn_location.progress_ratio = randf()
-		#var enemy = enemy_scene.instantiate()
-		#enemy.global_position = spawn_location.global_position
-		#get_tree().current_scene.add_child(enemy)
-	#else:
-		#pass
-	pass
-
+	if !Levelmanager.Wraith:
+		if enemy_scene == null:
+			return
+		spawn_location.progress_ratio = randf()
+		var enemy = enemy_scene.instantiate()
+		enemy.global_position = spawn_location.global_position
+		get_tree().current_scene.add_child(enemy)
+	else:
+		pass
 
 func _on_invincibility_timer_timeout() -> void:
 	invincible = false
