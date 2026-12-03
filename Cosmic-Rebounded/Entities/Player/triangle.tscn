@@ -300,13 +300,12 @@ enemy_scene = ExtResource("2_stoj2")
 [node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=1606221345]
 z_index = 1078
 z_as_relative = false
-position = Vector2(-16, 5)
-rotation = -0.53232545
+position = Vector2(2, 0.9999981)
+rotation = -2.125811
 scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_4ayxd")
-animation = &"Idle"
+animation = &"Dashing"
 autoplay = "Idle"
-frame_progress = 0.068858035
 flip_h = true
 
 [node name="dash_timer" type="Timer" parent="." unique_id=528950344]

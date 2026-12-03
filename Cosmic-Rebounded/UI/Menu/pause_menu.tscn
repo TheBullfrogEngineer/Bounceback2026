@@ -2506,27 +2506,6 @@ texture_normal = ExtResource("6_6q4ei")
 texture_pressed = ExtResource("7_14ist")
 stretch_mode = 4
 
-[node name="SettingsButton" type="TextureButton" parent="Menu/MainButtons" unique_id=862944627]
-unique_name_in_owner = true
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -4.0700684
-offset_top = -165.40648
-offset_right = 64.61551
-offset_bottom = -92.87848
-grow_horizontal = 2
-grow_vertical = 2
-scale = Vector2(1.3286563, 1.2556956)
-toggle_mode = true
-button_group = SubResource("ButtonGroup_15buc")
-texture_normal = ExtResource("10_ge871")
-texture_pressed = ExtResource("11_ttvof")
-stretch_mode = 4
-
 [node name="VolumeButton" type="TextureButton" parent="Menu/MainButtons" unique_id=1437962803]
 unique_name_in_owner = true
 layout_mode = 1
@@ -2546,6 +2525,27 @@ toggle_mode = true
 button_group = SubResource("ButtonGroup_15buc")
 texture_normal = ExtResource("8_57l06")
 texture_pressed = ExtResource("9_ohbit")
+stretch_mode = 4
+
+[node name="SettingsButton" type="TextureButton" parent="Menu/MainButtons" unique_id=862944627]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -4.0700684
+offset_top = -165.40648
+offset_right = 64.61551
+offset_bottom = -92.87848
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.3286563, 1.2556956)
+toggle_mode = true
+button_group = SubResource("ButtonGroup_15buc")
+texture_normal = ExtResource("10_ge871")
+texture_pressed = ExtResource("11_ttvof")
 stretch_mode = 4
 
 [node name="Skilltrees" type="TextureButton" parent="Menu/MainButtons" unique_id=1676949222]
@@ -2608,9 +2608,9 @@ anchor_left = 1.0
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -215.76913
+offset_left = -258.4289
 offset_top = -23.958712
-offset_right = 12.2308655
+offset_right = -30.428894
 offset_bottom = -0.9587097
 grow_horizontal = 0
 grow_vertical = 0
@@ -2658,12 +2658,12 @@ bus = &"SFX"
 [connection signal="mouse_entered" from="Menu/MainButtons/PlayButton" to="Menu" method="_on_play_button_mouse_entered"]
 [connection signal="mouse_exited" from="Menu/MainButtons/PlayButton" to="Menu" method="_on_play_button_mouse_exited"]
 [connection signal="toggled" from="Menu/MainButtons/PlayButton" to="Menu" method="_on_play_button_toggled"]
-[connection signal="mouse_entered" from="Menu/MainButtons/SettingsButton" to="Menu" method="_on_settings_button_mouse_entered"]
-[connection signal="mouse_exited" from="Menu/MainButtons/SettingsButton" to="Menu" method="_on_settings_button_mouse_exited"]
-[connection signal="toggled" from="Menu/MainButtons/SettingsButton" to="Menu" method="_on_settings_button_toggled"]
 [connection signal="mouse_entered" from="Menu/MainButtons/VolumeButton" to="Menu" method="_on_volume_button_mouse_entered"]
 [connection signal="mouse_exited" from="Menu/MainButtons/VolumeButton" to="Menu" method="_on_volume_button_mouse_exited"]
 [connection signal="toggled" from="Menu/MainButtons/VolumeButton" to="Menu" method="_on_volume_button_toggled"]
+[connection signal="mouse_entered" from="Menu/MainButtons/SettingsButton" to="Menu" method="_on_settings_button_mouse_entered"]
+[connection signal="mouse_exited" from="Menu/MainButtons/SettingsButton" to="Menu" method="_on_settings_button_mouse_exited"]
+[connection signal="toggled" from="Menu/MainButtons/SettingsButton" to="Menu" method="_on_settings_button_toggled"]
 [connection signal="mouse_entered" from="Menu/MainButtons/Skilltrees" to="Menu" method="_on_skilltrees_mouse_entered"]
 [connection signal="mouse_exited" from="Menu/MainButtons/Skilltrees" to="Menu" method="_on_skilltrees_mouse_exited"]
 [connection signal="toggled" from="Menu/MainButtons/Skilltrees" to="Menu" method="_on_skilltrees_toggled"]
