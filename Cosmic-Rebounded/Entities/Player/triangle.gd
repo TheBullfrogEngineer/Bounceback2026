@@ -106,22 +106,26 @@ func _ready() -> void:
 	add_to_group("player")
 	hp = max_hp
 	healthbar.init_health(hp)
-	dir = (get_global_mouse_position() - global_position).normalized()
 	$"HUD/Explosion Cooldown".visible = false
 	$"HUD/Laser Cooldown".visible = false
 var dir = Vector2.ZERO
 var input = "a"
 
-@warning_ignore("unused_parameter")
-func _process(delta: float) -> void:
-
-	if not bounce_lock:
-		if dir != Vector2.ZERO:
-			rotation = lerp_angle(rotation, dir.angle(), 20 * delta)
+#@warning_ignore("unused_parameter")
+#func _process(delta: float) -> void:
+#
+	#if not bounce_lock:
+		#if dir != Vector2.ZERO:
+			#rotation = lerp_angle(rotation, dir.angle(), 20 * delta)
 
 
 @warning_ignore("unused_parameter")
 func _physics_process(delta: float) -> void:
+	if Input.is_action_pressed("left"):
+		rotation -= 8 * delta
+	if Input.is_action_pressed("right"):
+		rotation += 8 * delta
+	dir = Vector2.UP.rotated(rotation)
 	if Levelmanager.Quenched and hp == max_hp:
 		speed = quenched_speed
 		dash_speed = quenched_dash_speed
@@ -276,11 +280,6 @@ func _physics_process(delta: float) -> void:
 	if Levelmanager.PermanenceIII and can_permanenceIII:
 		can_permanenceIII = false
 		$"Laser Duration".wait_time += 5
-	var controller_dir := Input.get_vector("left", "right", "up", "down")
-	if controller_dir != Vector2.ZERO and (input == "a" or input == "c"):
-		dir = controller_dir
-	elif input == "a" or input == "m":
-		dir = (get_global_mouse_position() - global_position).normalized()
 	if Input.is_action_just_pressed("dash") and can_dash and can_move:
 		dashing = true
 		scythe.casting = true
