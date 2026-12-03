@@ -363,7 +363,7 @@ curve = SubResource("Curve2D_stoj2")
 [node name="HUD" type="CanvasLayer" parent="." unique_id=1023106954]
 
 [node name="Explosion Cooldown" type="Sprite2D" parent="HUD" unique_id=52446974]
-position = Vector2(1100, 654)
+position = Vector2(1095.315, 553.96)
 scale = Vector2(0.515, 0.515)
 texture = ExtResource("18_jxuot")
 
@@ -429,9 +429,10 @@ theme_override_fonts/font = ExtResource("19_0grde")
 theme_override_font_sizes/font_size = 63
 text = "\"E\""
 horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
 
 [node name="Laser Cooldown" type="Sprite2D" parent="HUD" unique_id=473294124]
-position = Vector2(1001.645, 654)
+position = Vector2(996.96, 553.96)
 scale = Vector2(0.515, 0.515)
 texture = SubResource("CompressedTexture2D_0grde")
 
@@ -497,6 +498,7 @@ theme_override_fonts/font = ExtResource("19_0grde")
 theme_override_font_sizes/font_size = 63
 text = "\"q\""
 horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
 
 [node name="Healthbar" parent="HUD" unique_id=1297563292 instance=ExtResource("19_jxuot")]
 z_index = -2
