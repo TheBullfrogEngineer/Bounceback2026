@@ -207,7 +207,7 @@ func _on_play_button_toggled(_toggled_on: bool) -> void:
 	visible(element)
 	menu_label.text = "Menu"
 	settings_button.visible = true
-	volume_button.visible = true
+	volume_button.visible = false
 
 
 func _on_volume_button_toggled(_toggled_on: bool) -> void:
@@ -366,7 +366,7 @@ func _on_back_button_toggled(toggled_on: bool) -> void:
 	visible(element)
 	menu_label.text = "Menu"
 	settings_button.visible = true
-	volume_button.visible = true
+	volume_button.visible = false
 	skilltrees_button.visible = true 
 	play_button.visible = true
 	back_button.visible = false

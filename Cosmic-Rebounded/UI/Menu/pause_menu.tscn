@@ -16,10 +16,10 @@
 [ext_resource type="Texture2D" uid="uid://b0s0rnfpvp1kk" path="res://1hleft.png" id="10_57l06"]
 [ext_resource type="Texture2D" uid="uid://igdtgn16gtme" path="res://Assets/Textures/ui/pause_menu/option3.png" id="10_ge871"]
 [ext_resource type="Texture2D" uid="uid://c08rup67fkr1u" path="res://Assets/Textures/ui/pause_menu/option3_pressed.png" id="11_ttvof"]
-[ext_resource type="AudioStream" uid="uid://83kqg3nw8vpf" path="res://Assets/Audio/SFX/UI/sfx_ui_hover.wav" id="12_t738f"]
 [ext_resource type="AudioStream" uid="uid://bkiont7kj2mcr" path="res://Assets/Audio/SFX/UI/sfx_ui_back.wav" id="13_cxav0"]
 [ext_resource type="AudioStream" uid="uid://73d12qfx1da0" path="res://Assets/Audio/SFX/UI/sfx_ui_error.wav" id="14_lvbpu"]
-[ext_resource type="AudioStream" uid="uid://cehm4jfukhcp5" path="res://Assets/Audio/SFX/UI/sfx_ui_select.wav" id="15_o8s0j"]
+[ext_resource type="AudioStream" uid="uid://cagufy8u2lqb1" path="res://Assets/Audio/SFX/MENU_HOVER.wav" id="17_14ist"]
+[ext_resource type="AudioStream" uid="uid://dpb0pvfnewmll" path="res://Assets/Audio/SFX/UI SELECT.wav" id="20_57l06"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4hy44"]
 bg_color = Color(0.654902, 0.654902, 0.654902, 1)
@@ -564,7 +564,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_w5wmu"]
 random_pitch = 1.0293022
 streams_count = 1
-stream_0/stream = ExtResource("12_t738f")
+stream_0/stream = ExtResource("17_14ist")
 
 [sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_q50f7"]
 random_pitch = 1.0293022
@@ -579,7 +579,7 @@ stream_0/stream = ExtResource("14_lvbpu")
 [sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_to3yq"]
 random_pitch = 1.0293022
 streams_count = 1
-stream_0/stream = ExtResource("15_o8s0j")
+stream_0/stream = ExtResource("20_57l06")
 
 [node name="PauseMenu" type="CanvasLayer" unique_id=1870181315]
 process_mode = 3
