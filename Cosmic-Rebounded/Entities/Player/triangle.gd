@@ -223,9 +223,9 @@ func _physics_process(delta: float) -> void:
 		can_explode = true
 	if Levelmanager.ExplosivityII and can_explosivityII:
 		can_explosivityII = false
-		$"Explosion Radius".shape.radius = 1500.0
+		$Explosion/Beam.shape.radius = 1500.0
 	if Levelmanager.ExplosivityIII:
-		$"Explosion Radius".shape.radius = 2000.0
+		$Explosion/Beam.shape.radius = 2000.0
 		$"explosion cooldown".wait_time = 2.5
 	if Levelmanager.BounceBackI and can_bouncebackI:
 		can_bouncebackI = false
@@ -357,7 +357,7 @@ func _physics_process(delta: float) -> void:
 func explode():
 	can_explode = false
 	exploding = true
-	$"Explosion Radius".disabled = false
+	$Explosion.casting = true
 	$"explosion timer".start()
 	$"explosion cooldown".start()
 	$"HUD/Explosion Cooldown/Panel".visible = true
@@ -502,7 +502,7 @@ func _on_invincibility_timer_timeout() -> void:
 
 
 func _on_explosion_timer_timeout() -> void:
-	$"Explosion Radius".disabled = true
+	$Explosion.casting = false
 	exploding = false
 
 

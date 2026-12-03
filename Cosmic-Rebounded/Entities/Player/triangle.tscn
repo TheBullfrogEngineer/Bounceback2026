@@ -20,6 +20,7 @@
 [ext_resource type="PackedScene" uid="uid://6g7mdpoxiv0h" path="res://UI/HUD/XpBar/Xpbar.tscn" id="20_0grde"]
 [ext_resource type="PackedScene" uid="uid://bq6w5u6lsucsf" path="res://Systems/laser.tscn" id="20_r1fon"]
 [ext_resource type="PackedScene" uid="uid://in1ualn546nm" path="res://Systems/scythe.tscn" id="21_2qfp7"]
+[ext_resource type="Script" uid="uid://b1a5i4of4wnh0" path="res://Entities/Player/explosion.gd" id="21_pis8e"]
 [ext_resource type="PackedScene" uid="uid://db862s4lyyo60" path="res://UI/HUD/ComboSystem/combos.tscn" id="21_r1fon"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_owt54"]
@@ -285,7 +286,7 @@ _data = {
 &"RESET": SubResource("Animation_r1fon")
 }
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_4ayxd"]
+[sub_resource type="CircleShape2D" id="CircleShape2D_2qfp7"]
 radius = 1000.0
 
 [node name="Triangle" type="CharacterBody2D" unique_id=669404060 node_paths=PackedStringArray("laser")]
@@ -300,8 +301,8 @@ enemy_scene = ExtResource("2_stoj2")
 [node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=1606221345]
 z_index = 1078
 z_as_relative = false
-position = Vector2(2, 0.9999981)
-rotation = -2.125811
+position = Vector2(3.125, 9.89)
+rotation = -2.141519
 scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_4ayxd")
 animation = &"Dashing"
@@ -580,10 +581,6 @@ autoplay = &"Disabled"
 wait_time = 3.0
 one_shot = true
 
-[node name="Explosion Radius" type="CollisionShape2D" parent="." unique_id=1084321000]
-shape = SubResource("CircleShape2D_4ayxd")
-disabled = true
-
 [node name="explosion timer" type="Timer" parent="." unique_id=1459286784]
 wait_time = 0.3
 
@@ -591,6 +588,20 @@ wait_time = 0.3
 wait_time = 5.0
 
 [node name="Laser" parent="." unique_id=1480022128 instance=ExtResource("20_r1fon")]
+visible = false
+rotation = 4.712389
+
+[node name="Explosion" type="Node2D" parent="." unique_id=1737140901]
+z_index = 7
+z_as_relative = false
+rotation = 4.712389
+script = ExtResource("21_pis8e")
+
+[node name="Beam" type="ShapeCast2D" parent="Explosion" unique_id=1907219933]
+shape = SubResource("CircleShape2D_2qfp7")
+target_position = Vector2(0, 0)
+collision_mask = 65535
+collide_with_areas = true
 
 [node name="Laser Cooldown" type="Timer" parent="." unique_id=1418836490]
 wait_time = 20.0
@@ -599,6 +610,7 @@ wait_time = 20.0
 wait_time = 2.5
 
 [node name="Scythe" parent="." unique_id=617701027 instance=ExtResource("21_2qfp7")]
+rotation = 4.712389
 
 [connection signal="timeout" from="dash_timer" to="." method="_on_dash_timer_timeout"]
 [connection signal="timeout" from="dash_cooldown" to="." method="_on_dash_cooldown_timeout"]
