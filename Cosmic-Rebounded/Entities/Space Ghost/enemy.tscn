@@ -1,13 +1,98 @@
 [gd_scene format=3 uid="uid://cuvs10hp7qs3d"]
 
 [ext_resource type="Script" uid="uid://c7l5yfx143xai" path="res://Entities/Space Ghost/cosmic_entity.gd" id="1_80abe"]
-[ext_resource type="Texture2D" uid="uid://d33cj0py1rk53" path="res://Assets/Textures/enemies/tutorial_enemy.png" id="2_nk1bh"]
+[ext_resource type="Texture2D" uid="uid://joa4at3r0vci" path="res://Assets/Textures/enemies/Enemy.png" id="2_80abe"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_4gyqm"]
 radius = 51.89
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_4ayxd"]
 radius = 6.544826
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nk1bh"]
+atlas = ExtResource("2_80abe")
+region = Rect2(939, 0, 313, 313)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fvtl6"]
+atlas = ExtResource("2_80abe")
+region = Rect2(0, 313, 313, 313)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p8ir5"]
+atlas = ExtResource("2_80abe")
+region = Rect2(313, 313, 313, 313)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sy4wm"]
+atlas = ExtResource("2_80abe")
+region = Rect2(626, 313, 313, 313)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r6p8u"]
+atlas = ExtResource("2_80abe")
+region = Rect2(0, 626, 313, 313)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4qkmc"]
+atlas = ExtResource("2_80abe")
+region = Rect2(313, 626, 313, 313)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_etvgx"]
+atlas = ExtResource("2_80abe")
+region = Rect2(626, 626, 313, 313)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bblib"]
+atlas = ExtResource("2_80abe")
+region = Rect2(939, 626, 313, 313)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ix00s"]
+atlas = ExtResource("2_80abe")
+region = Rect2(0, 939, 313, 313)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6uxqb"]
+atlas = ExtResource("2_80abe")
+region = Rect2(313, 939, 313, 313)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tc2jl"]
+atlas = ExtResource("2_80abe")
+region = Rect2(626, 939, 313, 313)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xng1g"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nk1bh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fvtl6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p8ir5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sy4wm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r6p8u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4qkmc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_etvgx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bblib")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ix00s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6uxqb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tc2jl")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 10.0
+}]
 
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=543750703]
 script = ExtResource("1_80abe")
@@ -26,7 +111,8 @@ shape = SubResource("CircleShape2D_4ayxd")
 
 [node name="Timer" type="Timer" parent="." unique_id=1885699632]
 
-[node name="AnimatedSprite2D" type="Sprite2D" parent="." unique_id=1805222838]
-texture = ExtResource("2_nk1bh")
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1148295958]
+sprite_frames = SubResource("SpriteFrames_xng1g")
+frame_progress = 0.17023773
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

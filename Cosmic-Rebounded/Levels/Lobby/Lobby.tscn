@@ -7,7 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://2q7wwu40r3k8" path="res://Assets/Textures/Planets and Stuff/Pyrax.png" id="4_xdscm"]
 [ext_resource type="PackedScene" uid="uid://d263dfso6pxwe" path="res://UI/HUD/Waypoints/waypoint_marker.tscn" id="5_5e7b7"]
 [ext_resource type="PackedScene" uid="uid://clu42du2dffit" path="res://Entities/Player/triangle.tscn" id="6_xxqy0"]
-[ext_resource type="Script" uid="uid://i0w4ld37ajox" path="res://Levels/Cyrax Level/cryax.gd" id="7_478yy"]
+[ext_resource type="Script" uid="uid://i0w4ld37ajox" path="res://Levels/Lobby/cryax.gd" id="7_478yy"]
 [ext_resource type="Texture2D" uid="uid://7gijjnumbc42" path="res://Assets/Textures/Planets and Stuff/Cyrax.png" id="7_hrp2l"]
 [ext_resource type="Texture2D" uid="uid://bv0ky3wdxrmru" path="res://Assets/Textures/Planets and Stuff/Toxaris.png" id="8_62d5x"]
 [ext_resource type="Script" uid="uid://bm6unn14f8qwc" path="res://Levels/Lobby/toxaris.gd" id="9_5t178"]
