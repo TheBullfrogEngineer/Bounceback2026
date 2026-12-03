@@ -119,7 +119,7 @@ func toggle_toxaris():
 var max = 100.0
 var level = 0
 var value = 0.0
-var skillpoints = 5000
+var skillpoints = 5
 var aquisition_count = 1
 var xp_multiplier = 1
 var multiplier = xp_multiplier

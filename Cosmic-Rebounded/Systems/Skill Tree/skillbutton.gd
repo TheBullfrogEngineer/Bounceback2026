@@ -30,11 +30,11 @@ var level : int = 0:
 		label.text = str(data.max_level)
 
 func _on_pressed() -> void:
-	if Levelmanager.skillpoints >= 1 and level != data.max_level:
-		Levelmanager.skillpoints -= data.max_level
-		level = data.max_level
-		line_2d.default_color = Color(0.0, 0.759, 0.226, 1.0)
-		if level >= data.max_level:
+	if level != data.max_level:
+		if Levelmanager.skillpoints >= data.max_level:
+			line_2d.default_color = Color(0.0, 0.759, 0.226, 1.0)
+			level = data.max_level
+			Levelmanager.skillpoints -= data.max_level
 			label.visible = false
 			panel.visible = false
 			for skill in get_children():
@@ -195,8 +195,7 @@ func _on_pressed() -> void:
 				"Wraith":
 					Levelmanager.Wraith = true
 		else:
-			pass
-			# Write the insufficient funds logic here.
+			$AnimationPlayer.play("Bad Funds")
 
 func _on_mouse_entered() -> void:
 	description.text = data.description
