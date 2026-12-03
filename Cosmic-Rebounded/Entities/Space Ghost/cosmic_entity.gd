@@ -8,7 +8,6 @@ var speed: float = 850.0
 var can_damage = true
 #@onready var sprite = $AnimatedSprite2D
 const DEATH_SOUNDS := [
-	preload("res://Assets/Audio/SFX/Enemies/sfx_enemy_death_a.wav"),
 	preload("res://Assets/Audio/SFX/Enemies/sfx_enemy_death_b.wav"),
 ]
 

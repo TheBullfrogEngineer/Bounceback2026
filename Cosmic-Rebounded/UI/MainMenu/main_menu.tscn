@@ -11,9 +11,9 @@
 [ext_resource type="Texture2D" uid="uid://dcvvpkx2n00aj" path="res://Assets/Textures/ui/pause_menu/option2_pressed.png" id="5_l48gv"]
 [ext_resource type="Texture2D" uid="uid://bgnpb5mkqlxu6" path="res://Assets/Textures/ui/pause_menu/option1_pressed.png" id="7_ecwwl"]
 [ext_resource type="AudioStream" uid="uid://bkiont7kj2mcr" path="res://Assets/Audio/SFX/UI/sfx_ui_back.wav" id="12_6e3uo"]
+[ext_resource type="AudioStream" uid="uid://cagufy8u2lqb1" path="res://Assets/Audio/SFX/MENU_HOVER.wav" id="13_2d5va"]
 [ext_resource type="AudioStream" uid="uid://73d12qfx1da0" path="res://Assets/Audio/SFX/UI/sfx_ui_error.wav" id="13_8h8a5"]
-[ext_resource type="AudioStream" uid="uid://83kqg3nw8vpf" path="res://Assets/Audio/SFX/UI/sfx_ui_hover.wav" id="14_xron6"]
-[ext_resource type="AudioStream" uid="uid://cehm4jfukhcp5" path="res://Assets/Audio/SFX/UI/sfx_ui_select.wav" id="15_dwn5o"]
+[ext_resource type="AudioStream" uid="uid://dpb0pvfnewmll" path="res://Assets/Audio/SFX/UI SELECT.wav" id="14_2d5va"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4hy44"]
 bg_color = Color(0.654902, 0.654902, 0.654902, 1)
@@ -35,16 +35,6 @@ stream_0/stream = ExtResource("12_6e3uo")
 random_pitch = 1.0293022
 streams_count = 1
 stream_0/stream = ExtResource("13_8h8a5")
-
-[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_myei6"]
-random_pitch = 1.0293022
-streams_count = 1
-stream_0/stream = ExtResource("14_xron6")
-
-[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_shcrt"]
-random_pitch = 1.0293022
-streams_count = 1
-stream_0/stream = ExtResource("15_dwn5o")
 
 [node name="MainMenu" type="Control" unique_id=297465843]
 layout_mode = 3
@@ -298,11 +288,11 @@ stream = SubResource("AudioStreamRandomizer_4kjws")
 bus = &"SFX"
 
 [node name="SfxUiHover" type="AudioStreamPlayer2D" parent="." unique_id=1692282040]
-stream = SubResource("AudioStreamRandomizer_myei6")
+stream = ExtResource("13_2d5va")
 bus = &"SFX"
 
 [node name="SfxUiSelect" type="AudioStreamPlayer2D" parent="." unique_id=1183928570]
-stream = SubResource("AudioStreamRandomizer_shcrt")
+stream = ExtResource("14_2d5va")
 bus = &"SFX"
 
 [connection signal="mouse_entered" from="Panels/PlayPanel/StartButton" to="." method="_on_start_button_mouse_entered"]

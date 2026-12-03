@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dpb0pvfnewmll"
+path="res://.godot/imported/UI SELECT.wav-7333d96662f58b401d671f124403c3aa.sample"
+
+[deps]
+
+source_file="res://Assets/Audio/SFX/UI SELECT.wav"
+dest_files=["res://.godot/imported/UI SELECT.wav-7333d96662f58b401d671f124403c3aa.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
