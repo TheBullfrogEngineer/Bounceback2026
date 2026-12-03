@@ -9,7 +9,6 @@ const PATH_UPDATE_INTERVAL: float = 0.3
 const TURN_RATE: float = 8.0
 var current_direction: Vector2 = Vector2.RIGHT
 const DEATH_SOUNDS := [
-	preload("res://Assets/Audio/SFX/Enemies/sfx_enemy_death_a.wav"),
 	preload("res://Assets/Audio/SFX/Enemies/sfx_enemy_death_b.wav"),
 ]
 var nav_agent: NavigationAgent2D
