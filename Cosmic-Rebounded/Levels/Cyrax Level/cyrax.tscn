@@ -7,6 +7,7 @@
 [ext_resource type="Script" uid="uid://qyk8r6s4pjuo" path="res://Levels/Cyrax Level/cryax_level.gd" id="4_tr0yn"]
 [ext_resource type="Texture2D" uid="uid://7gijjnumbc42" path="res://Assets/Textures/Planets and Stuff/Cyrax.png" id="5_jtjr5"]
 [ext_resource type="FontFile" uid="uid://cvnffk7tyys7h" path="res://Assets/Textures/ui/fonts/space_age/space age.ttf" id="6_xu85q"]
+[ext_resource type="PackedScene" uid="uid://dalm655w7fluw" path="res://Systems/Spawners/spawner.tscn" id="8_tr0yn"]
 
 [sub_resource type="Shader" id="Shader_qi6f4"]
 code = "shader_type canvas_item;
@@ -87,11 +88,22 @@ animations = [{
 "speed": 4.0
 }]
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_4ayxd"]
+radius = 78.0
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_durj5"]
 size = Vector2(499.90994, 408.26004)
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_xu85q"]
 load_path = "res://.godot/imported/Asteroid.png-83635fa126887af9f30428f43148d037.ctex"
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_tr0yn"]
+resource_local_to_scene = true
+vertices = PackedVector2Array(22520.688, 17936.219, -22940.672, 18351.703, -22733.281, -13821.031, 22992.14, -13937.883)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-22968.922, 18380.03, 22548.352, 17964.027, 23020.623, -13966.021, -22761.172, -13849.021)])
+source_geometry_mode = 2
+agent_radius = 28.06
 
 [node name="Cryax" type="Node2D" unique_id=262270423]
 script = ExtResource("1_w6asu")
@@ -125,6 +137,12 @@ script = ExtResource("4_tr0yn")
 position = Vector2(1.3999778, 2.0000837)
 scale = Vector2(1.1302847, 1.1302847)
 sprite_frames = SubResource("SpriteFrames_btbhi")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Planet/Cryax" unique_id=1300546833]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Planet/Cryax/StaticBody2D" unique_id=123409471]
+scale = Vector2(0.9999998, 0.9999998)
+shape = SubResource("CircleShape2D_4ayxd")
 
 [node name="Borders" type="Node2D" parent="." unique_id=589219607]
 
@@ -278,7 +296,7 @@ theme_override_constants/outline_size = 4
 theme_override_constants/shadow_outline_size = 4
 theme_override_fonts/font = ExtResource("6_xu85q")
 theme_override_font_sizes/font_size = 36
-text = "Kill 1000 Enemies"
+text = "Kill 10,000 Enemies"
 horizontal_alignment = 1
 
 [node name="Label2" type="Label" parent="CanvasLayer/Label" unique_id=20640630]
@@ -305,3 +323,10 @@ theme_override_fonts/font = ExtResource("6_xu85q")
 theme_override_font_sizes/font_size = 36
 text = "1000/1000"
 horizontal_alignment = 1
+
+[node name="spawner" parent="." unique_id=1341342553 instance=ExtResource("8_tr0yn")]
+
+[node name="NavigationRegion2D" type="NavigationRegion2D" parent="." unique_id=1677015187]
+position = Vector2(-11.000004, 4)
+skew = 0.0017453292
+navigation_polygon = SubResource("NavigationPolygon_tr0yn")

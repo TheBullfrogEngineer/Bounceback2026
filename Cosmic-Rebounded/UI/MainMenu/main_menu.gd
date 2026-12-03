@@ -43,7 +43,7 @@ var sfx_bus_id
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_CONFINED
-	menu_color = Color("ce002fff")
+	menu_color = Color("ffffffff")
 	menu_label.set("theme_override_colors/font_color", menu_color)
 	main_buttons.modulate = menu_color
 	panels.modulate = menu_color
@@ -149,7 +149,7 @@ func _on_settings_button_toggled(_toggled_on: bool) -> void:
 
 func _on_start_button_pressed() -> void:
 	back_sfx.play()
-	get_tree().change_scene_to_file("res://Levels/tutorial_level.tscn")
+	get_tree().change_scene_to_file("res://Levels/Lobby/Lobby.tscn")
 
 
 
@@ -181,4 +181,13 @@ func change_color(_color) -> void:
 
 
 func _on_start_button_mouse_entered() -> void:
+	hover_sfx.play()
+
+
+func _on_credits_button_pressed() -> void:
+	back_sfx.play()
+	get_tree().change_scene_to_file("res://Levels/Lobby/Lobby.tscn")
+
+
+func _on_credits_button_mouse_entered() -> void:
 	hover_sfx.play()

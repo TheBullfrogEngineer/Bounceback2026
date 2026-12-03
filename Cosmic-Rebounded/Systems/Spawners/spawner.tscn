@@ -1,10 +1,15 @@
 [gd_scene format=3 uid="uid://dalm655w7fluw"]
 
 [ext_resource type="Script" uid="uid://dl5pk2mfo3ojw" path="res://Systems/Spawners/spawner.gd" id="1_ldp22"]
+[ext_resource type="PackedScene" uid="uid://cfab1qxv5l0xn" path="res://Entities/Tangible Enemy/melee_enemy.tscn" id="2_hy5m6"]
+[ext_resource type="PackedScene" uid="uid://c6ylojwgct72c" path="res://Entities/Tangible Enemy/shooter_enemy.tscn" id="3_yn7f3"]
 
 [node name="spawner" type="Node2D" unique_id=1341342553]
 script = ExtResource("1_ldp22")
+enemy_scenes = Array[PackedScene]([ExtResource("3_yn7f3"), ExtResource("2_hy5m6")])
 
 [node name="Timer" type="Timer" parent="." unique_id=1700513625]
 wait_time = 3.0
 autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

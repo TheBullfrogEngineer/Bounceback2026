@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://b0cx8clqmypt"]
+
+[ext_resource type="Script" uid="uid://bhhi2qpqwit81" path="res://Systems/Spawners/toxaris_spawner.gd" id="1_eahyo"]
+[ext_resource type="PackedScene" uid="uid://cqpg1etn4j8ji" path="res://Entities/Toxaris Enemies/toxaris_enemy.tscn" id="2_7bhf4"]
+
+[sub_resource type="Curve2D" id="Curve2D_0ygtw"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1000, 0, 0, 0, 0, 0, 1000, 1000, 0, 0, 0, 0, 0, 1000)
+}
+point_count = 4
+
+[node name="spawner" type="Node2D" unique_id=1341342553]
+script = ExtResource("1_eahyo")
+enemy_scene = ExtResource("2_7bhf4")
+
+[node name="Timer" type="Timer" parent="." unique_id=1700513625]
+wait_time = 3.0
+autostart = true
+
+[node name="Path2D" type="Path2D" parent="." unique_id=1327788534]
+position = Vector2(-2500, -2500)
+scale = Vector2(5, 5)
+curve = SubResource("Curve2D_0ygtw")
+
+[node name="PathFollow2D" type="PathFollow2D" parent="Path2D" unique_id=1305282719]
+
+[node name="More Enemies" type="Timer" parent="." unique_id=1454707298]
+
+[node name="Even More Enemies" type="Timer" parent="." unique_id=553394464]
+wait_time = 0.5
+
+[node name="Game Time" type="Timer" parent="." unique_id=663181986]
+wait_time = 60.0
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="More Enemies" to="." method="_on_more_enemies_timeout"]
+[connection signal="timeout" from="Even More Enemies" to="." method="_on_even_more_enemies_timeout"]

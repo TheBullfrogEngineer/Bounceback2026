@@ -1,7 +1,7 @@
 extends Area2D
 const SPEED: float = 2000.0
 const TURN_RATE_DEGREES: float = 100.0
-const LIFETIME: float = 30.0
+const LIFETIME: float = 10
 var target: Node2D
 var move_direction: Vector2 = Vector2.RIGHT
 var life_timer: float = 0.0

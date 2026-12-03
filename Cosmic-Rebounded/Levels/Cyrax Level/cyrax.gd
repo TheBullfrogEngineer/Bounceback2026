@@ -10,9 +10,9 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	counter.text = str(player.kill_count) + " /1000"
+	counter.text = str(player.kill_count) + " /10,000"
 	
-	if player.kill_count >= 1000:
+	if player.kill_count >= 10000:
 		Levelmanager.toggle_cryax()
 		Levelmanager.skillpoints += (10 * Levelmanager.xp_multiplier)
 		Levelmanager.level += (10 * Levelmanager.xp_multiplier)

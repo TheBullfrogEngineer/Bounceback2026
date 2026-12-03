@@ -486,16 +486,16 @@ func _on_dash_cooldown_timeout() -> void:
 
 
 func _on_enemy_spawn_timer_timeout() -> void:
-	if !Levelmanager.Wraith:
-		if enemy_scene == null:
-			return
-		spawn_location.progress_ratio = randf()
-		var enemy = enemy_scene.instantiate()
-		enemy.global_position = spawn_location.global_position
-		get_tree().current_scene.add_child(enemy)
-	else:
-		pass
-	#pass
+	#if !Levelmanager.Wraith:
+		#if enemy_scene == null:
+			#return
+		#spawn_location.progress_ratio = randf()
+		#var enemy = enemy_scene.instantiate()
+		#enemy.global_position = spawn_location.global_position
+		#get_tree().current_scene.add_child(enemy)
+	#else:
+		#pass
+	pass
 
 
 func _on_invincibility_timer_timeout() -> void:

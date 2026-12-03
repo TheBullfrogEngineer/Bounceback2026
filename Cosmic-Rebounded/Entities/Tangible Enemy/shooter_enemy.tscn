@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c6ylojwgct72c"]
 
-[ext_resource type="Script" uid="uid://2i0grdxhn6ga" path="res://shooter_enemy.gd" id="1_6yvf0"]
+[ext_resource type="Script" uid="uid://2i0grdxhn6ga" path="res://Entities/Tangible Enemy/shooter_enemy.gd" id="1_6yvf0"]
 [ext_resource type="PackedScene" uid="uid://drytfobpdkmi3" path="res://Entities/Boss/missile.tscn" id="2_eyk68"]
 [ext_resource type="Texture2D" uid="uid://bn1525ulmm017" path="res://Assets/Textures/icon.svg" id="3_q0w40"]
 
@@ -15,6 +15,10 @@ position = Vector2(1.0000005, 2.9999998)
 scale = Vector2(0.68000126, 0.68000126)
 collision_layer = 4
 script = ExtResource("1_6yvf0")
+move_speed = 1000.0
+preferred_distance_min = 1000.0
+preferred_distance_max = 2000.0
+danger_distance = 750.0
 missile_scene = ExtResource("2_eyk68")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=85119432]

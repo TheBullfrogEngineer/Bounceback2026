@@ -15,7 +15,7 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 [application]
 
 config/name="Cosmic Rebound Remastered"
-run/main_scene="uid://ch4r0j1vku37o"
+run/main_scene="uid://duiwdh6b2i6fi"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://Assets/Textures/icon.svg"
 

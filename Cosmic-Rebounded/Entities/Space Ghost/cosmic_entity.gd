@@ -4,8 +4,9 @@ extends CharacterBody2D
 var player
 var xp_count = 1
 var camera
-var speed: float = 1065.0
+var speed: float = 850.0
 var can_damage = true
+var toxaris
 #@onready var sprite = $AnimatedSprite2D
 const DEATH_SOUNDS := [
 	preload("res://Assets/Audio/SFX/Enemies/sfx_enemy_death_a.wav"),
@@ -17,6 +18,8 @@ func _ready() -> void:
 	add_to_group("enemy")
 	player = get_tree().get_first_node_in_group("player")
 	camera = get_tree().get_first_node_in_group("camera")
+	toxaris = get_tree().get_first_node_in_group("toxaris")
+	
 	
 func _physics_process(delta: float) -> void:
 	var overlappers = $Area2D.get_overlapping_bodies()
@@ -32,7 +35,10 @@ func _physics_process(delta: float) -> void:
 				can_damage = false
 				$Timer.start()
 				player.take_damage(5)
-	var direction = (player.global_position-global_position).normalized()
+		if body.is_in_group("toxaris"):
+			toxaris.integrity -= 1
+			die()
+	var direction = (toxaris.global_position-global_position).normalized()
 	velocity = lerp(velocity, direction * speed, 8.5 * delta)
 	move_and_slide()
 		

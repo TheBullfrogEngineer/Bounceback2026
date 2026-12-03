@@ -11,6 +11,8 @@ const DEATH_SOUNDS := [
 @export var danger_distance: float = 130.0
 @export var relocate_check_interval: float = 1.0
 @export var candidate_sample_count: int = 8
+@export var max_distance = 1500
+@export var chase_distance = 1050
 
 @export var burst_missile_count: int = 2
 @export var burst_interval: float = 0.2
@@ -18,7 +20,7 @@ const DEATH_SOUNDS := [
 
 @export var missile_scene: PackedScene
 
-enum State { SEEKING_VANTAGE, HOLDING }
+enum State { SEEKING_VANTAGE, HOLDING, CHASING }
 var state: State = State.HOLDING
 
 var player: Node2D
@@ -36,6 +38,8 @@ func _ready() -> void:
 	if not player:
 		player = get_tree().root.find_child("Triangle", true, false)
 	add_to_group("enemy")
+	
+	await get_tree().physics_frame
 	_pick_new_vantage_point()
 
 
@@ -45,12 +49,17 @@ func _physics_process(delta: float) -> void:
 
 	relocate_timer -= delta
 	burst_cooldown_timer -= delta
+	var distance = global_position.distance_to(player.global_position)
+	if distance > max_distance:
+		state = State.CHASING
 
 	match state:
 		State.SEEKING_VANTAGE:
 			_process_moving(delta)
 		State.HOLDING:
 			_process_holding(delta)
+		State.CHASING:
+			_process_chasing(delta)
 
 	_check_should_relocate()
 
@@ -83,6 +92,16 @@ func _process_holding(delta: float) -> void:
 		burst_timer = 0.0
 		burst_cooldown_timer = burst_cooldown
 
+func _process_chasing(delta: float) -> void:
+	var dir = global_position.direction_to(player.global_position)
+	
+	velocity = dir * move_speed
+	move_and_slide()
+	
+	rotation = dir.angle()
+	var distance_to_player: float = global_position.distance_to(player.global_position)
+	if distance_to_player <= chase_distance:
+		_pick_new_vantage_point()
 
 func _check_should_relocate() -> void:
 	if state == State.HOLDING:
