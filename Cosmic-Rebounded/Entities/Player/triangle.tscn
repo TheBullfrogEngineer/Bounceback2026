@@ -590,7 +590,6 @@ wait_time = 0.3
 wait_time = 5.0
 
 [node name="Laser" parent="." unique_id=1480022128 instance=ExtResource("20_r1fon")]
-visible = false
 rotation = 4.712389
 
 [node name="Explosion" type="Node2D" parent="." unique_id=1737140901]

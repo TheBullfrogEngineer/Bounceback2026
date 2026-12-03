@@ -15,6 +15,7 @@ position = Vector2(-1, -0.5)
 shape = SubResource("RectangleShape2D_82po7")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=281377740]
+self_modulate = Color(1, 0, 0, 1)
 position = Vector2(-0.50000095, -0.5000007)
 scale = Vector2(2, 2)
 texture = ExtResource("2_1hifk")

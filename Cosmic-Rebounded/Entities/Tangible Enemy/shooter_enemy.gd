@@ -168,6 +168,8 @@ func _fire_missile() -> void:
 
 
 func die() -> void:
+	player.combo += 1
+	player.kill_count += 1
 	if player and player.has_node("Camera2D2"):
 		player.get_node("Camera2D2").trigger_shake()
 	Sfx.play(DEATH_SOUNDS.pick_random())

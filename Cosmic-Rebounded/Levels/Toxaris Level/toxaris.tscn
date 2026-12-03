@@ -84,7 +84,6 @@ texture = ExtResource("1_8xkvx")
 stretch_mode = 1
 
 [node name="Triangle" parent="." unique_id=669404060 node_paths=PackedStringArray("camera") instance=ExtResource("2_hnct6")]
-position = Vector2(-2125, -2101)
 camera = NodePath("camera")
 
 [node name="camera" type="Camera2D" parent="Triangle" unique_id=679206812]

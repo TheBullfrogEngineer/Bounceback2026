@@ -18,9 +18,9 @@ shader_parameter/SPEED = 0.08
 load_path = "res://.godot/imported/space_background_seamless_4x.png-a543cb08039fdf86ef786a9987c363c6.ctex"
 
 [sub_resource type="NavigationPolygon" id="NavigationPolygon_82po7"]
-vertices = PackedVector2Array(1007.2031, -1074.5313, 1151.0313, -27.0625, 1194.6094, 970.3125, -1.0078125, 1132.8984, -1050.8438, 992.1328, -1147.9297, 28.101563, -1021.0078, -1024.9297, 2.2421875, -1137.9609)
+vertices = PackedVector2Array(1071.7969, -551.5703, 1150.9219, -27.71875, 1092.3672, 569.09375, 113.953125, 635.96875, -1079.1328, 560.03906, -1147.8984, 28.078125, -1070.2031, -505.97656, -51.25, -628.9531)
 polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3, 4, 5, 6, 7)])
-outlines = Array[PackedVector2Array]([PackedVector2Array(2, -1148, -1030, -1034, -1158, 28, -1060, 1001, -1, 1143, 1205, 979, 1161, -28, 1016, -1084)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-51.5, -639, -1079, -515, -1158, 28, -1088, 569.5, 114, 646, 1101.5, 578.5, 1161, -28, 1080.5, -561)])
 source_geometry_mode = 1
 
 [node name="Pyrax" type="Node2D" unique_id=262270423]

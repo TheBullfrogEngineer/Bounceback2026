@@ -45,6 +45,8 @@ func _on_kill_zone_body_entered(body: Node2D) -> void:
 				can_damage = false
 				$AttackCooldown.start()
 func die():
+	player.kill_count += 1
+	player.combo += 1
 	Sfx.play(DEATH_SOUNDS.pick_random())
 	if player and player.has_node("Camera2D2"):
 		player.get_node("Camera2D2").trigger_shake()

@@ -11,7 +11,7 @@ class_name SkillNode
 
 func _ready():
 	level = data.start_level
-	label.text = str(level) + "/" + str(data.max_level)
+	label.text = str(data.max_level)
 	description.text = data.description
 	title.text = data.skill
 	texture_normal = data.texture
@@ -27,17 +27,16 @@ func _ready():
 var level : int = 0:
 	set(value):
 		level = value
-		label.text = str(level) + "/" + str(data.max_level)
+		label.text = str(data.max_level)
 
 func _on_pressed() -> void:
 	if Levelmanager.skillpoints >= 1 and level != data.max_level:
-		if level <= data.max_level:
-			Levelmanager.skillpoints -= 1
-		level = min(level+1, data.max_level)
-		panel.size.y -= (40/data.max_level)
-		panel.position.y += (40/data.max_level)
+		Levelmanager.skillpoints -= data.max_level
+		level = data.max_level
 		line_2d.default_color = Color(0.0, 0.759, 0.226, 1.0)
 		if level >= data.max_level:
+			label.visible = false
+			panel.visible = false
 			for skill in get_children():
 				if skill is SkillNode:
 					skill.disabled = false
@@ -195,6 +194,9 @@ func _on_pressed() -> void:
 					Levelmanager.SpectralIII = true
 				"Wraith":
 					Levelmanager.Wraith = true
+		else:
+			pass
+			# Write the insufficient funds logic here.
 
 func _on_mouse_entered() -> void:
 	description.text = data.description

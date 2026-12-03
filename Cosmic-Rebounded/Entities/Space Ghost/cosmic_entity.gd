@@ -7,14 +7,11 @@ var camera
 var speed: float = 850.0
 var can_damage = true
 
-@onready var sprite = $AnimatedSprite2D
-
 const DEATH_SOUNDS := [
 	preload("res://Assets/Audio/SFX/Enemies/sfx_enemy_death_b.wav"),
 ]
 
 func _ready() -> void:
-	sprite.play("default")
 	add_to_group("enemy")
 	player = get_tree().get_first_node_in_group("player")
 	camera = get_tree().get_first_node_in_group("camera")

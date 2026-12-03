@@ -396,30 +396,29 @@ func _kill_enemy(enemy: Node) -> void:
 	%Effects.play("Kill")
 	@warning_ignore("unused_variable")
 	var origin: Vector2 = enemy.global_position
-	if enemy.has_method("die"):
-		combo += 1
-		kill_count += 1
-		kill_streak.start_combo()
-		if Levelmanager.SuccessionI:
-			if combo >= 100:
-				xpbar.xp += 50
-		if Levelmanager.SuccessionII:
-			if combo >= 50:
-				xpbar.xp += 50
-		if Levelmanager.SuccessionIII:
-			if combo >= 25:
-				xpbar.xp += 50
-		xpbar.xp += (10 * Levelmanager.xp_multiplier)
-		if Levelmanager.LeechI:
-			hp = min(hp + 10, max_hp)
-		if Levelmanager.LeechII:
-			hp = min(hp + 15, max_hp)
-		if Levelmanager.LeechIII:
-			hp  = min(hp + 25, max_hp)
-		healthbar.health = hp
-		enemy.die()
-	else:
+	if !enemy.has_method("die"):
 		enemy.queue_free()
+	combo += 1
+	kill_count += 1
+	kill_streak.start_combo()
+	if Levelmanager.SuccessionI:
+		if combo >= 100:
+			xpbar.xp += 50
+	if Levelmanager.SuccessionII:
+		if combo >= 50:
+			xpbar.xp += 50
+	if Levelmanager.SuccessionIII:
+		if combo >= 25:
+			xpbar.xp += 50
+	xpbar.xp += (10 * Levelmanager.xp_multiplier)
+	if Levelmanager.LeechI:
+		hp = min(hp + 10, max_hp)
+	if Levelmanager.LeechII:
+		hp = min(hp + 15, max_hp)
+	if Levelmanager.LeechIII:
+		hp  = min(hp + 25, max_hp)
+	healthbar.health = hp
+	enemy.die()
 
 func take_damage(amount) -> void:
 	if invincible == false:
