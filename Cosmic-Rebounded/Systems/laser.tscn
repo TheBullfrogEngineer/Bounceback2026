@@ -21,7 +21,7 @@ collision_mask = 65535
 collide_with_areas = true
 
 [node name="Line2D" type="Line2D" parent="." unique_id=180084775]
-position = Vector2(160, 0)
+position = Vector2(82, 0)
 points = PackedVector2Array(0, 0, 5000, 0)
 width = 80.0
 gradient = SubResource("Gradient_4ayxd")

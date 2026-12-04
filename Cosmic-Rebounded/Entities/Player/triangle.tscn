@@ -22,6 +22,7 @@
 [ext_resource type="PackedScene" uid="uid://in1ualn546nm" path="res://Systems/scythe.tscn" id="21_2qfp7"]
 [ext_resource type="Script" uid="uid://b1a5i4of4wnh0" path="res://Entities/Player/explosion.gd" id="21_pis8e"]
 [ext_resource type="PackedScene" uid="uid://db862s4lyyo60" path="res://UI/HUD/ComboSystem/combos.tscn" id="21_r1fon"]
+[ext_resource type="Texture2D" uid="uid://chafyn46py4e" path="res://Entities/Player/Arrow.png" id="23_pis8e"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_owt54"]
 atlas = ExtResource("3_owt54")
@@ -612,6 +613,11 @@ wait_time = 2.5
 
 [node name="Scythe" parent="." unique_id=617701027 instance=ExtResource("21_2qfp7")]
 rotation = 4.712389
+
+[node name="Arrow" type="Sprite2D" parent="." unique_id=2110068749]
+position = Vector2(7.000001, -88.00001)
+scale = Vector2(0.33990386, 0.39906612)
+texture = ExtResource("23_pis8e")
 
 [connection signal="timeout" from="dash_timer" to="." method="_on_dash_timer_timeout"]
 [connection signal="timeout" from="dash_cooldown" to="." method="_on_dash_cooldown_timeout"]
