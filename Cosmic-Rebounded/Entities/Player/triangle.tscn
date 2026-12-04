@@ -14,7 +14,8 @@
 [ext_resource type="Texture2D" uid="uid://dvxb2w0hifns6" path="res://Assets/Textures/Effects/Null.png" id="9_p1awi"]
 [ext_resource type="AudioStream" uid="uid://obgrkrd0cca3" path="res://Assets/Audio/SFX/Player/sfx_player_damaged.wav" id="13_mefwt"]
 [ext_resource type="PackedScene" uid="uid://ch0q8re1wcxmc" path="res://Systems/explosion.tscn" id="17_ilyy0"]
-[ext_resource type="Texture2D" uid="uid://bn1525ulmm017" path="res://Assets/Textures/icon.svg" id="18_jxuot"]
+[ext_resource type="Texture2D" uid="uid://dq0rctm8djie3" path="res://Assets/Textures/ui/hud/Laser.png" id="17_m1hiu"]
+[ext_resource type="Texture2D" uid="uid://bc7vtn2f4tqry" path="res://Assets/Textures/ui/hud/Explosion.png" id="17_pcxso"]
 [ext_resource type="FontFile" uid="uid://cvnffk7tyys7h" path="res://Assets/Textures/ui/fonts/space_age/space age.ttf" id="19_0grde"]
 [ext_resource type="PackedScene" uid="uid://cjoleivo0bwd" path="res://UI/HUD/Healthbar/Healthbar.tscn" id="19_jxuot"]
 [ext_resource type="PackedScene" uid="uid://6g7mdpoxiv0h" path="res://UI/HUD/XpBar/Xpbar.tscn" id="20_0grde"]
@@ -22,6 +23,7 @@
 [ext_resource type="PackedScene" uid="uid://in1ualn546nm" path="res://Systems/scythe.tscn" id="21_2qfp7"]
 [ext_resource type="Script" uid="uid://b1a5i4of4wnh0" path="res://Entities/Player/explosion.gd" id="21_pis8e"]
 [ext_resource type="PackedScene" uid="uid://db862s4lyyo60" path="res://UI/HUD/ComboSystem/combos.tscn" id="21_r1fon"]
+[ext_resource type="Texture2D" uid="uid://chafyn46py4e" path="res://Entities/Player/Arrow.png" id="23_pis8e"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_owt54"]
 atlas = ExtResource("3_owt54")
@@ -205,9 +207,6 @@ _data = {
 }
 point_count = 4
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_0grde"]
-load_path = "res://.godot/imported/icon.svg-8c0dfe7377b8350deb604d8d5f0f7e7b.ctex"
-
 [sub_resource type="Animation" id="Animation_jxuot"]
 resource_name = "Blinking"
 loop_mode = 1
@@ -341,7 +340,7 @@ curve = SubResource("Curve2D_stoj2")
 [node name="Explosion Cooldown" type="Sprite2D" parent="HUD" unique_id=52446974]
 position = Vector2(1095.315, 553.96)
 scale = Vector2(0.515, 0.515)
-texture = ExtResource("18_jxuot")
+texture = ExtResource("17_pcxso")
 
 [node name="Panel" type="Panel" parent="HUD/Explosion Cooldown" unique_id=128364779]
 visible = false
@@ -410,7 +409,7 @@ metadata/_edit_use_anchors_ = true
 [node name="Laser Cooldown" type="Sprite2D" parent="HUD" unique_id=473294124]
 position = Vector2(996.96, 553.96)
 scale = Vector2(0.515, 0.515)
-texture = SubResource("CompressedTexture2D_0grde")
+texture = ExtResource("17_m1hiu")
 
 [node name="Panel" type="Panel" parent="HUD/Laser Cooldown" unique_id=1770175761]
 visible = false
@@ -589,6 +588,11 @@ wait_time = 2.5
 
 [node name="Scythe" parent="." unique_id=617701027 instance=ExtResource("21_2qfp7")]
 rotation = 4.712389
+
+[node name="Arrow" type="Sprite2D" parent="." unique_id=2110068749]
+position = Vector2(7.000001, -88.00001)
+scale = Vector2(0.33990386, 0.39906612)
+texture = ExtResource("23_pis8e")
 
 [connection signal="timeout" from="dash_timer" to="." method="_on_dash_timer_timeout"]
 [connection signal="timeout" from="dash_cooldown" to="." method="_on_dash_cooldown_timeout"]

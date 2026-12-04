@@ -11,8 +11,11 @@ const DEATH_SOUNDS := [
 	preload("res://Assets/Audio/SFX/Enemies/sfx_enemy_death_b.wav"),
 ]
 
+@onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
+
 func _ready() -> void:
 	add_to_group("enemy")
+	sprite.play("default")
 	player = get_tree().get_first_node_in_group("player")
 	camera = get_tree().get_first_node_in_group("camera")
 

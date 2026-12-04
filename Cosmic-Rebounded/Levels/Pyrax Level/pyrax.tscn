@@ -163,4 +163,5 @@ text = "Survive: 30seconds"
 horizontal_alignment = 1
 
 [node name="Triangle" parent="." unique_id=669404060 node_paths=PackedStringArray("camera") instance=ExtResource("8_8x16s")]
+position = Vector2(-3, -642)
 camera = NodePath("../camera")
