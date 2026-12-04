@@ -5,6 +5,8 @@ const LIFETIME: float = 10
 var target: Node2D
 var move_direction: Vector2 = Vector2.RIGHT
 var life_timer: float = 0.0
+var damage = 25
+@export var explosion : PackedScene
 func _ready() -> void:
 	life_timer = LIFETIME
 	body_entered.connect(_on_body_entered)
@@ -19,9 +21,10 @@ func repel(source_position: Vector2) -> void:
 	move_direction = (global_position - source_position).normalized()
 	rotation = move_direction.angle()
 func _physics_process(delta: float) -> void:
+	damage = min(15 + (Levelmanager.stage * 0.25), 250)
 	life_timer -= delta
 	if life_timer <= 0.0:
-		queue_free()
+		die()
 		return
 	if target and is_instance_valid(target):
 		var desired_direction: Vector2 = global_position.direction_to(target.global_position)
@@ -36,7 +39,15 @@ func _on_body_entered(body: Node) -> void:
 	if body.is_in_group("enemy"):
 		return
 	if body.has_method("take_damage"):
-		body.take_damage(1)
-		queue_free()
+		body.take_damage(damage)
+		die()
 	else:
-		queue_free()
+		die()
+		
+func die():
+	var _particle = explosion.instantiate()
+	_particle.position = global_position
+	_particle.rotation = global_rotation
+	_particle.emitting = true
+	get_tree().current_scene.add_child(_particle)
+	queue_free()

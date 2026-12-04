@@ -4,7 +4,7 @@ const DEATH_SOUNDS := [
 	preload("res://Assets/Audio/SFX/Enemies/sfx_enemy_death_b.wav"),
 ]
 
-@export var move_speed: float = 150.0
+@export var speed: float = 1000.0
 @export var preferred_distance_min: float = 180.0
 @export var preferred_distance_max: float = 260.0
 @export var danger_distance: float = 130.0
@@ -48,9 +48,6 @@ func _physics_process(delta: float) -> void:
 
 	relocate_timer -= delta
 	burst_cooldown_timer -= delta
-	var distance = global_position.distance_to(player.global_position)
-	if distance > max_distance:
-		state = State.CHASING
 
 	match state:
 		State.SEEKING_VANTAGE:
@@ -71,7 +68,7 @@ func _process_moving(delta: float) -> void:
 
 	var next_path_pos: Vector2 = nav_agent.get_next_path_position()
 	var direction: Vector2 = global_position.direction_to(next_path_pos)
-	velocity = direction * move_speed
+	velocity = direction * speed
 	move_and_slide()
 	rotation = direction.angle()
 
@@ -79,7 +76,9 @@ func _process_moving(delta: float) -> void:
 func _process_holding(delta: float) -> void:
 	velocity = Vector2.ZERO
 	rotation = global_position.angle_to_point(player.global_position)
-
+	var distance = global_position.distance_to(player.global_position)
+	if distance > max_distance:
+		state = State.CHASING
 	if burst_shots_remaining > 0:
 		burst_timer -= delta
 		if burst_timer <= 0.0:
@@ -94,7 +93,7 @@ func _process_holding(delta: float) -> void:
 func _process_chasing(delta: float) -> void:
 	var dir = global_position.direction_to(player.global_position)
 	
-	velocity = dir * move_speed
+	velocity = dir * speed
 	move_and_slide()
 	
 	rotation = dir.angle()
@@ -175,7 +174,10 @@ func die() -> void:
 	Sfx.play(DEATH_SOUNDS.pick_random())
 	queue_free()
 	
-	
+func set_missle(quantity, interval, cooldown):
+	burst_missile_count = quantity
+	burst_interval = interval
+	burst_interval = cooldown
 
 
 func _on_kill_zone_body_entered(body: Node2D) -> void:

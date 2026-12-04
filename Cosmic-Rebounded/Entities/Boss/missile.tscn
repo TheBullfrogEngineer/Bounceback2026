@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cyrfmcleqow38" path="res://Entities/Boss/missile.gd" id="1_85r65"]
 [ext_resource type="Texture2D" uid="uid://ya73f3d21tgm" path="res://Assets/Textures/player/bullet.png" id="2_1hifk"]
+[ext_resource type="PackedScene" uid="uid://ch0q8re1wcxmc" path="res://Systems/explosion.tscn" id="2_2pu6r"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_82po7"]
 size = Vector2(30, 17)
@@ -9,6 +10,7 @@ size = Vector2(30, 17)
 [node name="Missile" type="Area2D" unique_id=803181640]
 scale = Vector2(2, 2)
 script = ExtResource("1_85r65")
+explosion = ExtResource("2_2pu6r")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1334778292]
 position = Vector2(-1, -0.5)

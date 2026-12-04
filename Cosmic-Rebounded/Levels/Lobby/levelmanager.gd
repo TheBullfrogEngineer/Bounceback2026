@@ -1,4 +1,5 @@
 extends Node2D
+var stage = 0
 
 var pyrax = true
 var cryax = true
@@ -119,7 +120,7 @@ func toggle_toxaris():
 var max = 100.0
 var level = 0
 var value = 0.0
-var skillpoints = 5
+var skillpoints = 5000
 var aquisition_count = 1
 var xp_multiplier = 1
 var multiplier = xp_multiplier

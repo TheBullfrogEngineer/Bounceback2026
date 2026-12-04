@@ -1,7 +1,8 @@
 extends CharacterBody2D
 var player
 var direction
-const SPEED = 2000
+var speed = 1000
+var damage = 15
 const PUSH_FORCE = 1.0
 var can_damage = true
 var path_update_timer: float = 0.0
@@ -41,7 +42,7 @@ func _on_kill_zone_body_entered(body: Node2D) -> void:
 			die()
 		else:
 			if can_damage:
-				player.take_damage(1)
+				player.take_damage(damage)
 				can_damage = false
 				$AttackCooldown.start()
 func die():
@@ -54,6 +55,7 @@ func die():
 	
 	
 func _physics_process(delta: float) -> void:
+	damage = min(15 + (Levelmanager.stage * 0.25), 250)
 	if not player:
 		player = get_tree().get_first_node_in_group("player")
 		if not player:
@@ -67,7 +69,7 @@ func _physics_process(delta: float) -> void:
 		var target_direction: Vector2 = global_position.direction_to(next_path_pos)
 		current_direction = current_direction.lerp(target_direction, TURN_RATE * delta).normalized()
 		direction = current_direction
-		var desired_velocity: Vector2 = direction * SPEED
+		var desired_velocity: Vector2 = direction * speed
 		nav_agent.set_velocity(desired_velocity)
 	else:
 		nav_agent.set_velocity(Vector2.ZERO)

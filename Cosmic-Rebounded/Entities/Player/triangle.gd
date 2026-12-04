@@ -345,7 +345,6 @@ func _physics_process(delta: float) -> void:
 	if collision and can_bounce == true:
 		velocity = velocity.bounce(collision.get_normal()) * bounce_speed_retention
 		dash_direction = velocity.normalized()
-		rotation = dash_direction.angle()
 		$%Effects.play("Bounce")
 		_play_bounce()
 	@warning_ignore("unused_variable")
@@ -377,7 +376,6 @@ func _handle_wall_collisions() -> void:
 			if can_bounce:
 				velocity = velocity.bounce(normal) * bounce_speed_retention
 				dash_direction = velocity.normalized()
-				rotation = dash_direction.angle()
 				_play_bounce()
 			if dashing or exploding:
 				_kill_enemy(collider)
@@ -446,7 +444,7 @@ func byebye():
 		hp =  max_hp
 		bouncebacks -= 1
 	else:
-		get_tree().paused = true
+		get_tree().change_scene_to_file("res://UI/MainMenu/main_menu.tscn")
 		Levelmanager.reset_xp()	
 
 func apply_vulnerable_knockback(away_direction: Vector2) -> void:
@@ -467,7 +465,8 @@ func apply_vulnerable_knockback(away_direction: Vector2) -> void:
 
 func _on_dash_timer_timeout() -> void:
 	dashing = false
-	$Sprite2D.animation = "Idle"
+	if $Sprite2D.animation_finished:
+		$Sprite2D.animation = "Idle"
 	scythe.casting = false
 
 func _on_dash_cooldown_timeout() -> void:
@@ -486,15 +485,15 @@ func _on_dash_cooldown_timeout() -> void:
 
 
 func _on_enemy_spawn_timer_timeout() -> void:
-	if !Levelmanager.Wraith:
-		if enemy_scene == null:
-			return
-		spawn_location.progress_ratio = randf()
-		var enemy = enemy_scene.instantiate()
-		enemy.global_position = spawn_location.global_position
-		get_tree().current_scene.add_child(enemy)
-	else:
-		pass
+	#if !Levelmanager.Wraith:
+		#if enemy_scene == null:
+			#return
+		#spawn_location.progress_ratio = randf()
+		#var enemy = enemy_scene.instantiate()
+		#enemy.global_position = spawn_location.global_position
+		#get_tree().current_scene.add_child(enemy)
+	#else:
+	pass
 
 func _on_invincibility_timer_timeout() -> void:
 	invincible = false

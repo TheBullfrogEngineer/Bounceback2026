@@ -15,10 +15,11 @@ position = Vector2(1.0000005, 2.9999998)
 scale = Vector2(0.68000126, 0.68000126)
 collision_layer = 4
 script = ExtResource("1_6yvf0")
-move_speed = 1000.0
 preferred_distance_min = 1000.0
 preferred_distance_max = 2000.0
 danger_distance = 750.0
+max_distance = 3000
+chase_distance = 1500
 missile_scene = ExtResource("2_eyk68")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=85119432]
