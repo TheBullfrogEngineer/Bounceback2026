@@ -187,7 +187,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_cxav0"]
 script = ExtResource("9_57l06")
 description = "+33% Bounce Energy Output"
-max_level = 3
+max_level = 1
 texture = ExtResource("12_o8s0j")
 skill = "Retention I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -195,7 +195,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_lvbpu"]
 script = ExtResource("9_57l06")
 description = "+66% Bounce Energy Output"
-max_level = 6
+max_level = 2
 texture = ExtResource("12_o8s0j")
 skill = "Retention II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -203,7 +203,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_o8s0j"]
 script = ExtResource("9_57l06")
 description = "+100% Bounce Energy Output "
-max_level = 10
+max_level = 3
 texture = ExtResource("12_o8s0j")
 skill = "Retention III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -219,7 +219,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_ttvof"]
 script = ExtResource("9_57l06")
 description = "+10% Thrust Speed"
-max_level = 2
+max_level = 1
 texture = ExtResource("13_15buc")
 skill = "Speed II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -227,7 +227,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_t738f"]
 script = ExtResource("9_57l06")
 description = "+15% Thrust Speed   -Developer's Note: \"Gotta go fast\""
-max_level = 3
+max_level = 2
 texture = ExtResource("13_15buc")
 skill = "Speed III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -235,7 +235,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_ohbit"]
 script = ExtResource("9_57l06")
 description = "Unlock Dash: \"Use LMB to dash into and kill any and all enemies.\""
-max_level = 1
+max_level = 2
 texture = ExtResource("14_15buc")
 skill = "Dash"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -259,7 +259,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_fqido"]
 script = ExtResource("9_57l06")
 description = "Even greater chance for damage bounce back onto the enemy that dealt said damage"
-max_level = 1
+max_level = 2
 texture = ExtResource("15_t5nmq")
 skill = "Backlash III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -267,7 +267,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_2211g"]
 script = ExtResource("9_57l06")
 description = "+15% Dash Speed"
-max_level = 1
+max_level = 2
 texture = ExtResource("16_h4wyb")
 skill = "Bullet I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -275,7 +275,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_218y1"]
 script = ExtResource("9_57l06")
 description = "+15% Dash Speed"
-max_level = 1
+max_level = 2
 texture = ExtResource("16_h4wyb")
 skill = "Bullet II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -283,7 +283,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_15buc"]
 script = ExtResource("9_57l06")
 description = "+15% Dash Speed   -Developer's note: \"The fastest comet alive!\""
-max_level = 1
+max_level = 2
 texture = ExtResource("16_h4wyb")
 skill = "Bullet III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -315,7 +315,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_s6y8e"]
 script = ExtResource("9_57l06")
 description = "-0.125 Seconds of dash cooldown"
-max_level = 1
+max_level = 2
 texture = ExtResource("18_2211g")
 skill = "Rebound I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -323,7 +323,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_7l837"]
 script = ExtResource("9_57l06")
 description = "-0.125 Seconds of dash cooldown"
-max_level = 1
+max_level = 2
 texture = ExtResource("18_2211g")
 skill = "Rebound II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -331,7 +331,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_7b1iq"]
 script = ExtResource("9_57l06")
 description = "-0.125 Seconds of dash cooldown   -Developer's note: \"Huss, Huss, Huss!\""
-max_level = 1
+max_level = 3
 texture = ExtResource("18_2211g")
 skill = "Rebound III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -339,7 +339,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_672v4"]
 script = ExtResource("9_57l06")
 description = "Bounce back from death one time   -Developer's note: \"A bit on the nose, don't you think?\""
-max_level = 1
+max_level = 3
 texture = ExtResource("19_218y1")
 skill = "Bounce Back I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -347,7 +347,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_uk21o"]
 script = ExtResource("9_57l06")
 description = "Bounce back from death two times"
-max_level = 2
+max_level = 4
 texture = ExtResource("19_218y1")
 skill = "Bounce Back II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -355,7 +355,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_1s421"]
 script = ExtResource("9_57l06")
 description = "Bounce back from death three times   -Developer's note: \"You are an amazing guy, Natsuki Subaru.\""
-max_level = 3
+max_level = 5
 texture = ExtResource("19_218y1")
 skill = "Bounce Back III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -379,7 +379,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_pileu"]
 script = ExtResource("9_57l06")
 description = "+15% max health"
-max_level = 3
+max_level = 1
 texture = ExtResource("20_m5rm5")
 skill = "Longevity III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -387,7 +387,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_1h08r"]
 script = ExtResource("9_57l06")
 description = "+15% max health   -Developer's note: \"Not to be confused with Call of Duty. Haha, he said 'doodie'!\""
-max_level = 4
+max_level = 3
 texture = ExtResource("21_qlxfy")
 skill = "Juggernaut"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -403,7 +403,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_y4qd6"]
 script = ExtResource("9_57l06")
 description = "+0.25 seconds of invincibility after being hit"
-max_level = 1
+max_level = 2
 texture = ExtResource("22_672v4")
 skill = "Indominability II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -411,7 +411,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_weu3f"]
 script = ExtResource("9_57l06")
 description = "+0.25 seconds of invincibility after being hit"
-max_level = 1
+max_level = 3
 texture = ExtResource("22_672v4")
 skill = "Indominability III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -419,7 +419,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_e4kq7"]
 script = ExtResource("9_57l06")
 description = "More skill points per level up"
-max_level = 3
+max_level = 5
 texture = ExtResource("23_uk21o")
 skill = "Aquisition I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -427,7 +427,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_1fj8k"]
 script = ExtResource("9_57l06")
 description = "More skill points per level up"
-max_level = 3
+max_level = 6
 texture = ExtResource("23_uk21o")
 skill = "Aquisition II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -435,7 +435,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_et7rs"]
 script = ExtResource("9_57l06")
 description = "More skill points per level up"
-max_level = 3
+max_level = 7
 texture = ExtResource("23_uk21o")
 skill = "Aquisition III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -451,7 +451,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_a5kda"]
 script = ExtResource("9_57l06")
 description = "More xp per enemy killed"
-max_level = 3
+max_level = 4
 texture = ExtResource("24_1s421")
 skill = "Reaper II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -459,7 +459,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_ga3ko"]
 script = ExtResource("9_57l06")
 description = "More xp per enemy killed"
-max_level = 3
+max_level = 5
 texture = ExtResource("24_1s421")
 skill = "Reaper III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -467,7 +467,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_eyv0n"]
 script = ExtResource("9_57l06")
 description = "+50 Exp when combo score reaches 100"
-max_level = 4
+max_level = 1
 texture = ExtResource("25_vvuwt")
 skill = "Succession I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -475,7 +475,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_2lfla"]
 script = ExtResource("9_57l06")
 description = "+50 Exp when combo score reaches 50"
-max_level = 3
+max_level = 1
 texture = ExtResource("25_vvuwt")
 skill = "Succession II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -483,7 +483,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_aexj4"]
 script = ExtResource("9_57l06")
 description = "+50 Exp when combo score reaches 25"
-max_level = 3
+max_level = 1
 texture = ExtResource("25_vvuwt")
 skill = "Succession III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -491,7 +491,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_2agly"]
 script = ExtResource("9_57l06")
 description = "Focus your hatred into a destructive beam! Use 'Q' to activate.   -Developer's note: \"IMMA FIRIN' MAH LAZOR!\""
-max_level = 3
+max_level = 10
 texture = ExtResource("26_2211g")
 skill = "Disciplined Rage"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -499,7 +499,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_0cnll"]
 script = ExtResource("9_57l06")
 description = "Expands the spread of the beam"
-max_level = 3
+max_level = 1
 texture = ExtResource("27_qlxfy")
 skill = "Domain I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -507,7 +507,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_nlqqr"]
 script = ExtResource("9_57l06")
 description = "Expands the spread of the beam"
-max_level = 3
+max_level = 1
 texture = ExtResource("27_qlxfy")
 skill = "Domain II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -515,7 +515,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_rn8cv"]
 script = ExtResource("9_57l06")
 description = "Expands the spread of the beam"
-max_level = 3
+max_level = 1
 texture = ExtResource("27_qlxfy")
 skill = "Domain III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -523,7 +523,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_4cytb"]
 script = ExtResource("9_57l06")
 description = "Decreased cooldown time"
-max_level = 3
+max_level = 2
 texture = ExtResource("28_h4wyb")
 skill = "Overhaul I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -531,7 +531,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_eompi"]
 script = ExtResource("9_57l06")
 description = "Decreased cooldown time"
-max_level = 3
+max_level = 2
 texture = ExtResource("28_h4wyb")
 skill = "Overhaul II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -539,7 +539,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_yrgcr"]
 script = ExtResource("9_57l06")
 description = "Decreased cooldown time"
-max_level = 3
+max_level = 2
 texture = ExtResource("28_h4wyb")
 skill = "Overhaul III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -571,7 +571,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_jif35"]
 script = ExtResource("9_57l06")
 description = "Use E to explode"
-max_level = 3
+max_level = 8
 texture = ExtResource("27_218y1")
 skill = "Explosivity I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -595,7 +595,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_2yith"]
 script = ExtResource("9_57l06")
 description = "Siphon enemy health on kill"
-max_level = 3
+max_level = 8
 texture = ExtResource("31_h4wyb")
 skill = "Leech I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -603,7 +603,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_a2xqq"]
 script = ExtResource("9_57l06")
 description = "More health siphoned"
-max_level = 3
+max_level = 6
 texture = ExtResource("31_h4wyb")
 skill = "Leech II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -611,7 +611,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_2h01r"]
 script = ExtResource("9_57l06")
 description = "Even more health siphoned"
-max_level = 3
+max_level = 4
 texture = ExtResource("31_h4wyb")
 skill = "Leech III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -619,7 +619,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_c48ad"]
 script = ExtResource("9_57l06")
 description = "Maintaining max hp provides a physicality buff   -Developer's note: \"Vahh, I vant to suck your vlood!\""
-max_level = 3
+max_level = 10
 texture = ExtResource("32_pileu")
 skill = "Quenched"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -635,7 +635,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_dyb5e"]
 script = ExtResource("9_57l06")
 description = "Dashing attack has an even wider spread"
-max_level = 3
+max_level = 5
 texture = ExtResource("33_v13l5")
 skill = "Scything II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -643,7 +643,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_8yma4"]
 script = ExtResource("9_57l06")
 description = "Dashing attack has an even wider spread"
-max_level = 3
+max_level = 7
 texture = ExtResource("33_v13l5")
 skill = "Scything III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -651,7 +651,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_ryqg1"]
 script = ExtResource("9_57l06")
 description = "Hold 'SPACE' to burn hp and turn ghostly    -Developer's note: \"They say his parent built a very strange machine... -D Fenton\""
-max_level = 3
+max_level = 1
 texture = ExtResource("34_y4qd6")
 skill = "Spectral I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -659,7 +659,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_jteqs"]
 script = ExtResource("9_57l06")
 description = "Less HP Burn"
-max_level = 3
+max_level = 2
 texture = ExtResource("34_y4qd6")
 skill = "Spectral II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -675,7 +675,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 [sub_resource type="Resource" id="Resource_1l1yw"]
 script = ExtResource("9_57l06")
 description = "Rematerializing creates an explosion (Prerequisite of Explosivity I or higher) and even less HP burn. Space Ghosts no longer haunt you. -Developer's note: \"HALO MENTIONED!!!\""
-max_level = 3
+max_level = 15
 texture = ExtResource("35_weu3f")
 skill = "Wraith"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -773,10 +773,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -263.65253
-offset_top = -93.546875
-offset_right = 263.65253
-offset_bottom = -7.546875
+offset_left = -258.4193
+offset_top = -35.779037
+offset_right = 268.88574
+offset_bottom = 50.220963
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_color = Color(0.97394484, 1, 0.9991717, 1)
@@ -794,10 +794,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -120.79935
-offset_top = 34.852142
-offset_right = 138.20065
-offset_bottom = 101.85216
+offset_left = -120.79933
+offset_top = 75.47015
+offset_right = 138.20068
+offset_bottom = 142.47017
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
@@ -2714,9 +2714,9 @@ anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = -287.02844
-offset_top = 26.054008
+offset_top = -165.40652
 offset_right = 232.17157
-offset_bottom = 115.054016
+offset_bottom = -76.40652
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(0.5, 0.5)
