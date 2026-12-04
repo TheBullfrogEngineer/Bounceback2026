@@ -79,7 +79,7 @@ var can_spectralIII = true
 var burn_amount = 0.0
 var kill_count = 0
 
-var quenched_speed = speed + 1000
+var quenched_speed = speed + 500
 var quenched_dash_speed = dash_speed + 1000
 var quenched_bounce_retention = bounce_speed_retention + 0.2
 var temp_speed = speed
@@ -95,7 +95,6 @@ var invincible = false
 @onready var bounce_sound: AudioStreamPlayer2D = $BounceSound
 const STUN_SOUNDS := [
 	preload("res://Assets/Audio/SFX/Player/sfx_player_damaged.wav"),
-	preload("res://Assets/Audio/SFX/Player/sfx_player_stunned.wav"),
 ]
 
 func random(percent):
@@ -123,8 +122,10 @@ var input = "a"
 func _physics_process(delta: float) -> void:
 	if Input.is_action_pressed("left"):
 		rotation -= 8 * delta
+		velocity = speed * dir
 	if Input.is_action_pressed("right"):
 		rotation += 8 * delta
+		velocity = speed * dir
 	dir = Vector2.UP.rotated(rotation)
 	if Levelmanager.Quenched and hp == max_hp:
 		speed = quenched_speed
@@ -149,17 +150,17 @@ func _physics_process(delta: float) -> void:
 		can_speedI = false
 		speed *= 1.25
 		temp_speed = speed
-		quenched_speed = speed + 1000
+		quenched_speed = speed + 500
 	if Levelmanager.SpeedII and can_speedII:
 		can_speedII = false
 		speed *= 1.25
 		temp_speed = speed
-		quenched_speed = speed + 1000
+		quenched_speed = speed + 500
 	if Levelmanager.SpeedIII and can_speedIII:
 		can_speedIII = false
 		speed *= 1.25
 		temp_speed = speed
-		quenched_speed = speed + 1000
+		quenched_speed = speed + 500
 	if Levelmanager.BulletI and can_bulletI: 
 		can_bulletI = false
 		dash_speed = 1250
@@ -167,12 +168,12 @@ func _physics_process(delta: float) -> void:
 		quenched_dash_speed = dash_speed + 1000
 	if Levelmanager.BulletII and can_bulletII: 
 		can_bulletII = false
-		dash_speed = 1500
+		dash_speed = 1700
 		temp_dash_speed = dash_speed
 		quenched_dash_speed = dash_speed + 1000
 	if Levelmanager.BulletIII and can_bulletIII: 
 		can_bulletIII = false
-		dash_speed = 2000
+		dash_speed = 2500
 		temp_dash_speed = dash_speed
 		quenched_dash_speed = dash_speed + 1000
 	if Levelmanager.EnduranceI and can_enduranceI:
@@ -180,10 +181,10 @@ func _physics_process(delta: float) -> void:
 		$dash_timer.wait_time += 1
 	if Levelmanager.EnduranceII and can_enduranceII:
 		can_enduranceII = false
-		$dash_timer.wait_time += 2
+		$dash_timer.wait_time += 1
 	if Levelmanager.EnduranceIII and can_enduranceIII:
 		can_enduranceIII = false
-		$dash_timer.wait_time += 3
+		$dash_timer.wait_time += 1
 	if Levelmanager.RetentionI and can_retentionI:
 		can_retentionI = false
 		bounce_speed_retention += 0.2
@@ -201,13 +202,13 @@ func _physics_process(delta: float) -> void:
 		quenched_bounce_retention = bounce_speed_retention + 0.2
 	if Levelmanager.BacklashI and can_backlashI:
 		can_backlashI = false
-		chance = 15.0
+		chance = 5.0
 	if Levelmanager.BacklashII and can_backlashII:
 		can_backlashII = false
-		chance = 30.0
+		chance = 10.0
 	if Levelmanager.BacklashIII and can_backlashIII:
 		can_backlashIII = false
-		chance = 50.0
+		chance = 15.0
 	if Levelmanager.ReboundI and can_reboundI:
 		can_reboundI = false
 		dash_cooldown -= 1
@@ -252,13 +253,13 @@ func _physics_process(delta: float) -> void:
 		can_juggernaut = false
 		max_hp = 350
 	if Levelmanager.IndominabilityI and can_indominabilityI:
-		$invincibility_timer.wait_time += 0.5
+		$invincibility_timer.wait_time += 0.25
 		can_indominabilityI = false
 	if Levelmanager.IndominabilityII and can_indominabilityII:
-		$invincibility_timer.wait_time += 0.5
+		$invincibility_timer.wait_time += 0.25
 		can_indominabilityII = false
 	if Levelmanager.IndominabilityIII and can_indominabilityIII:
-		$invincibility_timer.wait_time += 0.5
+		$invincibility_timer.wait_time += 0.25
 		can_indominabilityIII = false
 	if Levelmanager.DisciplinedRage:
 		$"HUD/Laser Cooldown".visible = true
@@ -276,10 +277,10 @@ func _physics_process(delta: float) -> void:
 		$"Laser Duration".wait_time += 2.5
 	if Levelmanager.PermanenceII and can_permanenceII:
 		can_permanenceII = false
-		$"Laser Duration".wait_time += 5
+		$"Laser Duration".wait_time += 2.5
 	if Levelmanager.PermanenceIII and can_permanenceIII:
 		can_permanenceIII = false
-		$"Laser Duration".wait_time += 5
+		$"Laser Duration".wait_time += 2.5
 	if Input.is_action_just_pressed("dash") and can_dash and can_move:
 		dashing = true
 		scythe.casting = true
@@ -324,13 +325,8 @@ func _physics_process(delta: float) -> void:
 	if can_move:
 		if Input.is_action_pressed("propel"):
 			velocity = speed * dir
-			if $"Laser Duration".time_left > 0 and can_cast:
-				laser.casting = true
-			else:
-				laser.casting = false
 		else:
 			velocity = velocity.move_toward(Vector2.ZERO, friction * delta)
-			laser.casting = false
 		if dashing:
 			velocity = dash_speed * dir
 			$Sprite2D.animation = "Dashing"
@@ -345,6 +341,7 @@ func _physics_process(delta: float) -> void:
 	if collision and can_bounce == true:
 		velocity = velocity.bounce(collision.get_normal()) * bounce_speed_retention
 		dash_direction = velocity.normalized()
+		rotation = dash_direction.angle()
 		$%Effects.play("Bounce")
 		_play_bounce()
 	@warning_ignore("unused_variable")
@@ -376,6 +373,7 @@ func _handle_wall_collisions() -> void:
 			if can_bounce:
 				velocity = velocity.bounce(normal) * bounce_speed_retention
 				dash_direction = velocity.normalized()
+				rotation = dash_direction.angle()
 				_play_bounce()
 			if dashing or exploding:
 				_kill_enemy(collider)
@@ -485,15 +483,15 @@ func _on_dash_cooldown_timeout() -> void:
 
 
 func _on_enemy_spawn_timer_timeout() -> void:
-	#if !Levelmanager.Wraith:
-		#if enemy_scene == null:
-			#return
-		#spawn_location.progress_ratio = randf()
-		#var enemy = enemy_scene.instantiate()
-		#enemy.global_position = spawn_location.global_position
-		#get_tree().current_scene.add_child(enemy)
-	#else:
-	pass
+	if !Levelmanager.Wraith:
+		if enemy_scene == null:
+			return
+		spawn_location.progress_ratio = randf()
+		var enemy = enemy_scene.instantiate()
+		enemy.global_position = spawn_location.global_position
+		get_tree().current_scene.add_child(enemy)
+	else:
+		pass
 
 func _on_invincibility_timer_timeout() -> void:
 	invincible = false
@@ -520,3 +518,4 @@ func _on_laser_cooldown_timeout() -> void:
 
 func _on_laser_duration_timeout() -> void:
 	can_cast = false
+	laser.casting = false

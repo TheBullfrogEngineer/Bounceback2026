@@ -113,8 +113,10 @@ shape = SubResource("CircleShape2D_4ayxd")
 [node name="Timer" type="Timer" parent="." unique_id=1885699632]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1507027854]
-position = Vector2(-31, -5)
+self_modulate = Color(0.8039216, 0.654902, 1, 0.5294118)
+position = Vector2(1.75, -2.245)
 rotation = 1.5707964
+scale = Vector2(0.47, 0.47)
 sprite_frames = SubResource("SpriteFrames_xng1g")
 frame_progress = 0.196989
 

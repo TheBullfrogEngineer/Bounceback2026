@@ -5,7 +5,6 @@ extends Node2D
 func _ready() -> void:
 	pyrax.play("default")
 
-
 func _process(delta: float) -> void:
 	$Waypoint/WaypointMarker.visible = Levelmanager.pyrax
 

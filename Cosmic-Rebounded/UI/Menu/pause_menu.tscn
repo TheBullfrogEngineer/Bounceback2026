@@ -13,24 +13,51 @@
 [ext_resource type="Texture2D" uid="uid://csw7l4j253qwn" path="res://Assets/Textures/ui/pause_menu/option2.png" id="8_57l06"]
 [ext_resource type="Script" uid="uid://4uf0x8nyt8at" path="res://Systems/Skill Tree/Mobility/MobilityData.gd" id="9_57l06"]
 [ext_resource type="Texture2D" uid="uid://dcvvpkx2n00aj" path="res://Assets/Textures/ui/pause_menu/option2_pressed.png" id="9_ohbit"]
-[ext_resource type="Texture2D" uid="uid://b0s0rnfpvp1kk" path="res://1hleft.png" id="10_57l06"]
 [ext_resource type="Texture2D" uid="uid://igdtgn16gtme" path="res://Assets/Textures/ui/pause_menu/option3.png" id="10_ge871"]
+[ext_resource type="Texture2D" uid="uid://ctfrcli3txb36" path="res://Assets/SkillTextures/Thrust.png" id="10_ttvof"]
+[ext_resource type="Texture2D" uid="uid://d1qx3s5bqp0f" path="res://Assets/SkillTextures/Bounce.png" id="11_lvbpu"]
 [ext_resource type="Texture2D" uid="uid://c08rup67fkr1u" path="res://Assets/Textures/ui/pause_menu/option3_pressed.png" id="11_ttvof"]
+[ext_resource type="Texture2D" uid="uid://cq876eiqmgcc" path="res://Assets/SkillTextures/Retention.png" id="12_o8s0j"]
+[ext_resource type="Texture2D" uid="uid://ifrpham6ji6s" path="res://Assets/SkillTextures/Speed.png" id="13_15buc"]
 [ext_resource type="AudioStream" uid="uid://bkiont7kj2mcr" path="res://Assets/Audio/SFX/UI/sfx_ui_back.wav" id="13_cxav0"]
+[ext_resource type="Texture2D" uid="uid://cc1i1ny5otupy" path="res://Assets/SkillTextures/Dash.png" id="14_15buc"]
 [ext_resource type="AudioStream" uid="uid://73d12qfx1da0" path="res://Assets/Audio/SFX/UI/sfx_ui_error.wav" id="14_lvbpu"]
+[ext_resource type="Texture2D" uid="uid://d36ct030qcist" path="res://Assets/SkillTextures/Backlash.png" id="15_t5nmq"]
+[ext_resource type="Texture2D" uid="uid://c2jcug2huop0o" path="res://Assets/SkillTextures/Bullet.png" id="16_h4wyb"]
 [ext_resource type="AudioStream" uid="uid://cagufy8u2lqb1" path="res://Assets/Audio/SFX/MENU_HOVER.wav" id="17_14ist"]
+[ext_resource type="Texture2D" uid="uid://cfc1m5wjmg13m" path="res://Assets/SkillTextures/Endurance.png" id="17_fqido"]
+[ext_resource type="Texture2D" uid="uid://dgdvckly8a01s" path="res://Assets/SkillTextures/Rebound.png" id="18_2211g"]
+[ext_resource type="Texture2D" uid="uid://um60o81alaib" path="res://Assets/SkillTextures/BounceBack.png" id="19_218y1"]
 [ext_resource type="AudioStream" uid="uid://dpb0pvfnewmll" path="res://Assets/Audio/SFX/UI SELECT.wav" id="20_57l06"]
+[ext_resource type="Texture2D" uid="uid://nn37yqwi1hyh" path="res://Assets/SkillTextures/Longevity.png" id="20_m5rm5"]
+[ext_resource type="Texture2D" uid="uid://drhsx6w63mcio" path="res://Assets/SkillTextures/Juggernaut.png" id="21_qlxfy"]
+[ext_resource type="Texture2D" uid="uid://dd73mblwirj42" path="res://Assets/SkillTextures/Indominability.png" id="22_672v4"]
+[ext_resource type="Texture2D" uid="uid://choldlrq3hh7i" path="res://Assets/SkillTextures/Aquisition.png" id="23_uk21o"]
+[ext_resource type="Texture2D" uid="uid://dxv8be67hgji3" path="res://Assets/SkillTextures/Reaper.png" id="24_1s421"]
+[ext_resource type="Texture2D" uid="uid://cdf7p18devv4b" path="res://Assets/SkillTextures/Succession.png" id="25_vvuwt"]
+[ext_resource type="Texture2D" uid="uid://dq0rctm8djie3" path="res://Assets/Textures/ui/hud/Laser.png" id="26_2211g"]
+[ext_resource type="Texture2D" uid="uid://bc7vtn2f4tqry" path="res://Assets/Textures/ui/hud/Explosion.png" id="27_218y1"]
+[ext_resource type="Texture2D" uid="uid://ltm11ryvbeop" path="res://Assets/SkillTextures/domain.png" id="27_qlxfy"]
+[ext_resource type="Texture2D" uid="uid://1e8sw65iwsih" path="res://Assets/SkillTextures/tme.png" id="28_h4wyb"]
+[ext_resource type="Texture2D" uid="uid://cxiipe0lxem0k" path="res://Assets/SkillTextures/permanence.png" id="29_uk21o"]
+[ext_resource type="Texture2D" uid="uid://dkv2dwgowneaw" path="res://Assets/SkillTextures/Leech.png" id="31_h4wyb"]
+[ext_resource type="Texture2D" uid="uid://c02npxtdqvggg" path="res://Assets/SkillTextures/quenched.png" id="32_pileu"]
+[ext_resource type="Texture2D" uid="uid://b27c6mpjlm3gt" path="res://Assets/SkillTextures/Sycthing.png" id="33_v13l5"]
+[ext_resource type="Texture2D" uid="uid://1atbbldpdhyd" path="res://Assets/SkillTextures/spectral.png" id="34_y4qd6"]
+[ext_resource type="Texture2D" uid="uid://dey7u0ewxsjla" path="res://Assets/SkillTextures/Wraith.png" id="35_weu3f"]
+[ext_resource type="Texture2D" uid="uid://cgbnsac4erfrs" path="res://Assets/Textures/ui/pause_menu/HoveredBar.png" id="36_pileu"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4hy44"]
-bg_color = Color(0.654902, 0.654902, 0.654902, 1)
+bg_color = Color(0.654902, 0.654902, 0.654902, 0.36862746)
 border_width_left = 4
 border_width_top = 4
 border_width_right = 4
 border_width_bottom = 4
 border_color = Color(0.4392157, 0.4392157, 0.4392157, 1)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nrnbx"]
-bg_color = Color(0.40832943, 0.4083295, 0.40832937, 1)
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ge871"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ttvof"]
 
 [sub_resource type="StyleBoxLine" id="StyleBoxLine_avu7c"]
 thickness = 8
@@ -45,8 +72,23 @@ thickness = 8
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_kdi6k"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rddtw"]
+bg_color = Color(0, 1, 0, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_blend = true
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+shadow_color = Color(0, 1, 0, 1)
+shadow_size = 7
+anti_aliasing_size = 10.0
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ggs6p"]
-bg_color = Color(0.5399992, 0.5333818, 1, 1)
+bg_color = Color(1, 0.011764706, 0, 1)
 border_width_left = 2
 border_width_top = 2
 border_width_right = 2
@@ -57,7 +99,71 @@ corner_radius_top_left = 20
 corner_radius_top_right = 20
 corner_radius_bottom_right = 20
 corner_radius_bottom_left = 20
-shadow_color = Color(0, 0, 0.5411765, 0.6)
+shadow_color = Color(1, 0, 0, 0.6)
+shadow_size = 7
+anti_aliasing_size = 10.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ge871"]
+bg_color = Color(0, 0, 1, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 1)
+border_blend = true
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+shadow_color = Color(0, 0, 0.9372549, 0.6)
+shadow_size = 7
+anti_aliasing_size = 10.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ttvof"]
+bg_color = Color(1, 1, 0, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 1)
+border_blend = true
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+shadow_color = Color(1, 0.7921569, 0.07058824, 0.6)
+shadow_size = 7
+anti_aliasing_size = 10.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_t738f"]
+bg_color = Color(0.8901961, 0.33333334, 0.09411765, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 1)
+border_blend = true
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+shadow_color = Color(0.78431374, 0.29803923, 0.07058824, 0.6)
+shadow_size = 7
+anti_aliasing_size = 10.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cxav0"]
+bg_color = Color(0.70980394, 0, 0.78039217, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 1)
+border_blend = true
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+shadow_color = Color(0.6901961, 0, 1, 0.6)
 shadow_size = 7
 anti_aliasing_size = 10.0
 
@@ -65,6 +171,7 @@ anti_aliasing_size = 10.0
 script = ExtResource("9_57l06")
 description = "Unlock Thrust: \"Hold W to move in the direction of your cursor\"                                            -Developer's Note: \"How does a comet generate thrust?\""
 max_level = 1
+texture = ExtResource("10_ttvof")
 start_level = 1
 skill = "Thrust"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
@@ -73,7 +180,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "Unlock Bounce: \"Colliding head-on with a surface will cause you to bounce back off of it. This does not apply to space ghosts.\"   -Developer's Note: \"Is this enough for the Game Jam theme? No?\""
 max_level = 1
-texture = ExtResource("10_57l06")
+texture = ExtResource("11_lvbpu")
 skill = "Bounce"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -81,7 +188,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "+33% Bounce Energy Output"
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("12_o8s0j")
 skill = "Retention I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -89,7 +196,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "+66% Bounce Energy Output"
 max_level = 6
-texture = ExtResource("10_57l06")
+texture = ExtResource("12_o8s0j")
 skill = "Retention II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -97,7 +204,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "+100% Bounce Energy Output "
 max_level = 10
-texture = ExtResource("10_57l06")
+texture = ExtResource("12_o8s0j")
 skill = "Retention III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -105,7 +212,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "+5% Thrust Speed"
 max_level = 1
-texture = ExtResource("10_57l06")
+texture = ExtResource("13_15buc")
 skill = "Speed I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -113,7 +220,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "+10% Thrust Speed"
 max_level = 2
-texture = ExtResource("10_57l06")
+texture = ExtResource("13_15buc")
 skill = "Speed II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -121,7 +228,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "+15% Thrust Speed   -Developer's Note: \"Gotta go fast\""
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("13_15buc")
 skill = "Speed III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -129,7 +236,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "Unlock Dash: \"Use LMB to dash into and kill any and all enemies.\""
 max_level = 1
-texture = ExtResource("10_57l06")
+texture = ExtResource("14_15buc")
 skill = "Dash"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -137,6 +244,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "Chance for damage bounce back onto the enemy that dealt said damage   -Developer's Note: \"Reminds me of a certain enchantment from a certain block game.\""
 max_level = 1
+texture = ExtResource("15_t5nmq")
 skill = "Backlash I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -144,6 +252,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "Greater chance for damage bounce back onto the enemy that dealt said damage"
 max_level = 1
+texture = ExtResource("15_t5nmq")
 skill = "Backlash II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -151,6 +260,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "Even greater chance for damage bounce back onto the enemy that dealt said damage"
 max_level = 1
+texture = ExtResource("15_t5nmq")
 skill = "Backlash III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -158,7 +268,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "+15% Dash Speed"
 max_level = 1
-texture = ExtResource("10_57l06")
+texture = ExtResource("16_h4wyb")
 skill = "Bullet I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -166,7 +276,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "+15% Dash Speed"
 max_level = 1
-texture = ExtResource("10_57l06")
+texture = ExtResource("16_h4wyb")
 skill = "Bullet II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -174,7 +284,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "+15% Dash Speed   -Developer's note: \"The fastest comet alive!\""
 max_level = 1
-texture = ExtResource("10_57l06")
+texture = ExtResource("16_h4wyb")
 skill = "Bullet III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -182,7 +292,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "+2 Seconds Dash Duration"
 max_level = 2
-texture = ExtResource("10_57l06")
+texture = ExtResource("17_fqido")
 skill = "Endurance I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -190,7 +300,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "+2 Seconds Dash Duration"
 max_level = 2
-texture = ExtResource("10_57l06")
+texture = ExtResource("17_fqido")
 skill = "Endurance II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -198,7 +308,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "+2 Seconds Dash Duration"
 max_level = 2
-texture = ExtResource("10_57l06")
+texture = ExtResource("17_fqido")
 skill = "Endurance III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -206,6 +316,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "-0.125 Seconds of dash cooldown"
 max_level = 1
+texture = ExtResource("18_2211g")
 skill = "Rebound I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -213,6 +324,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "-0.125 Seconds of dash cooldown"
 max_level = 1
+texture = ExtResource("18_2211g")
 skill = "Rebound II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -220,6 +332,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "-0.125 Seconds of dash cooldown   -Developer's note: \"Huss, Huss, Huss!\""
 max_level = 1
+texture = ExtResource("18_2211g")
 skill = "Rebound III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -227,6 +340,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "Bounce back from death one time   -Developer's note: \"A bit on the nose, don't you think?\""
 max_level = 1
+texture = ExtResource("19_218y1")
 skill = "Bounce Back I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -234,6 +348,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "Bounce back from death two times"
 max_level = 2
+texture = ExtResource("19_218y1")
 skill = "Bounce Back II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -241,6 +356,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "Bounce back from death three times   -Developer's note: \"You are an amazing guy, Natsuki Subaru.\""
 max_level = 3
+texture = ExtResource("19_218y1")
 skill = "Bounce Back III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -248,6 +364,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "+15% max health"
 max_level = 1
+texture = ExtResource("20_m5rm5")
 skill = "Longevity I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -255,6 +372,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "+15% max health"
 max_level = 1
+texture = ExtResource("20_m5rm5")
 skill = "Longevity 2"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -262,6 +380,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "+15% max health"
 max_level = 3
+texture = ExtResource("20_m5rm5")
 skill = "Longevity III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -269,6 +388,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "+15% max health   -Developer's note: \"Not to be confused with Call of Duty. Haha, he said 'doodie'!\""
 max_level = 4
+texture = ExtResource("21_qlxfy")
 skill = "Juggernaut"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -276,6 +396,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "+0.25 seconds of invinvibility after being hit   -Developer's note: \"Show those gusy the indominatible human spirit!\""
 max_level = 1
+texture = ExtResource("22_672v4")
 skill = "Indominability I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -283,21 +404,23 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "+0.25 seconds of invincibility after being hit"
 max_level = 1
-skill = "Indominability I"
+texture = ExtResource("22_672v4")
+skill = "Indominability II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
 [sub_resource type="Resource" id="Resource_weu3f"]
 script = ExtResource("9_57l06")
 description = "+0.25 seconds of invincibility after being hit"
 max_level = 1
-skill = "Indominability I"
+texture = ExtResource("22_672v4")
+skill = "Indominability III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
 [sub_resource type="Resource" id="Resource_e4kq7"]
 script = ExtResource("9_57l06")
 description = "More skill points per level up"
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("23_uk21o")
 skill = "Aquisition I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -305,7 +428,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "More skill points per level up"
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("23_uk21o")
 skill = "Aquisition II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -313,7 +436,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "More skill points per level up"
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("23_uk21o")
 skill = "Aquisition III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -321,7 +444,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "More xp per enemy killed"
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("24_1s421")
 skill = "Reaper I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -329,7 +452,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "More xp per enemy killed"
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("24_1s421")
 skill = "Reaper II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -337,7 +460,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "More xp per enemy killed"
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("24_1s421")
 skill = "Reaper III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -345,7 +468,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "+50 Exp when combo score reaches 100"
 max_level = 4
-texture = ExtResource("10_57l06")
+texture = ExtResource("25_vvuwt")
 skill = "Succession I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -353,7 +476,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "+50 Exp when combo score reaches 50"
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("25_vvuwt")
 skill = "Succession II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -361,15 +484,15 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "+50 Exp when combo score reaches 25"
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("25_vvuwt")
 skill = "Succession III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
 [sub_resource type="Resource" id="Resource_2agly"]
 script = ExtResource("9_57l06")
-description = "Focus your hatred into a destructive beam! Use 'Q' while thrusting to activate.   -Developer's note: \"IMMA FIRIN' MAH LAZOR!\""
+description = "Focus your hatred into a destructive beam! Use 'Q' to activate.   -Developer's note: \"IMMA FIRIN' MAH LAZOR!\""
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("26_2211g")
 skill = "Disciplined Rage"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -377,7 +500,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "Expands the spread of the beam"
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("27_qlxfy")
 skill = "Domain I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -385,7 +508,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "Expands the spread of the beam"
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("27_qlxfy")
 skill = "Domain II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -393,7 +516,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "Expands the spread of the beam"
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("27_qlxfy")
 skill = "Domain III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -401,7 +524,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "Decreased cooldown time"
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("28_h4wyb")
 skill = "Overhaul I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -409,7 +532,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "Decreased cooldown time"
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("28_h4wyb")
 skill = "Overhaul II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -417,7 +540,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "Decreased cooldown time"
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("28_h4wyb")
 skill = "Overhaul III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -425,7 +548,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "Beam lasts longer"
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("29_uk21o")
 skill = "Permanence I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -433,7 +556,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "Beam lasts longer"
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("29_uk21o")
 skill = "Permanence II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -441,7 +564,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "Beam lasts longer"
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("29_uk21o")
 skill = "Permanence III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -449,7 +572,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "Use E to explode"
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("27_218y1")
 skill = "Explosivity I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -457,7 +580,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "Larger explosion radius"
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("27_218y1")
 skill = "Explosivity II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -465,7 +588,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "Even larger explosion radius and reduced cooldown  -Developer's note: \"Great Explosion God Dynamight!\""
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("27_218y1")
 skill = "Explosivity III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -473,7 +596,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "Siphon enemy health on kill"
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("31_h4wyb")
 skill = "Leech I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -481,7 +604,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "More health siphoned"
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("31_h4wyb")
 skill = "Leech II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -489,7 +612,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "Even more health siphoned"
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("31_h4wyb")
 skill = "Leech III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -497,7 +620,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "Maintaining max hp provides a physicality buff   -Developer's note: \"Vahh, I vant to suck your vlood!\""
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("32_pileu")
 skill = "Quenched"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -505,7 +628,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "Dashing attack has a wider spread"
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("33_v13l5")
 skill = "Scything I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -513,7 +636,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "Dashing attack has an even wider spread"
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("33_v13l5")
 skill = "Scything II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -521,7 +644,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "Dashing attack has an even wider spread"
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("33_v13l5")
 skill = "Scything III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -529,7 +652,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "Hold 'SPACE' to burn hp and turn ghostly    -Developer's note: \"They say his parent built a very strange machine... -D Fenton\""
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("34_y4qd6")
 skill = "Spectral I"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -537,7 +660,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "Less HP Burn"
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("34_y4qd6")
 skill = "Spectral II"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -545,7 +668,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "Even less HP burn"
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("34_y4qd6")
 skill = "Spectral III"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -553,7 +676,7 @@ metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 script = ExtResource("9_57l06")
 description = "Rematerializing creates an explosion (Prerequisite of Explosivity I or higher) and even less HP burn. Space Ghosts no longer haunt you. -Developer's note: \"HALO MENTIONED!!!\""
 max_level = 3
-texture = ExtResource("10_57l06")
+texture = ExtResource("35_weu3f")
 skill = "Wraith"
 metadata/_custom_type_script = "uid://4uf0x8nyt8at"
 
@@ -614,6 +737,7 @@ offset_bottom = 116.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_color = Color(0.5931336, 0.59313357, 0.59313357, 1)
+theme_override_fonts/font = ExtResource("7_qv7eq")
 theme_override_font_sizes/font_size = 50
 text = "Menu"
 
@@ -627,7 +751,6 @@ offset_bottom = 347.0
 
 [node name="PlayPanel" type="Panel" parent="Menu/Panels" unique_id=449300224]
 unique_name_in_owner = true
-visible = false
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.5
@@ -650,13 +773,17 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -120.79933
-offset_top = -71.37833
-offset_right = 138.20068
-offset_bottom = -19.378326
+offset_left = -263.65253
+offset_top = -93.546875
+offset_right = 263.65253
+offset_bottom = -7.546875
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_styles/normal = SubResource("StyleBoxFlat_nrnbx")
+theme_override_colors/font_color = Color(0.97394484, 1, 0.9991717, 1)
+theme_override_constants/outline_size = 19
+theme_override_fonts/font = ExtResource("7_qv7eq")
+theme_override_font_sizes/font_size = 90
+theme_override_styles/normal = SubResource("StyleBoxEmpty_ge871")
 text = "Resume"
 
 [node name="ExitButton" type="Button" parent="Menu/Panels/PlayPanel" unique_id=1457550766]
@@ -667,13 +794,19 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -120.79933
-offset_top = 11.662964
-offset_right = 138.20068
-offset_bottom = 63.662964
+offset_left = -120.79935
+offset_top = 34.852142
+offset_right = 138.20065
+offset_bottom = 101.85216
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_styles/normal = SubResource("StyleBoxFlat_nrnbx")
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0.9019608, 0.09019608, 0, 1)
+theme_override_constants/outline_size = 21
+theme_override_fonts/font = ExtResource("7_qv7eq")
+theme_override_font_sizes/font_size = 69
+theme_override_styles/normal = SubResource("StyleBoxEmpty_ttvof")
 text = "Exit"
 
 [node name="VolumePanel" type="Panel" parent="Menu/Panels" unique_id=678919820]
@@ -840,7 +973,7 @@ offset_right = 200.0
 offset_bottom = 150.0
 pivot_offset = Vector2(100, 150)
 focus_mode = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_ggs6p")
+theme_override_styles/panel = SubResource("StyleBoxFlat_rddtw")
 
 [node name="Label" type="Label" parent="Menu/Panels/SkilltreesPanel/CarouselContainer/Panel Select/Mobility" unique_id=1675221459]
 layout_mode = 1
@@ -938,7 +1071,7 @@ offset_bottom = 150.0
 scale = Vector2(0.5, 0.5)
 pivot_offset = Vector2(100, 150)
 mouse_filter = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_ggs6p")
+theme_override_styles/panel = SubResource("StyleBoxFlat_ge871")
 
 [node name="Label" type="Label" parent="Menu/Panels/SkilltreesPanel/CarouselContainer/Panel Select/Defense" unique_id=103671172]
 layout_mode = 1
@@ -987,7 +1120,7 @@ offset_bottom = 150.0
 scale = Vector2(0.25, 0.25)
 pivot_offset = Vector2(100, 150)
 mouse_filter = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_ggs6p")
+theme_override_styles/panel = SubResource("StyleBoxFlat_ttvof")
 
 [node name="Apprentice Label" type="Label" parent="Menu/Panels/SkilltreesPanel/CarouselContainer/Panel Select/Scholar" unique_id=1262066562]
 layout_mode = 1
@@ -1056,7 +1189,7 @@ offset_bottom = 150.0
 scale = Vector2(0.1, 0.1)
 pivot_offset = Vector2(100, 150)
 mouse_filter = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_ggs6p")
+theme_override_styles/panel = SubResource("StyleBoxFlat_t738f")
 
 [node name="Arsonist Label" type="Label" parent="Menu/Panels/SkilltreesPanel/CarouselContainer/Panel Select/Arsonist" unique_id=571360724]
 layout_mode = 1
@@ -1125,7 +1258,7 @@ offset_bottom = 150.0
 scale = Vector2(0.1, 0.1)
 pivot_offset = Vector2(100, 150)
 mouse_filter = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_ggs6p")
+theme_override_styles/panel = SubResource("StyleBoxFlat_cxav0")
 
 [node name="Apothecary Label" type="Label" parent="Menu/Panels/SkilltreesPanel/CarouselContainer/Panel Select/Apothecary" unique_id=2064084411]
 layout_mode = 1
@@ -1186,19 +1319,19 @@ horizontal_alignment = 1
 [node name="Left" type="Button" parent="Menu/Panels/SkilltreesPanel" unique_id=1672922587]
 unique_name_in_owner = true
 layout_mode = 0
-offset_left = -218.48549
-offset_top = 415.2064
-offset_right = -174.48549
-offset_bottom = 446.2064
+offset_left = -308.32184
+offset_top = 358.34122
+offset_right = -264.32184
+offset_bottom = 389.34122
 text = "Prev"
 
 [node name="Right" type="Button" parent="Menu/Panels/SkilltreesPanel" unique_id=155650935]
 unique_name_in_owner = true
 layout_mode = 0
-offset_left = 702.5552
-offset_top = 417.01166
-offset_right = 758.5552
-offset_bottom = 448.01166
+offset_left = 817.68524
+offset_top = 353.82806
+offset_right = 873.68524
+offset_bottom = 384.82806
 text = "Next"
 
 [node name="MobilityTree" type="Panel" parent="Menu/Panels" unique_id=426790198]
@@ -1303,14 +1436,16 @@ description = NodePath("../../../Description")
 title = NodePath("../../../Title")
 
 [node name="Line2D2" type="Line2D" parent="Menu/Panels/MobilityTree" unique_id=1677445659]
-position = Vector2(0, 93.87275)
+position = Vector2(0, 97.48326)
 points = PackedVector2Array(41.429398, 74.01504, 41.429398, 173.30353)
+width = 5.0
 default_color = Color(0, 1, 0, 1)
 
 [node name="Line2D3" type="Line2D" parent="Menu/Panels/MobilityTree" unique_id=2090816447]
 position = Vector2(216.74109, 132.68553)
 rotation = 1.5707964
 points = PackedVector2Array(41.429398, 113.92639, 41.429398, 173.30353)
+width = 5.0
 default_color = Color(0, 1, 0, 1)
 
 [node name="Description" type="Label" parent="Menu/Panels/MobilityTree" unique_id=1854718350]
@@ -1632,9 +1767,9 @@ layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
-offset_left = -394.66937
+offset_left = -446.12903
 offset_top = 8.12359
-offset_right = -51.669373
+offset_right = -31.129028
 offset_bottom = 46.12359
 grow_horizontal = 0
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
@@ -1645,7 +1780,7 @@ theme_override_constants/outline_size = 3
 theme_override_constants/shadow_outline_size = 8
 theme_override_fonts/font = ExtResource("7_qv7eq")
 theme_override_font_sizes/font_size = 40
-text = "Retention III:"
+text = "Bounce Back III"
 horizontal_alignment = 1
 autowrap_mode = 3
 
@@ -2253,6 +2388,7 @@ title = NodePath("../../../Title4")
 
 [node name="Apothecary\'s Tree" type="Panel" parent="Menu/Panels" unique_id=2137120849]
 unique_name_in_owner = true
+visible = false
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.5
@@ -2493,21 +2629,40 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -470.6277
-offset_top = -176.27313
-offset_right = -385.64923
-offset_bottom = -115.10153
+offset_left = -331.84842
+offset_top = -345.48285
+offset_right = 225.15158
+offset_bottom = -256.48285
 grow_horizontal = 2
 grow_vertical = 2
-scale = Vector2(1.1692321, 1.1504468)
-toggle_mode = true
+scale = Vector2(0.5, 0.5)
 button_group = SubResource("ButtonGroup_15buc")
-texture_normal = ExtResource("6_6q4ei")
-texture_pressed = ExtResource("7_14ist")
+texture_normal = ExtResource("36_pileu")
 stretch_mode = 4
+
+[node name="Label" type="Label" parent="Menu/MainButtons/PlayButton" unique_id=1358415389]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -276.34
+offset_top = -725.47833
+offset_right = -130.34
+offset_bottom = -683.47833
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 1, 1, 1)
+theme_override_fonts/font = ExtResource("7_qv7eq")
+theme_override_font_sizes/font_size = 43
+text = "Play"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="VolumeButton" type="TextureButton" parent="Menu/MainButtons" unique_id=1437962803]
 unique_name_in_owner = true
+visible = false
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -2529,6 +2684,7 @@ stretch_mode = 4
 
 [node name="SettingsButton" type="TextureButton" parent="Menu/MainButtons" unique_id=862944627]
 unique_name_in_owner = true
+visible = false
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -2550,27 +2706,48 @@ stretch_mode = 4
 
 [node name="Skilltrees" type="TextureButton" parent="Menu/MainButtons" unique_id=1676949222]
 unique_name_in_owner = true
+self_modulate = Color(1, 1, 1, 0.5882353)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.44500002
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -287.02844
+offset_top = 26.054008
+offset_right = 232.17157
+offset_bottom = 115.054016
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.5, 0.5)
+toggle_mode = true
+button_group = SubResource("ButtonGroup_4fscj")
+texture_normal = ExtResource("36_pileu")
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="Menu/MainButtons/Skilltrees" unique_id=1427785467]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -495.46753
-offset_top = -78.47308
-offset_right = -401.9901
-offset_bottom = -5.9450836
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
 grow_horizontal = 2
 grow_vertical = 2
-scale = Vector2(1.3286563, 1.2556956)
-toggle_mode = true
-button_group = SubResource("ButtonGroup_4fscj")
-texture_normal = ExtResource("10_ge871")
-texture_pressed = ExtResource("11_ttvof")
-stretch_mode = 4
+theme_override_colors/font_color = Color(0, 1, 1, 1)
+theme_override_fonts/font = ExtResource("7_qv7eq")
+theme_override_font_sizes/font_size = 43
+text = "Skill Trees"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="BackButton" type="TextureButton" parent="Menu/MainButtons" unique_id=1411992781]
 unique_name_in_owner = true
+self_modulate = Color(0.14117648, 0.6117647, 1, 0.5882353)
 layout_mode = 1
 offset_left = -475.447
 offset_top = -211.30501
@@ -2586,6 +2763,7 @@ flip_h = true
 
 [node name="BackButton2" type="TextureButton" parent="Menu/MainButtons" unique_id=907977114]
 unique_name_in_owner = true
+self_modulate = Color(1, 0.11764706, 0.08627451, 0.5882353)
 layout_mode = 1
 offset_left = -475.447
 offset_top = -211.30501
@@ -2657,7 +2835,7 @@ bus = &"SFX"
 [connection signal="pressed" from="Menu/Panels/SkilltreesPanel/Right" to="Menu" method="_on_right_pressed"]
 [connection signal="mouse_entered" from="Menu/MainButtons/PlayButton" to="Menu" method="_on_play_button_mouse_entered"]
 [connection signal="mouse_exited" from="Menu/MainButtons/PlayButton" to="Menu" method="_on_play_button_mouse_exited"]
-[connection signal="toggled" from="Menu/MainButtons/PlayButton" to="Menu" method="_on_play_button_toggled"]
+[connection signal="pressed" from="Menu/MainButtons/PlayButton" to="Menu" method="_on_play_button_pressed"]
 [connection signal="mouse_entered" from="Menu/MainButtons/VolumeButton" to="Menu" method="_on_volume_button_mouse_entered"]
 [connection signal="mouse_exited" from="Menu/MainButtons/VolumeButton" to="Menu" method="_on_volume_button_mouse_exited"]
 [connection signal="toggled" from="Menu/MainButtons/VolumeButton" to="Menu" method="_on_volume_button_toggled"]
@@ -2666,6 +2844,10 @@ bus = &"SFX"
 [connection signal="toggled" from="Menu/MainButtons/SettingsButton" to="Menu" method="_on_settings_button_toggled"]
 [connection signal="mouse_entered" from="Menu/MainButtons/Skilltrees" to="Menu" method="_on_skilltrees_mouse_entered"]
 [connection signal="mouse_exited" from="Menu/MainButtons/Skilltrees" to="Menu" method="_on_skilltrees_mouse_exited"]
-[connection signal="toggled" from="Menu/MainButtons/Skilltrees" to="Menu" method="_on_skilltrees_toggled"]
+[connection signal="pressed" from="Menu/MainButtons/Skilltrees" to="Menu" method="_on_skilltrees_pressed"]
+[connection signal="mouse_entered" from="Menu/MainButtons/BackButton" to="Menu" method="_on_back_button_mouse_entered"]
+[connection signal="mouse_exited" from="Menu/MainButtons/BackButton" to="Menu" method="_on_back_button_mouse_exited"]
 [connection signal="toggled" from="Menu/MainButtons/BackButton" to="Menu" method="_on_back_button_toggled"]
+[connection signal="mouse_entered" from="Menu/MainButtons/BackButton2" to="Menu" method="_on_back_button_2_mouse_entered"]
+[connection signal="mouse_exited" from="Menu/MainButtons/BackButton2" to="Menu" method="_on_back_button_2_mouse_exited"]
 [connection signal="toggled" from="Menu/MainButtons/BackButton2" to="Menu" method="_on_back_button_2_toggled"]

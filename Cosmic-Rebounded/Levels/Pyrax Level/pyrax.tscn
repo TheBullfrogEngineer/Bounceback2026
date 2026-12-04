@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://c1rt6juiaojgj"]
 
 [ext_resource type="Shader" uid="uid://bcbheywy8fm8p" path="res://Levels/Lobby/lobby.gdshader" id="1_8x16s"]
+[ext_resource type="Script" uid="uid://mh2k3l3aiflm" path="res://Levels/Pyrax Level/pyrax_l.gd" id="1_tqanj"]
 [ext_resource type="PackedScene" uid="uid://bt7kmlnmcmsii" path="res://Entities/Boss/boss.tscn" id="2_a4g3s"]
 [ext_resource type="PackedScene" uid="uid://crsb0mydj8ph6" path="res://Entities/Boss/boss_missile.tscn" id="3_f3tfs"]
 [ext_resource type="AudioStream" uid="uid://cgkdvqcb1on45" path="res://Assets/Audio/BGM/audiomass-output-2_XS8PiyWq.mp3" id="4_mkvvm"]
@@ -9,6 +10,8 @@
 [ext_resource type="Script" uid="uid://opjxvpnarp6u" path="res://Levels/Pyrax Level/time_left.gd" id="7_5vdgb"]
 [ext_resource type="PackedScene" uid="uid://clu42du2dffit" path="res://Entities/Player/triangle.tscn" id="8_8x16s"]
 [ext_resource type="FontFile" uid="uid://cvnffk7tyys7h" path="res://Assets/Textures/ui/fonts/space_age/space age.ttf" id="8_a4g3s"]
+[ext_resource type="AudioStream" uid="uid://dw7qto27us8id" path="res://Assets/Audio/BGM/Boss/BossIntro.wav" id="11_tqanj"]
+[ext_resource type="AudioStream" uid="uid://ctnacfou3ir70" path="res://Assets/Audio/BGM/Boss/BossLoop.wav" id="12_cudl1"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_tkwc8"]
 shader = ExtResource("1_8x16s")
@@ -24,6 +27,7 @@ outlines = Array[PackedVector2Array]([PackedVector2Array(-51.5, -639, -1079, -51
 source_geometry_mode = 1
 
 [node name="Pyrax" type="Node2D" unique_id=262270423]
+script = ExtResource("1_tqanj")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=1000244427]
 material = SubResource("ShaderMaterial_tkwc8")
@@ -159,9 +163,47 @@ theme_override_constants/outline_size = 4
 theme_override_constants/shadow_outline_size = 4
 theme_override_fonts/font = ExtResource("8_a4g3s")
 theme_override_font_sizes/font_size = 36
-text = "Survive: 30seconds"
+text = "Survive: 30 seconds"
 horizontal_alignment = 1
+
+[node name="Label3" type="Label" parent="camera/Time Left/CanvasLayer" unique_id=1937602517]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -566.0
+offset_top = -547.0
+offset_right = -248.0
+offset_bottom = -402.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1.0580634, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 4
+theme_override_constants/shadow_outline_size = 4
+theme_override_fonts/font = ExtResource("8_a4g3s")
+theme_override_font_sizes/font_size = 17
+text = "Mission Objective: Pyrax, the living planet has given you one challenge. SURVIVE.
+
+Reward:
+Arsonist Skill Tree"
+autowrap_mode = 3
 
 [node name="Triangle" parent="." unique_id=669404060 node_paths=PackedStringArray("camera") instance=ExtResource("8_8x16s")]
 position = Vector2(-3, -642)
 camera = NodePath("../camera")
+
+[node name="Intro" type="AudioStreamPlayer" parent="." unique_id=1531088675]
+stream = ExtResource("11_tqanj")
+volume_db = -10.0
+autoplay = true
+
+[node name="Loop" type="AudioStreamPlayer" parent="." unique_id=1185679914]
+stream = ExtResource("12_cudl1")
+volume_db = -10.0
+
+[connection signal="finished" from="Intro" to="." method="_on_intro_finished"]

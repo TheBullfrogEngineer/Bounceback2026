@@ -1,13 +1,126 @@
 [gd_scene format=3 uid="uid://cqpg1etn4j8ji"]
 
 [ext_resource type="Script" uid="uid://cp4dp7oa5kyt3" path="res://Entities/Toxaris Enemies/toxaris_enemy.gd" id="1_i3lo3"]
-[ext_resource type="Texture2D" uid="uid://d33cj0py1rk53" path="res://Assets/Textures/enemies/tutorial_enemy.png" id="2_8ibkv"]
+[ext_resource type="Texture2D" uid="uid://joa4at3r0vci" path="res://Assets/Textures/enemies/Enemy.png" id="2_i3lo3"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_4gyqm"]
 radius = 194.65
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_4ayxd"]
 radius = 25.16
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wmpe1"]
+atlas = ExtResource("2_i3lo3")
+region = Rect2(0, 0, 313, 313)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8etfd"]
+atlas = ExtResource("2_i3lo3")
+region = Rect2(313, 0, 313, 313)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e3kt6"]
+atlas = ExtResource("2_i3lo3")
+region = Rect2(626, 0, 313, 313)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c212q"]
+atlas = ExtResource("2_i3lo3")
+region = Rect2(939, 0, 313, 313)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_olqk0"]
+atlas = ExtResource("2_i3lo3")
+region = Rect2(0, 313, 313, 313)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i7d8c"]
+atlas = ExtResource("2_i3lo3")
+region = Rect2(313, 313, 313, 313)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k18js"]
+atlas = ExtResource("2_i3lo3")
+region = Rect2(626, 313, 313, 313)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2a3c0"]
+atlas = ExtResource("2_i3lo3")
+region = Rect2(0, 626, 313, 313)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q7j3q"]
+atlas = ExtResource("2_i3lo3")
+region = Rect2(313, 626, 313, 313)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m884a"]
+atlas = ExtResource("2_i3lo3")
+region = Rect2(626, 626, 313, 313)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f0j4h"]
+atlas = ExtResource("2_i3lo3")
+region = Rect2(939, 626, 313, 313)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x01ux"]
+atlas = ExtResource("2_i3lo3")
+region = Rect2(0, 939, 313, 313)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ux4id"]
+atlas = ExtResource("2_i3lo3")
+region = Rect2(313, 939, 313, 313)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dwlnp"]
+atlas = ExtResource("2_i3lo3")
+region = Rect2(626, 939, 313, 313)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ox6wy"]
+atlas = ExtResource("2_i3lo3")
+region = Rect2(939, 939, 313, 313)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ggs6p"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wmpe1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8etfd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e3kt6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c212q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_olqk0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i7d8c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k18js")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2a3c0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q7j3q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m884a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f0j4h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x01ux")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ux4id")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dwlnp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ox6wy")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
 
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=543750703]
 script = ExtResource("1_i3lo3")
@@ -25,8 +138,10 @@ shape = SubResource("CircleShape2D_4ayxd")
 
 [node name="Timer" type="Timer" parent="." unique_id=1885699632]
 
-[node name="AnimatedSprite2D" type="Sprite2D" parent="." unique_id=1805222838]
-self_modulate = Color(0, 1, 0, 1)
-texture = ExtResource("2_8ibkv")
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1101312683]
+self_modulate = Color(0, 0.99387103, 3.85046e-07, 1)
+position = Vector2(-28.29, -64.84)
+scale = Vector2(2.01, 2.01)
+sprite_frames = SubResource("SpriteFrames_ggs6p")
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

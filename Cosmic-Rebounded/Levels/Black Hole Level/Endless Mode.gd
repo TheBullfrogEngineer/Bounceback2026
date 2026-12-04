@@ -12,9 +12,6 @@ var can_increase_enemies
 @export var max_enemies_on_screen: int = 10
 @onready var repeating_base_enemies: Timer = $"Spawn Timers/Repeating Base Enemies"
 
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -82,3 +79,7 @@ func _on_repeating_base_enemies_timeout() -> void:
 		enemy.speed = 500 + (stage * 75)
 		if enemy.has_method("set_missle"):
 			enemy.set_missle(min(int(1 + (stage/4)), 15), 3 - (3 * (stage / 10)), max((10 - (2 * stage/2)), 2))
+
+
+func _on_intro_finished() -> void:
+	$loop.play()

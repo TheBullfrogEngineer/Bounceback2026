@@ -135,14 +135,7 @@ func _process(_delta: float) -> void:
 		$Panels/SkilltreesPanel/CarouselContainer._right()
 
 func shaking(element, og_position) -> void:
-	shake_token += 1
-	var my_token: int = shake_token
-	while hovered_button == element and my_token == shake_token:
-		rand_offset = Vector2(randf_range(min_offset, max_offset), randf_range(min_offset, max_offset))
-		element.position = og_position + rand_offset
-		await get_tree().create_timer(0.1).timeout
-		element.position = og_position
-	element.position = og_position
+	pass
 
 
 func stop_shaking(element, og_position) -> void:
@@ -186,12 +179,7 @@ func _on_volume_button_mouse_exited() -> void:
 
 
 func _on_play_button_mouse_entered() -> void:
-	hover_sfx.play()
-	hovered_button = play_button
-	this = play_button
-	z += 1
-	play_button.z_index = z
-	shaking(play_button, play_og_position)
+	pass
 
 
 func _on_play_button_mouse_exited() -> void:
@@ -199,15 +187,6 @@ func _on_play_button_mouse_exited() -> void:
 	this = null
 
 
-
-func _on_play_button_toggled(_toggled_on: bool) -> void:
-	select_sfx.play()
-	selected = play_button
-	element = selected.get_index()
-	visible(element)
-	menu_label.text = "Menu"
-	settings_button.visible = true
-	volume_button.visible = false
 
 
 func _on_volume_button_toggled(_toggled_on: bool) -> void:
@@ -266,17 +245,6 @@ func change_color(_color) -> void:
 	settings_panel.modulate = menu_color
 
 
-func _on_skilltrees_toggled(toggled_on: bool) -> void:
-	select_sfx.play()
-	selected = skilltrees_button
-	element = selected.get_index()
-	visible(element)
-	menu_label.text = "Skill Trees"
-	settings_button.visible = false
-	volume_button.visible = false
-	play_button.visible = false
-	skilltrees_button.visible = false
-	back_button.visible = true
 
 
 func _on_skilltrees_mouse_entered() -> void:
@@ -286,11 +254,11 @@ func _on_skilltrees_mouse_entered() -> void:
 	z += 1
 	skilltrees_button.z_index = z
 	shaking(skilltrees_button, skilltrees_og_position)
+	skilltrees_button.self_modulate.a = 1
 
 
 func _on_skilltrees_mouse_exited() -> void:
-	stop_shaking(skilltrees_button, skilltrees_og_position)
-	this = null
+	skilltrees_button.self_modulate.a = 0.59
 
 
 func _on_left_pressed() -> void:
@@ -365,7 +333,7 @@ func _on_back_button_toggled(toggled_on: bool) -> void:
 	element = selected.get_index()
 	visible(element)
 	menu_label.text = "Menu"
-	settings_button.visible = true
+	
 	volume_button.visible = false
 	skilltrees_button.visible = true 
 	play_button.visible = true
@@ -385,3 +353,42 @@ func _on_back_button_2_toggled(toggled_on: bool) -> void:
 	back_button.visible = true
 	back_button_2.visible = false
 	skillpoints.visible = false
+
+
+func _on_play_button_pressed() -> void:
+	select_sfx.play()
+	selected = play_button
+	element = selected.get_index()
+	visible(element)
+	menu_label.text = "Menu"
+	
+	volume_button.visible = false
+
+
+func _on_skilltrees_pressed() -> void:
+	select_sfx.play()
+	selected = skilltrees_button
+	element = selected.get_index()
+	visible(element)
+	menu_label.text = "Skill Trees"
+	settings_button.visible = false
+	volume_button.visible = false
+	play_button.visible = false
+	skilltrees_button.visible = false
+	back_button.visible = true
+
+
+func _on_back_button_mouse_entered() -> void:
+	back_button.self_modulate.a = 1
+
+
+func _on_back_button_mouse_exited() -> void:
+	back_button.self_modulate.a = 0.59
+
+
+func _on_back_button_2_mouse_entered() -> void:
+	back_button_2.self_modulate.a = 1
+
+
+func _on_back_button_2_mouse_exited() -> void:
+	back_button_2.self_modulate.a = 0.59

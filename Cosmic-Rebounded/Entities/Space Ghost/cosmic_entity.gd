@@ -4,7 +4,7 @@ extends CharacterBody2D
 var player
 var xp_count = 1
 var camera
-var speed: float = 850.0
+var speed: float = 975.0
 var can_damage = true
 
 const DEATH_SOUNDS := [
@@ -33,7 +33,7 @@ func _physics_process(delta: float) -> void:
 			elif can_damage:
 				can_damage = false
 				$Timer.start()
-				player.take_damage(5)
+				player.take_damage(1)
 
 	var direction = (player.global_position-global_position).normalized()
 	velocity = lerp(velocity, direction * speed, 8.5 * delta)

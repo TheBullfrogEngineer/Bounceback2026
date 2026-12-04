@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dwqblnyslg552"]
 
 [ext_resource type="Texture2D" uid="uid://bde63rs73cyux" path="res://Assets/Textures/Planets and Stuff/space_background_seamless_4x.png" id="1_8xkvx"]
+[ext_resource type="Script" uid="uid://cisw6xb7kbfjd" path="res://Levels/Toxaris Level/toxaris.gd" id="1_mhat7"]
 [ext_resource type="PackedScene" uid="uid://clu42du2dffit" path="res://Entities/Player/triangle.tscn" id="2_hnct6"]
 [ext_resource type="Script" uid="uid://u6gq3mopm0mq" path="res://Levels/Template Parts/camera_shake.gd" id="3_5hl2d"]
 [ext_resource type="Script" uid="uid://cd1i1ahilqfk5" path="res://Levels/Toxaris Level/toxaris_level.gd" id="4_i3t32"]
@@ -8,6 +9,8 @@
 [ext_resource type="PackedScene" uid="uid://b0cx8clqmypt" path="res://Systems/Spawners/toxaris_spawner.tscn" id="6_f5svp"]
 [ext_resource type="FontFile" uid="uid://cvnffk7tyys7h" path="res://Assets/Textures/ui/fonts/space_age/space age.ttf" id="6_vf3hf"]
 [ext_resource type="Script" uid="uid://wsb7nn43evn3" path="res://Levels/Toxaris Level/time_left.gd" id="7_f5svp"]
+[ext_resource type="AudioStream" uid="uid://djtnnnw11lbbh" path="res://Assets/Audio/BGM/Combat/CombatIntro.wav" id="10_lcked"]
+[ext_resource type="AudioStream" uid="uid://cmru1uushpbtj" path="res://Assets/Audio/BGM/Combat/CombatLoop.wav" id="11_lemws"]
 
 [sub_resource type="Shader" id="Shader_qi6f4"]
 code = "shader_type canvas_item;
@@ -70,6 +73,7 @@ size = Vector2(499.90994, 408.26004)
 load_path = "res://.godot/imported/Asteroid.png-83635fa126887af9f30428f43148d037.ctex"
 
 [node name="Toxaris" type="Node2D" unique_id=262270423]
+script = ExtResource("1_mhat7")
 
 [node name="spawner" parent="." unique_id=1341342553 instance=ExtResource("6_f5svp")]
 
@@ -294,6 +298,56 @@ theme_override_font_sizes/font_size = 43
 text = "Defend Toxaris"
 horizontal_alignment = 1
 
+[node name="Label3" type="Label" parent="CanvasLayer" unique_id=147447018]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -566.0
+offset_top = -547.0
+offset_right = -248.0
+offset_bottom = -402.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 1.449544, 0, 1)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 4
+theme_override_constants/shadow_outline_size = 4
+theme_override_fonts/font = ExtResource("6_vf3hf")
+theme_override_font_sizes/font_size = 17
+text = "Mission Objective: Defend Toxaris from enemy ships until the planet can repair their shields."
+autowrap_mode = 3
+
+[node name="Label4" type="Label" parent="CanvasLayer" unique_id=693135942]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -566.0
+offset_top = -451.0
+offset_right = -248.0
+offset_bottom = -306.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 1.449544, 0, 1)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 4
+theme_override_constants/shadow_outline_size = 4
+theme_override_fonts/font = ExtResource("6_vf3hf")
+theme_override_font_sizes/font_size = 17
+text = "
+Reward: 
+Apothecary Skilltree"
+autowrap_mode = 3
+
 [node name="Label2" type="Label" parent="CanvasLayer" unique_id=726395494]
 anchors_preset = 7
 anchor_left = 0.5
@@ -318,3 +372,14 @@ theme_override_font_sizes/font_size = 36
 text = "Intergrity: 100%
 "
 horizontal_alignment = 1
+
+[node name="Intro" type="AudioStreamPlayer" parent="." unique_id=1525901567]
+stream = ExtResource("10_lcked")
+volume_db = -10.0
+autoplay = true
+
+[node name="Loop" type="AudioStreamPlayer" parent="." unique_id=74882199]
+stream = ExtResource("11_lemws")
+volume_db = -10.0
+
+[connection signal="finished" from="Intro" to="." method="_on_intro_finished"]

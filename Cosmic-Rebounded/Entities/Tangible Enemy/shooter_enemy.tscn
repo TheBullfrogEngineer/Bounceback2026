@@ -23,7 +23,6 @@ chase_distance = 1500
 missile_scene = ExtResource("2_eyk68")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=85119432]
-modulate = Color(0.98763007, 0.6124308, 0.7294911, 1)
 position = Vector2(-1.4705863, -1.4705834)
 rotation = -1.5707964
 scale = Vector2(0.15555088, 0.15555088)

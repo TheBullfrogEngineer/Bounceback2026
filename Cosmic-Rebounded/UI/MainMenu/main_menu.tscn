@@ -1,22 +1,74 @@
 [gd_scene format=3 uid="uid://duiwdh6b2i6fi"]
 
-[ext_resource type="Texture2D" uid="uid://b1rvdemwo8py7" path="res://Assets/Textures/ui/pause_menu/option1.png" id="1_lti8b"]
-[ext_resource type="Texture2D" uid="uid://igdtgn16gtme" path="res://Assets/Textures/ui/pause_menu/option3.png" id="1_mae5d"]
 [ext_resource type="Script" uid="uid://2gmlrr2e4cg3" path="res://UI/MainMenu/main_menu.gd" id="1_mm001"]
 [ext_resource type="FontFile" uid="uid://cvnffk7tyys7h" path="res://Assets/Textures/ui/fonts/space_age/space age.ttf" id="2_2d5va"]
-[ext_resource type="Texture2D" uid="uid://csw7l4j253qwn" path="res://Assets/Textures/ui/pause_menu/option2.png" id="2_4hy44"]
-[ext_resource type="ButtonGroup" path="res://UI/MainMenu/mainMenuButtons.tres" id="2_kk3ma"]
-[ext_resource type="Texture2D" uid="uid://c08rup67fkr1u" path="res://Assets/Textures/ui/pause_menu/option3_pressed.png" id="3_ytr4m"]
-[ext_resource type="Script" uid="uid://b6a2t24c0qafu" path="res://UI/Menu/color_picker_button.gd" id="4_avu7c"]
-[ext_resource type="Texture2D" uid="uid://dcvvpkx2n00aj" path="res://Assets/Textures/ui/pause_menu/option2_pressed.png" id="5_l48gv"]
-[ext_resource type="Texture2D" uid="uid://bgnpb5mkqlxu6" path="res://Assets/Textures/ui/pause_menu/option1_pressed.png" id="7_ecwwl"]
+[ext_resource type="Shader" uid="uid://bcbheywy8fm8p" path="res://Levels/Lobby/lobby.gdshader" id="2_5k0c3"]
+[ext_resource type="Texture2D" uid="uid://bde63rs73cyux" path="res://Assets/Textures/Planets and Stuff/space_background_seamless_4x.png" id="3_4kjws"]
+[ext_resource type="Texture2D" uid="uid://cgbnsac4erfrs" path="res://Assets/Textures/ui/pause_menu/HoveredBar.png" id="8_4kjws"]
 [ext_resource type="AudioStream" uid="uid://bkiont7kj2mcr" path="res://Assets/Audio/SFX/UI/sfx_ui_back.wav" id="12_6e3uo"]
 [ext_resource type="AudioStream" uid="uid://cagufy8u2lqb1" path="res://Assets/Audio/SFX/MENU_HOVER.wav" id="13_2d5va"]
 [ext_resource type="AudioStream" uid="uid://73d12qfx1da0" path="res://Assets/Audio/SFX/UI/sfx_ui_error.wav" id="13_8h8a5"]
 [ext_resource type="AudioStream" uid="uid://dpb0pvfnewmll" path="res://Assets/Audio/SFX/UI SELECT.wav" id="14_2d5va"]
+[ext_resource type="AudioStream" uid="uid://bgk0fnh0joox6" path="res://Assets/Audio/BGM/Menu/MenuIntro.wav" id="15_8h8a5"]
+[ext_resource type="AudioStream" uid="uid://bjowftyq7efbt" path="res://Assets/Audio/BGM/Menu/MenuLoop.wav" id="16_xron6"]
+[ext_resource type="Texture2D" uid="uid://dnl0csb4h0clj" path="res://Assets/Textures/player/Player Comet.png" id="19_myei6"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_shcrt"]
+shader = ExtResource("2_5k0c3")
+shader_parameter/SPEED = 1.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vmfno"]
+atlas = ExtResource("19_myei6")
+region = Rect2(542, 362, 271, 362)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r0pw7"]
+atlas = ExtResource("19_myei6")
+region = Rect2(813, 362, 271, 362)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oai8w"]
+atlas = ExtResource("19_myei6")
+region = Rect2(1084, 362, 271, 362)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_28dit"]
+atlas = ExtResource("19_myei6")
+region = Rect2(1355, 362, 271, 362)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d7nia"]
+atlas = ExtResource("19_myei6")
+region = Rect2(1626, 362, 271, 362)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b2f7l"]
+atlas = ExtResource("19_myei6")
+region = Rect2(1897, 362, 271, 362)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4ayxd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vmfno")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r0pw7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oai8w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_28dit")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d7nia")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b2f7l")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4hy44"]
-bg_color = Color(0.654902, 0.654902, 0.654902, 1)
+bg_color = Color(0.654902, 0.654902, 0.654902, 0.16862746)
 border_width_left = 4
 border_width_top = 4
 border_width_right = 4
@@ -24,7 +76,16 @@ border_width_bottom = 4
 border_color = Color(0.4392157, 0.4392157, 0.4392157, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nrnbx"]
-bg_color = Color(0.40832943, 0.4083295, 0.40832937, 1)
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.8, 0.8, 0.8, 0)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
 
 [sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_5k0c3"]
 random_pitch = 1.0293022
@@ -35,6 +96,68 @@ stream_0/stream = ExtResource("12_6e3uo")
 random_pitch = 1.0293022
 streams_count = 1
 stream_0/stream = ExtResource("13_8h8a5")
+
+[sub_resource type="Animation" id="Animation_5k0c3"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Comet:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Comet:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_4kjws"]
+resource_name = "Swaying"
+length = 8.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Comet:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1, 3, 5, 7),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(307.29, -32.25), Vector2(-307.29, 32.25), Vector2(307.29, 32.25), Vector2(-307.29, -32.25)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Comet:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, 5.5, 6, 6.5, 7, 7.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 0.08726646, 0.0, -0.08726646259971647, 0.0, 0.08726646, 0.0, -0.08726646259971647, 0.0, 0.08726646, 0.0, -0.08726646259971647, 0.0, 0.08726646, 0.0, -0.08726646259971647]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_myei6"]
+_data = {
+&"RESET": SubResource("Animation_5k0c3"),
+&"Swaying": SubResource("Animation_4kjws")
+}
 
 [node name="MainMenu" type="Control" unique_id=297465843]
 layout_mode = 3
@@ -55,30 +178,48 @@ master_audio_bus = "Master"
 [node name="BackgroundLayer" type="CanvasLayer" parent="." unique_id=371163605]
 layer = -1
 
-[node name="Background" type="ColorRect" parent="BackgroundLayer" unique_id=1453180553]
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
+[node name="TextureRect" type="TextureRect" parent="BackgroundLayer" unique_id=89040309]
+material = SubResource("ShaderMaterial_shcrt")
+offset_left = 562.0
+offset_top = -629.0
+offset_right = 5578.0
+offset_bottom = 4387.0
+rotation = 0.7853982
+scale = Vector2(0.31, 0.31)
+texture = ExtResource("3_4kjws")
+stretch_mode = 1
+flip_h = true
+flip_v = true
+
+[node name="Comet" type="CharacterBody2D" parent="." unique_id=902020173]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Comet" unique_id=254258340]
+self_modulate = Color(0.74361736, 0.74361736, 0.74361736, 1)
+position = Vector2(-21, 19)
+rotation = 2.131047
+scale = Vector2(0.69, 0.69)
+sprite_frames = SubResource("SpriteFrames_4ayxd")
+autoplay = "default"
+frame_progress = 0.20949249
+speed_scale = 2.0
 
 [node name="MenuLabel" type="Label" parent="." unique_id=299078011]
 layout_mode = 1
-anchors_preset = 5
-anchor_left = 0.5
-anchor_right = 0.5
-offset_left = -483.5
-offset_top = -318.0
-offset_right = 483.5
-offset_bottom = -153.0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -538.0
+offset_top = -343.0
+offset_right = 489.0
+offset_bottom = -257.0
 grow_horizontal = 2
-theme_override_colors/font_color = Color(0.5921569, 0.5921569, 0.5921569, 1)
-theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
-theme_override_colors/font_outline_color = Color(0.40517774, 0.59229565, 1, 1)
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.24115604, 0.24115604, 0.24115604, 1)
+theme_override_colors/font_outline_color = Color(0, 0.6039216, 1, 1)
 theme_override_constants/shadow_offset_x = 2
 theme_override_constants/shadow_offset_y = 2
-theme_override_constants/outline_size = 12
+theme_override_constants/outline_size = 18
 theme_override_constants/shadow_outline_size = 33
 theme_override_fonts/font = ExtResource("2_2d5va")
 theme_override_font_sizes/font_size = 89
@@ -93,15 +234,16 @@ offset_right = 40.0
 offset_bottom = 90.0
 
 [node name="PlayPanel" type="Panel" parent="Panels" unique_id=1675661559]
+visible = false
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -348.0
-offset_top = -167.99998
-offset_right = 252.0719
-offset_bottom = 160.55461
+offset_left = -81.0
+offset_top = -257.0
+offset_right = 408.30286
+offset_bottom = -150.63281
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(1.1465292, 1.1078826)
@@ -114,32 +256,21 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -126.300446
-offset_top = -80.0
-offset_right = 253.69952
-offset_bottom = 8.0
+offset_left = -197.11664
+offset_top = -48.0
+offset_right = 197.11664
+offset_bottom = 48.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 0.8745098, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 1, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0.5803922, 0.9411765, 1)
+theme_override_constants/outline_size = 15
+theme_override_fonts/font = ExtResource("2_2d5va")
 theme_override_font_sizes/font_size = 70
 theme_override_styles/normal = SubResource("StyleBoxFlat_nrnbx")
-text = "Start"
-
-[node name="TutorialButton" type="Button" parent="Panels/PlayPanel" unique_id=1481278750]
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -105.334076
-offset_top = 22.999985
-offset_right = 253.66595
-offset_bottom = 84.999985
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_font_sizes/font_size = 50
-theme_override_styles/normal = SubResource("StyleBoxFlat_nrnbx")
-text = "Tutorial"
+text = "Start!"
 
 [node name="VolumePanel" type="Panel" parent="Panels" unique_id=1486911671]
 visible = false
@@ -148,10 +279,10 @@ anchors_preset = -1
 anchor_left = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -348.0
-offset_top = -167.99998
-offset_right = 252.0719
-offset_bottom = 160.55461
+offset_left = -14.999992
+offset_top = -241.00002
+offset_right = 388.82745
+offset_bottom = 87.55458
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(1.1465292, 1.1078826)
@@ -164,30 +295,38 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -47.5
-offset_top = -11.5
-offset_right = 47.5
-offset_bottom = 11.5
+offset_left = -185.7781
+offset_top = -171.047
+offset_right = 185.7781
+offset_bottom = 171.047
 grow_horizontal = 2
 grow_vertical = 2
-text = "Art by Diego
-Music by Matthew
-Programming by Jeremiah
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 1, 1)
+theme_override_constants/outline_size = 10
+theme_override_constants/shadow_outline_size = 24
+theme_override_fonts/font = ExtResource("2_2d5va")
+theme_override_font_sizes/font_size = 31
+text = "- Art: Diego
+
+- Music: Matthew
+
+- Programming: Jeremiah
 "
 horizontal_alignment = 1
 vertical_alignment = 1
+autowrap_mode = 3
 
 [node name="SettingsPanel" type="Panel" parent="Panels" unique_id=494008538]
-visible = false
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -348.0
-offset_top = -167.99998
-offset_right = 252.0719
-offset_bottom = 160.55461
+offset_left = -99.999985
+offset_top = -298.0
+offset_right = 429.4239
+offset_bottom = 185.66345
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(1.1465292, 1.1078826)
@@ -195,21 +334,25 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_4hy44")
 
 [node name="ColourLabel" type="Label" parent="Panels/SettingsPanel" unique_id=1090987693]
 layout_mode = 0
-offset_left = 149.14577
-offset_top = 41.520638
-offset_right = 232.87675
-offset_bottom = 67.52064
+offset_left = 13.082947
+offset_top = 9.928873
+offset_right = 524.19073
+offset_bottom = 339.38614
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 2
+theme_override_constants/shadow_outline_size = 18
+theme_override_fonts/font = ExtResource("2_2d5va")
 theme_override_font_sizes/font_size = 25
-text = "Colour"
+text = "Controls: 
+- W to move forward
+- A and D to rotate
+- ESC to pause 
+- Scroll Wheel or Left and Right Arrow Keys to Navigate Skill Trees
 
-[node name="ColorPickerButton" type="ColorPickerButton" parent="Panels/SettingsPanel" unique_id=1639694660]
-layout_mode = 0
-offset_left = 247.7041
-offset_top = 44.228508
-offset_right = 320.0965
-offset_bottom = 69.501945
-color = Color(1, 1, 1, 1)
-script = ExtResource("4_avu7c")
+How to Play:
+Visit each challenge planet and complete the objective to unlock a hidden skill tree. Use the Pause Menu to find the Skill Trees. Use the skills to achieve the most stages in Endless Mode (Black Hole)."
+autowrap_mode = 3
 
 [node name="MainButtons" type="Control" parent="." unique_id=144274320]
 anchors_preset = 0
@@ -220,64 +363,119 @@ offset_bottom = 230.0
 scale = Vector2(1.8518614, 1.9325137)
 
 [node name="PlayButton" type="TextureButton" parent="MainButtons" unique_id=702322410]
+self_modulate = Color(1, 1, 1, 0.5882353)
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -412.578
-offset_top = -193.34933
-offset_right = -327.59958
-offset_bottom = -132.17773
+offset_left = -503.29752
+offset_top = -251.30498
+offset_right = 53.702484
+offset_bottom = -162.30498
 grow_horizontal = 2
 grow_vertical = 2
-scale = Vector2(1.1692321, 1.1504468)
-toggle_mode = true
-button_group = ExtResource("2_kk3ma")
-texture_normal = ExtResource("1_lti8b")
-texture_pressed = ExtResource("7_ecwwl")
+scale = Vector2(0.455, 0.455)
+action_mode = 0
+texture_normal = ExtResource("8_4kjws")
 stretch_mode = 4
+
+[node name="Label" type="Label" parent="MainButtons/PlayButton" unique_id=641558211]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_2d5va")
+theme_override_font_sizes/font_size = 43
+text = "Play"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="VolumeButton" type="TextureButton" parent="MainButtons" unique_id=1386378519]
+self_modulate = Color(1, 0, 1, 0.5882353)
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -392.05807
-offset_top = -50.01273
-offset_right = -327.67313
-offset_bottom = 12.127743
+offset_left = -504.9175
+offset_top = -183.00015
+offset_right = 52.08249
+offset_bottom = -94.00015
 grow_horizontal = 2
 grow_vertical = 2
-scale = Vector2(1.283212, 1.2657458)
-toggle_mode = true
-button_group = ExtResource("2_kk3ma")
-texture_normal = ExtResource("2_4hy44")
-texture_pressed = ExtResource("5_l48gv")
+scale = Vector2(0.415, 0.415)
+texture_normal = ExtResource("8_4kjws")
 stretch_mode = 4
 
-[node name="SettingsButton" type="TextureButton" parent="MainButtons" unique_id=1544258770]
+[node name="Label" type="Label" parent="MainButtons/VolumeButton" unique_id=1034103858]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -445.5178
-offset_top = -133.32391
-offset_right = -352.04037
-offset_bottom = -60.79592
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
 grow_horizontal = 2
 grow_vertical = 2
-scale = Vector2(1.3286563, 1.2556956)
-toggle_mode = true
-button_group = ExtResource("2_kk3ma")
-texture_normal = ExtResource("1_mae5d")
-texture_pressed = ExtResource("3_ytr4m")
+theme_override_colors/font_color = Color(0, 0, 1, 1)
+theme_override_fonts/font = ExtResource("2_2d5va")
+theme_override_font_sizes/font_size = 43
+text = "Credits"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SettingsButton" type="TextureButton" parent="MainButtons" unique_id=1544258770]
+self_modulate = Color(0, 1, 0, 0.5882353)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -503.29752
+offset_top = -217.15256
+offset_right = 53.702484
+offset_bottom = -128.15256
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.415, 0.415)
+texture_normal = ExtResource("8_4kjws")
 stretch_mode = 4
+
+[node name="Label" type="Label" parent="MainButtons/SettingsButton" unique_id=105856065]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_fonts/font = ExtResource("2_2d5va")
+theme_override_font_sizes/font_size = 43
+text = "Game Guide"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="SfxUiBack" type="AudioStreamPlayer2D" parent="." unique_id=289886077]
 stream = SubResource("AudioStreamRandomizer_5k0c3")
@@ -293,19 +491,31 @@ bus = &"SFX"
 
 [node name="SfxUiSelect" type="AudioStreamPlayer2D" parent="." unique_id=1183928570]
 stream = ExtResource("14_2d5va")
+volume_db = -10.0
 bus = &"SFX"
+
+[node name="Intro" type="AudioStreamPlayer" parent="." unique_id=1946666399]
+stream = ExtResource("16_xron6")
+volume_db = -20.0
+autoplay = true
+
+[node name="Loop" type="AudioStreamPlayer" parent="." unique_id=1625365401]
+stream = ExtResource("15_8h8a5")
+volume_db = -20.0
+
+[node name="Player" type="AnimationPlayer" parent="." unique_id=1841705205]
+libraries/ = SubResource("AnimationLibrary_myei6")
+autoplay = &"Swaying"
 
 [connection signal="mouse_entered" from="Panels/PlayPanel/StartButton" to="." method="_on_start_button_mouse_entered"]
 [connection signal="pressed" from="Panels/PlayPanel/StartButton" to="." method="_on_start_button_pressed"]
-[connection signal="mouse_entered" from="Panels/PlayPanel/TutorialButton" to="." method="_on_credits_button_mouse_entered"]
-[connection signal="pressed" from="Panels/PlayPanel/TutorialButton" to="." method="_on_credits_button_pressed"]
-[connection signal="color_changed" from="Panels/SettingsPanel/ColorPickerButton" to="." method="_on_color_picker_button_color_changed"]
 [connection signal="mouse_entered" from="MainButtons/PlayButton" to="." method="_on_play_button_mouse_entered"]
 [connection signal="mouse_exited" from="MainButtons/PlayButton" to="." method="_on_play_button_mouse_exited"]
-[connection signal="toggled" from="MainButtons/PlayButton" to="." method="_on_play_button_toggled"]
+[connection signal="pressed" from="MainButtons/PlayButton" to="." method="_on_play_button_pressed"]
 [connection signal="mouse_entered" from="MainButtons/VolumeButton" to="." method="_on_volume_button_mouse_entered"]
 [connection signal="mouse_exited" from="MainButtons/VolumeButton" to="." method="_on_volume_button_mouse_exited"]
-[connection signal="toggled" from="MainButtons/VolumeButton" to="." method="_on_volume_button_toggled"]
+[connection signal="pressed" from="MainButtons/VolumeButton" to="." method="_on_volume_button_pressed"]
 [connection signal="mouse_entered" from="MainButtons/SettingsButton" to="." method="_on_settings_button_mouse_entered"]
 [connection signal="mouse_exited" from="MainButtons/SettingsButton" to="." method="_on_settings_button_mouse_exited"]
-[connection signal="toggled" from="MainButtons/SettingsButton" to="." method="_on_settings_button_toggled"]
+[connection signal="pressed" from="MainButtons/SettingsButton" to="." method="_on_settings_button_pressed"]
+[connection signal="finished" from="Intro" to="." method="_on_intro_finished"]

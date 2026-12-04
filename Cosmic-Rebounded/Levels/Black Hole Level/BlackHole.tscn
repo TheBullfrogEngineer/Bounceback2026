@@ -9,6 +9,8 @@
 [ext_resource type="FontFile" uid="uid://cvnffk7tyys7h" path="res://Assets/Textures/ui/fonts/space_age/space age.ttf" id="8_l5y3a"]
 [ext_resource type="PackedScene" uid="uid://cfab1qxv5l0xn" path="res://Entities/Tangible Enemy/melee_enemy.tscn" id="8_xx88b"]
 [ext_resource type="PackedScene" uid="uid://c6ylojwgct72c" path="res://Entities/Tangible Enemy/shooter_enemy.tscn" id="9_3ucko"]
+[ext_resource type="AudioStream" uid="uid://c7y7ea6mnw8hl" path="res://Assets/Audio/BGM/Endless/EndlessIntro.wav" id="10_3ucko"]
+[ext_resource type="AudioStream" uid="uid://wtwkvc6uxo0b" path="res://Assets/Audio/BGM/Endless/EndlessLoop.wav" id="11_88mmy"]
 
 [sub_resource type="NavigationPolygon" id="NavigationPolygon_md4gi"]
 resource_local_to_scene = true
@@ -111,4 +113,14 @@ vertical_alignment = 1
 wait_time = 3.0
 autostart = true
 
+[node name="intro" type="AudioStreamPlayer" parent="." unique_id=1089692268]
+stream = ExtResource("10_3ucko")
+volume_db = -10.0
+autoplay = true
+
+[node name="loop" type="AudioStreamPlayer" parent="." unique_id=1608837898]
+stream = ExtResource("11_88mmy")
+volume_db = -10.0
+
 [connection signal="timeout" from="Spawn Timers/Repeating Base Enemies" to="." method="_on_repeating_base_enemies_timeout"]
+[connection signal="finished" from="intro" to="." method="_on_intro_finished"]

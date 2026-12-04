@@ -21,8 +21,9 @@ func _ready():
 		line_2d.add_point(global_position + size/2)
 		line_2d.add_point(get_parent().global_position + size/2)
 	if level == 1:
-		panel.size.y -= 40
-
+		label.visible = false
+		panel.self_modulate = Color(18.892, 18.892, 18.892)
+		
 
 var level : int = 0:
 	set(value):
@@ -36,7 +37,7 @@ func _on_pressed() -> void:
 			level = data.max_level
 			Levelmanager.skillpoints -= data.max_level
 			label.visible = false
-			panel.visible = false
+			panel.self_modulate = Color(18.892, 18.892, 18.892)
 			for skill in get_children():
 				if skill is SkillNode:
 					skill.disabled = false

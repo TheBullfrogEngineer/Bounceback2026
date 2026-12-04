@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://ch4r0j1vku37o"]
 
+[ext_resource type="Script" uid="uid://cd54qgpxm6kmr" path="res://Levels/Lobby/lobby.gd" id="1_55sts"]
 [ext_resource type="Shader" uid="uid://bcbheywy8fm8p" path="res://Levels/Lobby/lobby.gdshader" id="1_jhmw5"]
-[ext_resource type="Script" uid="uid://crn5rv6bwd4uy" path="res://Levels/Lobby/levelmanager.gd" id="1_r3v2t"]
 [ext_resource type="Texture2D" uid="uid://bde63rs73cyux" path="res://Assets/Textures/Planets and Stuff/space_background_seamless_4x.png" id="2_uo056"]
 [ext_resource type="Script" uid="uid://dgfehlrrbb2on" path="res://Levels/Pyrax Level/pyrax.gd" id="3_uo056"]
 [ext_resource type="Texture2D" uid="uid://2q7wwu40r3k8" path="res://Assets/Textures/Planets and Stuff/Pyrax.png" id="4_xdscm"]
@@ -13,7 +13,9 @@
 [ext_resource type="Script" uid="uid://bm6unn14f8qwc" path="res://Levels/Lobby/toxaris.gd" id="9_5t178"]
 [ext_resource type="Texture2D" uid="uid://cae82si8xcwlx" path="res://Assets/Textures/Planets and Stuff/Blackhole.png" id="9_55sts"]
 [ext_resource type="Script" uid="uid://wmraiuuq2jsa" path="res://Levels/Black Hole Level/black_hole.gd" id="9_62d5x"]
+[ext_resource type="AudioStream" uid="uid://di4m1c5g22gh8" path="res://Assets/Audio/BGM/Lobby/LobbyIntro.wav" id="16_5t178"]
 [ext_resource type="Texture2D" uid="uid://big07re7ttytq" path="res://Assets/Textures/Planets and Stuff/Meteor.png" id="16_478yy"]
+[ext_resource type="AudioStream" uid="uid://csgl3uu0jjvr3" path="res://Assets/Audio/BGM/Lobby/LobbyLoop.wav" id="17_p3s4n"]
 [ext_resource type="Script" uid="uid://u6gq3mopm0mq" path="res://Levels/Template Parts/camera_shake.gd" id="25_013ry"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_xng1g"]
@@ -239,7 +241,7 @@ size = Vector2(499.90994, 408.26004)
 load_path = "res://.godot/imported/Asteroid.png-83635fa126887af9f30428f43148d037.ctex"
 
 [node name="Map" type="Node2D" unique_id=2120505794]
-script = ExtResource("1_r3v2t")
+script = ExtResource("1_55sts")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=174988442]
 material = SubResource("ShaderMaterial_xng1g")
@@ -1502,7 +1504,15 @@ rotation = 1.5707964
 scale = Vector2(5.3598704, 5.3598704)
 texture = SubResource("CompressedTexture2D_5t178")
 
+[node name="LobbyIntro" type="AudioStreamPlayer" parent="." unique_id=1928584734]
+stream = ExtResource("16_5t178")
+autoplay = true
+
+[node name="LobbyLoop" type="AudioStreamPlayer" parent="." unique_id=745806982]
+stream = ExtResource("17_p3s4n")
+
 [connection signal="body_entered" from="Pyrax/Area2D" to="Pyrax" method="_on_area_2d_body_entered"]
 [connection signal="body_entered" from="Cryax/Area2D" to="Cryax" method="_on_area_2d_body_entered"]
 [connection signal="body_entered" from="Toxaris/Area2D" to="Toxaris" method="_on_area_2d_body_entered"]
 [connection signal="body_entered" from="Black Hole/Area2D" to="Black Hole" method="_on_area_2d_body_entered"]
+[connection signal="finished" from="LobbyIntro" to="." method="_on_lobby_intro_finished"]

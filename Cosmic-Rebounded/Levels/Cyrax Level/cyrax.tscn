@@ -8,6 +8,8 @@
 [ext_resource type="Texture2D" uid="uid://7gijjnumbc42" path="res://Assets/Textures/Planets and Stuff/Cyrax.png" id="5_jtjr5"]
 [ext_resource type="FontFile" uid="uid://cvnffk7tyys7h" path="res://Assets/Textures/ui/fonts/space_age/space age.ttf" id="6_xu85q"]
 [ext_resource type="PackedScene" uid="uid://dalm655w7fluw" path="res://Systems/Spawners/spawner.tscn" id="8_tr0yn"]
+[ext_resource type="AudioStream" uid="uid://djtnnnw11lbbh" path="res://Assets/Audio/BGM/Combat/CombatIntro.wav" id="9_o4tbp"]
+[ext_resource type="AudioStream" uid="uid://cmru1uushpbtj" path="res://Assets/Audio/BGM/Combat/CombatLoop.wav" id="10_nbn5t"]
 
 [sub_resource type="Shader" id="Shader_qi6f4"]
 code = "shader_type canvas_item;
@@ -323,9 +325,47 @@ theme_override_font_sizes/font_size = 36
 text = "1000/1000"
 horizontal_alignment = 1
 
+[node name="Label3" type="Label" parent="CanvasLayer" unique_id=1375676588]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -566.0
+offset_top = -547.0
+offset_right = -248.0
+offset_bottom = -402.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0.8679157, 1.449544, 1)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 4
+theme_override_constants/shadow_outline_size = 4
+theme_override_fonts/font = ExtResource("6_xu85q")
+theme_override_font_sizes/font_size = 17
+text = "Mission Objective: Emancipate the Alien infested Cyrax.
+
+Reward:
+Apprentice Skill Tree"
+autowrap_mode = 3
+
 [node name="spawner" parent="." unique_id=1341342553 instance=ExtResource("8_tr0yn")]
 
 [node name="NavigationRegion2D" type="NavigationRegion2D" parent="." unique_id=1677015187]
-position = Vector2(-11.000004, 4)
+position = Vector2(-187, -176)
 skew = 0.0017453292
 navigation_polygon = SubResource("NavigationPolygon_tr0yn")
+
+[node name="Intro" type="AudioStreamPlayer" parent="." unique_id=513628847]
+stream = ExtResource("9_o4tbp")
+volume_db = -10.0
+autoplay = true
+
+[node name="Loop" type="AudioStreamPlayer" parent="." unique_id=1458631343]
+stream = ExtResource("10_nbn5t")
+volume_db = -10.0
+
+[connection signal="finished" from="Intro" to="." method="_on_intro_finished"]
